@@ -1,0 +1,29 @@
+{
+ "file": "PalmLeaf_ORM.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "PalmLeaf_ORM.png": "0d20c9ac806fda971de58fa0caccbe06230794f320b6aa9e5af65951c4513207"
+ },
+ "payload": 1398128,
+ "sha256": "95d9311f0a6604d95ec091e12de6cd2e993bb1aecba243386ac0fdaf854c0d2c",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "PalmLeaf_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.9743199944496155,
+    0.9759200215339661,
+    0.019360000267624855,
+    0.051259998232126236
+   ],
+   "metallic_blue_max": 3
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

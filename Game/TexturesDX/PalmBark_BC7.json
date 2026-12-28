@@ -1,0 +1,28 @@
+{
+ "file": "PalmBark_BC7.dds",
+ "width": 2048,
+ "height": 2048,
+ "mips": 12,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "PalmBark_Base.jpg": "8b0a9d7f9acd6ccd134353d3f7a42433fe603f099740773b4d939afb07586f47"
+ },
+ "payload": 5592432,
+ "sha256": "50a58a2ba9fa3987f34feafc30900e7a6d44d10d1ba3e2fa5dc107b4bfee0ec2",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "PalmBark_Base.jpg",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.7154499888420105,
+    0.6472700238227844,
+    0.698199987411499,
+    0.41183000802993774
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

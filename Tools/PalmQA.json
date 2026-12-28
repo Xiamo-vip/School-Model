@@ -1,0 +1,409 @@
+{
+  "source_sha256": "c122f7c49c4b6d3ed8b5ca1247e95946701ae3e5c403fe7f82fddcbf903c7e1c",
+  "version": "5.3.1",
+  "meshes": [
+    {
+      "name": "Tree_FanPalm_A_LOD0",
+      "vertices": 19573,
+      "triangles": 27384,
+      "slots": 2,
+      "bounds": [
+        [
+          -2.6653308868408203,
+          -2.7108232975006104,
+          0.0
+        ],
+        [
+          2.688932180404663,
+          2.8891761302948,
+          9.199999809265137
+        ]
+      ],
+      "dimensions": [
+        5.3542633056640625,
+        5.59999942779541,
+        9.199999809265137
+      ],
+      "min_area": 0.00044213540968485177,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 1806,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.00021389228641055524,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_FanPalm_A_Collision",
+      "vertices": 16,
+      "triangles": 28,
+      "slots": 0,
+      "bounds": [
+        [
+          -0.20692960917949677,
+          -0.20692959427833557,
+          0.0
+        ],
+        [
+          0.20692960917949677,
+          0.22614425420761108,
+          6.126075267791748
+        ]
+      ],
+      "dimensions": [
+        0.41385921835899353,
+        0.43307384848594666,
+        6.126075267791748
+      ],
+      "min_area": 0.005445739720016718,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 0,
+      "reverse_normals": 0
+    },
+    {
+      "name": "Tree_FanPalm_A_LOD1",
+      "vertices": 8077,
+      "triangles": 11152,
+      "slots": 2,
+      "bounds": [
+        [
+          -2.6653308868408203,
+          -2.7108232975006104,
+          0.0
+        ],
+        [
+          2.688932180404663,
+          2.8891761302948,
+          9.199999809265137
+        ]
+      ],
+      "dimensions": [
+        5.3542633056640625,
+        5.59999942779541,
+        9.199999809265137
+      ],
+      "min_area": 0.0010816463036462665,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 1092,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.001013183151371777,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_FanPalm_A_LOD2",
+      "vertices": 3437,
+      "triangles": 3694,
+      "slots": 2,
+      "bounds": [
+        [
+          -2.6653308868408203,
+          -2.7108232975006104,
+          0.0
+        ],
+        [
+          2.688932180404663,
+          2.8891761302948,
+          9.199999809265137
+        ]
+      ],
+      "dimensions": [
+        5.3542633056640625,
+        5.59999942779541,
+        9.199999809265137
+      ],
+      "min_area": 0.002729058964177966,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 672,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.0025600395165383816,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_FanPalm_A_LOD3",
+      "vertices": 1117,
+      "triangles": 966,
+      "slots": 2,
+      "bounds": [
+        [
+          -2.6653308868408203,
+          -2.7108232975006104,
+          0.0
+        ],
+        [
+          2.688932180404663,
+          2.8891761302948,
+          9.199999809265137
+        ]
+      ],
+      "dimensions": [
+        5.3542633056640625,
+        5.59999942779541,
+        9.199999809265137
+      ],
+      "min_area": 0.0046775611117482185,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 378,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.01455709245055914,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_RoyalPalm_A_LOD0",
+      "vertices": 31381,
+      "triangles": 28180,
+      "slots": 2,
+      "bounds": [
+        [
+          -3.720519781112671,
+          -3.8518877029418945,
+          0.0
+        ],
+        [
+          3.6159465312957764,
+          3.848111867904663,
+          13.55000114440918
+        ]
+      ],
+      "dimensions": [
+        7.336466312408447,
+        7.699999809265137,
+        13.55000114440918
+      ],
+      "min_area": 0.00019752036314457655,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 3120,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.00021389202447608113,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_RoyalPalm_A_Collision",
+      "vertices": 16,
+      "triangles": 28,
+      "slots": 0,
+      "bounds": [
+        [
+          -0.27958226203918457,
+          -0.27958226203918457,
+          0.0
+        ],
+        [
+          0.27958226203918457,
+          0.30464547872543335,
+          9.794683456420898
+        ]
+      ],
+      "dimensions": [
+        0.5591645240783691,
+        0.5842277407646179,
+        9.794683456420898
+      ],
+      "min_area": 0.012361994944512844,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 0,
+      "reverse_normals": 0
+    },
+    {
+      "name": "Tree_RoyalPalm_A_LOD1",
+      "vertices": 13527,
+      "triangles": 11398,
+      "slots": 2,
+      "bounds": [
+        [
+          -3.720519781112671,
+          -3.8518877029418945,
+          0.0
+        ],
+        [
+          3.6159465312957764,
+          3.848111867904663,
+          13.55000114440918
+        ]
+      ],
+      "dimensions": [
+        7.336466312408447,
+        7.699999809265137,
+        13.55000114440918
+      ],
+      "min_area": 0.0005065007717348635,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 1720,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.0007869156543165445,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_RoyalPalm_A_LOD2",
+      "vertices": 4751,
+      "triangles": 3490,
+      "slots": 2,
+      "bounds": [
+        [
+          -3.720519781112671,
+          -3.8518877029418945,
+          0.0
+        ],
+        [
+          3.6159465312957764,
+          3.848111867904663,
+          13.55000114440918
+        ]
+      ],
+      "dimensions": [
+        7.336466312408447,
+        7.699999809265137,
+        13.55000114440918
+      ],
+      "min_area": 0.002444119891151786,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 840,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.0028411829844117165,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    },
+    {
+      "name": "Tree_RoyalPalm_A_LOD3",
+      "vertices": 1677,
+      "triangles": 946,
+      "slots": 2,
+      "bounds": [
+        [
+          -3.720519781112671,
+          -3.8518877029418945,
+          0.0
+        ],
+        [
+          3.6159465312957764,
+          3.848111867904663,
+          13.55000114440918
+        ]
+      ],
+      "dimensions": [
+        7.336466312408447,
+        7.699999809265137,
+        13.55000114440918
+      ],
+      "min_area": 0.006627900525927544,
+      "degenerate": 0,
+      "duplicates": 0,
+      "validation_errors": false,
+      "singles": 360,
+      "reverse_normals": 0,
+      "bbox_delta_m": 0.0,
+      "root_wind": 0.0,
+      "uv_min": 0.005943293683230877,
+      "uv_bad": 0,
+      "uv_flip": 0,
+      "bad_tangents": 0
+    }
+  ],
+  "projection": {
+    "method": "8 orthographic directions per adjacent pair: azimuth 0/45/90/135 degrees, elevation 0/30 degrees; 3x or 4x linear supersampling. Area is the mean ratio of near/far coverage (far divided by near). Dilated IoU threshold 50/255 with a 3x3 kernel. Soft IoU uses the continuous mask.",
+    "results": [
+      {
+        "asset": "Tree_FanPalm_A",
+        "near": 0,
+        "far": 1,
+        "height_px": 550,
+        "mean_area_ratio": 0.9588476542749909,
+        "mean_iou_dilate1": 0.9140710257578437,
+        "min_iou_dilate1": 0.9058634453504762,
+        "iou_soft": 0.8526289885517089
+      },
+      {
+        "asset": "Tree_FanPalm_A",
+        "near": 1,
+        "far": 2,
+        "height_px": 230,
+        "mean_area_ratio": 1.0088039912796272,
+        "mean_iou_dilate1": 0.937223272539615,
+        "min_iou_dilate1": 0.9301383261142937,
+        "iou_soft": 0.8655820935820993
+      },
+      {
+        "asset": "Tree_FanPalm_A",
+        "near": 2,
+        "far": 3,
+        "height_px": 84,
+        "mean_area_ratio": 0.9255888731987854,
+        "mean_iou_dilate1": 0.9432335688826097,
+        "min_iou_dilate1": 0.9344627730717788,
+        "iou_soft": 0.8713740897610798
+      },
+      {
+        "asset": "Tree_RoyalPalm_A",
+        "near": 0,
+        "far": 1,
+        "height_px": 550,
+        "mean_area_ratio": 0.9610429900054597,
+        "mean_iou_dilate1": 0.8898158289469531,
+        "min_iou_dilate1": 0.8832247284878864,
+        "iou_soft": 0.7324674119111435
+      },
+      {
+        "asset": "Tree_RoyalPalm_A",
+        "near": 1,
+        "far": 2,
+        "height_px": 230,
+        "mean_area_ratio": 0.9450974651082935,
+        "mean_iou_dilate1": 0.8970179735873864,
+        "min_iou_dilate1": 0.8868059275129441,
+        "iou_soft": 0.747284091220204
+      },
+      {
+        "asset": "Tree_RoyalPalm_A",
+        "near": 2,
+        "far": 3,
+        "height_px": 84,
+        "mean_area_ratio": 0.9096484527335662,
+        "mean_iou_dilate1": 0.9183572168888551,
+        "min_iou_dilate1": 0.9080654258319233,
+        "iou_soft": 0.7678360516525634
+      }
+    ]
+  }
+}

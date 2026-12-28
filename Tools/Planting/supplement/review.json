@@ -1,0 +1,189 @@
+{
+  "sha256": "66054359a99407c4c0096a98b5d3b6636404796087650a391f23af46033eb3d5",
+  "groups_sha256": "049b575b17a0551b6acbb39ddcc92adae72f1b59bb673714d44410aa56f83618",
+  "frozen_base_sha256": "e8a2fe7315ffa788a68eeb5406c89faaedd96c289915b91f2a78ba3cd7a83efd",
+  "trial_before_exact": 17422,
+  "trial_after_guard_and_group_check": 17337,
+  "final": 16898,
+  "combined_point_count": 183693,
+  "regions": {
+    "campus": {
+      "xyxy": [
+        -672,
+        -272,
+        496,
+        544
+      ],
+      "woody": 1651,
+      "herbs": 15247,
+      "count": {
+        "lawn": 0,
+        "tussock": 4925,
+        "flower": 9132,
+        "fern": 1190,
+        "shrub": 949,
+        "azalea": 702
+      }
+    },
+    "reference": {
+      "xyxy": [
+        99,
+        68,
+        151,
+        124
+      ],
+      "woody": 107,
+      "herbs": 2042,
+      "count": {
+        "lawn": 0,
+        "tussock": 703,
+        "flower": 1167,
+        "fern": 172,
+        "shrub": 52,
+        "azalea": 55
+      }
+    },
+    "east_lake": {
+      "xyxy": [
+        75,
+        -32,
+        161,
+        155
+      ],
+      "woody": 202,
+      "herbs": 2836,
+      "count": {
+        "lawn": 0,
+        "tussock": 980,
+        "flower": 1610,
+        "fern": 246,
+        "shrub": 107,
+        "azalea": 95
+      }
+    },
+    "west_lake": {
+      "xyxy": [
+        -164,
+        -62,
+        -50,
+        143
+      ],
+      "woody": 273,
+      "herbs": 2604,
+      "count": {
+        "lawn": 0,
+        "tussock": 852,
+        "flower": 1560,
+        "fern": 192,
+        "shrub": 167,
+        "azalea": 106
+      }
+    }
+  },
+  "profile": {
+    "probes": 3244416,
+    "root_misses": 0,
+    "profile_invalid": 0,
+    "max_profile_gap_mm": 0.0,
+    "max_profile_sink_mm": 46.82338237762451,
+    "max_normal_error": 2.980147106868003e-08,
+    "min_vertical_component": 0.9680665731430054,
+    "guard_recheck_rejections": {},
+    "groups": 331,
+    "woody_per_group": {
+      "3": 25,
+      "4": 102,
+      "5": 92,
+      "6": 76,
+      "7": 36
+    },
+    "pure_herb_groups": 16,
+    "woody_est_height_min_median_max_m": [
+      0.5736984243392944,
+      0.9096714226007462,
+      1.113347524702549
+    ]
+  },
+  "spacing": {
+    "woody": {
+      "distance_to_old_trees_bushes_herbs_m": [
+        0.8937568722757995,
+        0.7871682786114058,
+        0.2699468167266974
+      ],
+      "nearest_neighbour_min_median_max_m": [
+        0.6708135693901118,
+        0.9219627209829011,
+        1.627887214989471
+      ]
+    },
+    "herbs": {
+      "distance_to_old_trees_bushes_herbs_m": [
+        0.40584169556751376,
+        0.4300963970464022,
+        0.20828041438949588
+      ],
+      "nearest_neighbour_min_median_max_m": [
+        0.1999969482421875,
+        0.3999977111816406,
+        1.1999969482421875
+      ]
+    },
+    "woody_to_herbs_m": 0.4999725347757667
+  },
+  "frustum_at_16_9": {
+    "1": {
+      "20": [
+        8,
+        81
+      ],
+      "30": [
+        20,
+        189
+      ],
+      "40": [
+        20,
+        191
+      ],
+      "60": [
+        20,
+        191
+      ],
+      "100": [
+        42,
+        397
+      ],
+      "160": [
+        59,
+        582
+      ]
+    },
+    "2": {
+      "20": [
+        9,
+        140
+      ],
+      "30": [
+        29,
+        662
+      ],
+      "40": [
+        63,
+        1232
+      ],
+      "60": [
+        95,
+        1721
+      ],
+      "100": [
+        128,
+        2014
+      ],
+      "160": [
+        138,
+        2101
+      ]
+    }
+  },
+  "qa_peak_MB": 309.9
+}

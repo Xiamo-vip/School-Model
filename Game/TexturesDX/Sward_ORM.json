@@ -1,0 +1,29 @@
+{
+ "file": "Sward_ORM.dds",
+ "width": 2048,
+ "height": 2048,
+ "mips": 12,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Sward_ORM.png": "fee08792716e64338574cddcea5268babbdcae8c8c3de4b6aba4a35d44c18929"
+ },
+ "payload": 5592432,
+ "sha256": "48941edc4a93002466c84a8fd6120d97927411352dcbb1a94ef2065d1f8e38c2",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Sward_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    1.1830500364303589,
+    1.215980052947998,
+    0.0033199999015778303,
+    0.010230000130832195
+   ],
+   "metallic_blue_max": 2
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

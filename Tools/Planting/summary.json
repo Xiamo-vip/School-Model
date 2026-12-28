@@ -1,0 +1,174 @@
+{
+  "seed": 20271227,
+  "columns": [
+    "x",
+    "y",
+    "z",
+    "nx",
+    "ny",
+    "nz",
+    "yaw_radians",
+    "uniform_scale",
+    "random_01"
+  ],
+  "types": {
+    "lawn": {
+      "before": 144971,
+      "kept": 144204,
+      "inside_reference": 2173,
+      "unique_xy": 144204,
+      "root_sink_mm": [
+        1.119,
+        3.499,
+        13.88
+      ],
+      "normal_z_min": 0.8518108129501343,
+      "scale": [
+        0.32,
+        0.8698,
+        1.3446
+      ],
+      "reference_density_m2": 1.1226,
+      "density_m2": 0.8244,
+      "radius_max": 1.6327
+    },
+    "tussock": {
+      "before": 11097,
+      "kept": 11074,
+      "inside_reference": 879,
+      "unique_xy": 11074,
+      "root_sink_mm": [
+        2.202,
+        3.717,
+        18.495
+      ],
+      "normal_z_min": 0.8901033997535706,
+      "scale": [
+        0.5507,
+        0.9175,
+        1.1699
+      ],
+      "reference_density_m2": 0.4541,
+      "density_m2": 0.0633,
+      "radius_max": 0.6026
+    },
+    "flower": {
+      "before": 8446,
+      "kept": 8436,
+      "inside_reference": 971,
+      "unique_xy": 8436,
+      "root_sink_mm": [
+        2.07,
+        2.792,
+        14.694
+      ],
+      "normal_z_min": 0.890220582485199,
+      "scale": [
+        0.6815,
+        0.9191,
+        1.1699
+      ],
+      "reference_density_m2": 0.5016,
+      "density_m2": 0.0482,
+      "radius_max": 0.4532
+    },
+    "fern": {
+      "before": 2561,
+      "kept": 2560,
+      "inside_reference": 133,
+      "unique_xy": 2560,
+      "root_sink_mm": [
+        2.962,
+        4.644,
+        15.028
+      ],
+      "normal_z_min": 0.8909180760383606,
+      "scale": [
+        0.5924,
+        0.9217,
+        1.1699
+      ],
+      "reference_density_m2": 0.0687,
+      "density_m2": 0.0146,
+      "radius_max": 0.6346
+    },
+    "shrub": {
+      "before": 305,
+      "kept": 305,
+      "inside_reference": 25,
+      "unique_xy": 305,
+      "root_sink_mm": [
+        7.93,
+        10.712,
+        29.701
+      ],
+      "normal_z_min": 0.9476761817932129,
+      "scale": [
+        0.6606,
+        0.8878,
+        1.1181
+      ],
+      "reference_density_m2": 0.0129,
+      "density_m2": 0.0017,
+      "radius_max": 1.1152
+    },
+    "azalea": {
+      "before": 216,
+      "kept": 216,
+      "inside_reference": 17,
+      "unique_xy": 216,
+      "root_sink_mm": [
+        7.285,
+        9.927,
+        13.149
+      ],
+      "normal_z_min": 0.9532395005226135,
+      "scale": [
+        0.6623,
+        0.8997,
+        1.1198
+      ],
+      "reference_density_m2": 0.0088,
+      "density_m2": 0.0012,
+      "radius_max": 0.9153
+    }
+  },
+  "grid": {
+    "step_m": 0.1,
+    "origin_m": [
+      -672,
+      -272
+    ],
+    "size_m": [
+      1168,
+      816
+    ],
+    "total": 174921.8699998458,
+    "visible_area_m2": [
+      157006.91,
+      5719.11,
+      412.02,
+      11783.83
+    ],
+    "reference_xyxy": [
+      99.0,
+      68.0,
+      151.0,
+      124.0
+    ],
+    "reference_plantable_m2": 1935.64
+  },
+  "discarded": {
+    "near_edge_float": 16,
+    "below_grade": 0,
+    "bad_root": 0,
+    "overlap": 785,
+    "total": 801
+  },
+  "total": 166795,
+  "reference_total": 4198,
+  "projection_triangles": 6293426,
+  "max_nz_error": 2.980225644044765e-08,
+  "mean_centre_coverage_m2": 1.4810783808807233,
+  "validation": "Instance centres within source triangles, barycentric tolerance 1e-5. Conservative enclosing disks against plane-clipped nonplantable projected triangles, +32 mm lateral and -6 mm height margin. Obstructions smaller than 0.0005 square metre projected area not included."
+}

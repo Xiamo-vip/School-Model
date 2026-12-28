@@ -1,0 +1,90 @@
+{
+ "sha256": "f2cc71d7236e1f6831ffb93ffcdd13e874cbd1cbabd2e98bd6c9e201d63fcc92",
+ "added": 212,
+ "ground_probes": 91796,
+ "max_above_mm": 0.0,
+ "max_sink_mm": 21.88947238599126,
+ "max_root_sink_mm": 13.726537595779797,
+ "new_max_y": 64.44999694824219,
+ "max_disk_y": 64.95688205957413,
+ "xy_sample": [
+  [
+   117.078,
+   61.6141
+  ],
+  [
+   116.2042,
+   63.2403
+  ]
+ ],
+ "old_hits": [
+  [
+   0,
+   3.772747562064302
+  ],
+  [
+   0,
+   2.1393986136702914
+  ]
+ ],
+ "new_hits": [
+  [
+   1,
+   0.5804577212827362
+  ],
+  [
+   1,
+   0.389961300549914
+  ]
+ ],
+ "before": {
+  "V14 · L34｜东岸 · 双层步道、缓坡和柳树坪": {
+   "plantable": 291.18,
+   "nominal_m2": 110.89,
+   "interior_m2": 188.43,
+   "covered_inside_m2": 88.5,
+   "points": 207
+  },
+  "V17 · LK17G｜东湖岸线与双梯草坡": {
+   "plantable": 95.53,
+   "nominal_m2": 18.02,
+   "interior_m2": 38.53,
+   "covered_inside_m2": 12.62,
+   "points": 39
+  }
+ },
+ "after": {
+  "V14 · L34｜东岸 · 双层步道、缓坡和柳树坪": {
+   "plantable": 291.18,
+   "nominal_m2": 204.4,
+   "interior_m2": 188.43,
+   "covered_inside_m2": 169.21,
+   "points": 143
+  },
+  "V17 · LK17G｜东湖岸线与双梯草坡": {
+   "plantable": 95.53,
+   "nominal_m2": 44.53,
+   "interior_m2": 38.53,
+   "covered_inside_m2": 29.3,
+   "points": 69
+  }
+ },
+ "area": {
+  "((112.0, 60.0), (119.0, 65.0))": {
+   "plantable_m2": 35.0,
+   "before_m2": 3.84,
+   "after_m2": 28.68
+  },
+  "((112.0, 58.0), (122.0, 65.0))": {
+   "plantable_m2": 70.0,
+   "before_m2": 17.47,
+   "after_m2": 58.4
+  },
+  "((90.0, 54.0), (122.0, 65.0))": {
+   "plantable_m2": 201.23,
+   "before_m2": 64.58,
+   "after_m2": 139.67
+  }
+ },
+ "peakMB": 315.5
+}

@@ -1,0 +1,276 @@
+{
+ "file": "Leaf_BC5.dds",
+ "width": 512,
+ "height": 512,
+ "mips": 10,
+ "layers": 32,
+ "format": 83,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Canopy_NormalGL.jpg": "7fa0057a6ac1f4a0f43ee1809eecedf5c820d0b5d1c1fdc8117ce1c63258e413",
+  "Garden_NormalGL.jpg": "04e8aa02b27d40d1951097a4dc220bfb6ade1a3e0fece1f7e4345290cd742d74",
+  "Canopy_Base.png": "5d99a70d8142e178516e6743559e8c26f8b876a094ab8f347e4c3518cfe1fcef",
+  "Garden_Base.png": "ceaf117ca85223686a6bc696c4308a53c8e09cd523e377c80ddcf1fb75ea2f43"
+ },
+ "payload": 11185664,
+ "sha256": "c8fa99caec4ab5351f405fa7cd635b8a19c3b06b142a7f90d6c4b0211441fcd7",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 0,
+   "angular_samples": 77062,
+   "normal_mean_degrees": 0.8376,
+   "normal_p99_degrees": 3.95252
+  },
+  {
+   "layer": 1,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 1,
+   "angular_samples": 86377,
+   "normal_mean_degrees": 0.82017,
+   "normal_p99_degrees": 3.90184
+  },
+  {
+   "layer": 2,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 2,
+   "angular_samples": 88613,
+   "normal_mean_degrees": 0.7986,
+   "normal_p99_degrees": 3.87245
+  },
+  {
+   "layer": 3,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 3,
+   "angular_samples": 92770,
+   "normal_mean_degrees": 0.78515,
+   "normal_p99_degrees": 3.83871
+  },
+  {
+   "layer": 4,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 4,
+   "angular_samples": 69513,
+   "normal_mean_degrees": 1.00013,
+   "normal_p99_degrees": 4.21114
+  },
+  {
+   "layer": 5,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 5,
+   "angular_samples": 77590,
+   "normal_mean_degrees": 1.00252,
+   "normal_p99_degrees": 4.26091
+  },
+  {
+   "layer": 6,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 6,
+   "angular_samples": 97986,
+   "normal_mean_degrees": 1.033,
+   "normal_p99_degrees": 2.80993
+  },
+  {
+   "layer": 7,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 7,
+   "angular_samples": 68987,
+   "normal_mean_degrees": 2.49079,
+   "normal_p99_degrees": 7.63919
+  },
+  {
+   "layer": 8,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 8,
+   "angular_samples": 77338,
+   "normal_mean_degrees": 0.98743,
+   "normal_p99_degrees": 3.33158
+  },
+  {
+   "layer": 9,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 9,
+   "angular_samples": 75003,
+   "normal_mean_degrees": 0.92101,
+   "normal_p99_degrees": 3.26091
+  },
+  {
+   "layer": 10,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 10,
+   "angular_samples": 103190,
+   "normal_mean_degrees": 1.06325,
+   "normal_p99_degrees": 2.91051
+  },
+  {
+   "layer": 11,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 11,
+   "angular_samples": 88819,
+   "normal_mean_degrees": 0.96025,
+   "normal_p99_degrees": 3.65402
+  },
+  {
+   "layer": 12,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 12,
+   "angular_samples": 69931,
+   "normal_mean_degrees": 2.50107,
+   "normal_p99_degrees": 7.84348
+  },
+  {
+   "layer": 13,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 13,
+   "angular_samples": 98011,
+   "normal_mean_degrees": 0.93731,
+   "normal_p99_degrees": 3.41959
+  },
+  {
+   "layer": 14,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 14,
+   "angular_samples": 111574,
+   "normal_mean_degrees": 0.33056,
+   "normal_p99_degrees": 0.80095
+  },
+  {
+   "layer": 15,
+   "original": "Canopy_NormalGL.jpg",
+   "cell": 15,
+   "angular_samples": 133526,
+   "normal_mean_degrees": 0.32772,
+   "normal_p99_degrees": 0.90114
+  },
+  {
+   "layer": 16,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 0,
+   "angular_samples": 95517,
+   "normal_mean_degrees": 0.29871,
+   "normal_p99_degrees": 0.89875
+  },
+  {
+   "layer": 17,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 1,
+   "angular_samples": 87670,
+   "normal_mean_degrees": 0.29951,
+   "normal_p99_degrees": 0.897
+  },
+  {
+   "layer": 18,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 2,
+   "angular_samples": 98577,
+   "normal_mean_degrees": 0.82409,
+   "normal_p99_degrees": 3.93172
+  },
+  {
+   "layer": 19,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 3,
+   "angular_samples": 106735,
+   "normal_mean_degrees": 0.28146,
+   "normal_p99_degrees": 0.71526
+  },
+  {
+   "layer": 20,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 4,
+   "angular_samples": 69513,
+   "normal_mean_degrees": 1.00013,
+   "normal_p99_degrees": 4.21114
+  },
+  {
+   "layer": 21,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 5,
+   "angular_samples": 77590,
+   "normal_mean_degrees": 1.00252,
+   "normal_p99_degrees": 4.26091
+  },
+  {
+   "layer": 22,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 6,
+   "angular_samples": 97365,
+   "normal_mean_degrees": 1.05594,
+   "normal_p99_degrees": 2.97352
+  },
+  {
+   "layer": 23,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 7,
+   "angular_samples": 35014,
+   "normal_mean_degrees": 0.24928,
+   "normal_p99_degrees": 0.63551
+  },
+  {
+   "layer": 24,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 8,
+   "angular_samples": 67585,
+   "normal_mean_degrees": 0.90663,
+   "normal_p99_degrees": 3.41922
+  },
+  {
+   "layer": 25,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 9,
+   "angular_samples": 71015,
+   "normal_mean_degrees": 0.75232,
+   "normal_p99_degrees": 3.44149
+  },
+  {
+   "layer": 26,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 10,
+   "angular_samples": 123733,
+   "normal_mean_degrees": 0.43084,
+   "normal_p99_degrees": 2.01299
+  },
+  {
+   "layer": 27,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 11,
+   "angular_samples": 75080,
+   "normal_mean_degrees": 0.28968,
+   "normal_p99_degrees": 0.65162
+  },
+  {
+   "layer": 28,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 12,
+   "angular_samples": 40071,
+   "normal_mean_degrees": 0.25429,
+   "normal_p99_degrees": 0.63551
+  },
+  {
+   "layer": 29,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 13,
+   "angular_samples": 91510,
+   "normal_mean_degrees": 0.94133,
+   "normal_p99_degrees": 3.43326
+  },
+  {
+   "layer": 30,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 14,
+   "angular_samples": 111574,
+   "normal_mean_degrees": 0.33056,
+   "normal_p99_degrees": 0.80095
+  },
+  {
+   "layer": 31,
+   "original": "Garden_NormalGL.jpg",
+   "cell": 15,
+   "angular_samples": 133526,
+   "normal_mean_degrees": 0.32772,
+   "normal_p99_degrees": 0.90114
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

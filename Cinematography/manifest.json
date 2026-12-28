@@ -1,0 +1,206 @@
+{
+  "model": "Campus.blend",
+  "blender": "5.3.1",
+  "colors": "AgX / Medium High Contrast",
+  "engine": "Cycles",
+  "device": "OptiX / RTX 5070 Laptop GPU",
+  "samples_max": 768,
+  "samples_min": 32,
+  "noise_threshold": 0.011,
+  "denoise": "OIDN HIGH / RGB+albedo+normal / accurate",
+  "full": [
+    3840,
+    2160,
+    16
+  ],
+  "web": [
+    1280,
+    720,
+    8
+  ],
+  "files": {
+    "Campus.blend": "63f9cbe33e160a2b0e35d43e4f66b6ad3c9005265feab0fadda0bb014a5b025d",
+    "Cinematography/shots.json": "2747e367d07e9ff2fc64fc1056e794ecf7ae064246a74c6992c9b1f99f83e8da",
+    "Cinematography/film.py": "d68fd3f9692bb0d023b188cd72c49e57fa2d8ecd11ec6983c5850b5c682cf669",
+    "Cinematography/web.py": "58ed2b32b25817ffbf0ce0d6e64bc80b6af98eab0c2ccb574336401ea1ece7a6",
+    "Cinematography/verify.py": "227f1d71f589e49999f46e49200b47b3863964b83aca383bdee818d77f5840ba"
+  },
+  "stills": {
+    "01-waterfront": {
+      "lens_mm": 26,
+      "aperture": 7.1,
+      "focus_m": 110,
+      "seconds": 324.32,
+      "full": {
+        "bytes": 36497593,
+        "sha256": "f3bbf328e62b71a1c3893e9f8886e33309ca54d0ecda93dbd34748069df0047b"
+      },
+      "web": {
+        "bytes": 1153701,
+        "sha256": "c64e9d8bfb37485a45954d5d058b1b34d3b270dcb728eaefccf3a7a6f9284d7a"
+      },
+      "luma8_percentiles_1_50_99": [
+        14,
+        142,
+        222
+      ],
+      "luma8_le_1_pct": 0.00166,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "02-aerial": {
+      "lens_mm": 30,
+      "aperture": 8,
+      "focus_m": 314,
+      "seconds": 1003.45,
+      "full": {
+        "bytes": 43067348,
+        "sha256": "c70ca4cc43255ee9596fb4dfdd28af90071835177cca913675ef1ce611491791"
+      },
+      "web": {
+        "bytes": 1757580,
+        "sha256": "d5fc1871ea74eeff724866dcb89d7cd4e648dd8428390a1feb627224d5f56eb9"
+      },
+      "luma8_percentiles_1_50_99": [
+        41,
+        89,
+        214
+      ],
+      "luma8_le_1_pct": 0.0,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "03-spring": {
+      "lens_mm": 25,
+      "aperture": 4.5,
+      "focus_m": 10.5,
+      "seconds": 1693.98,
+      "full": {
+        "bytes": 40581880,
+        "sha256": "6b1908a141395db57ac9e8727e65c3a0b5e32c1cc12d5e08d5e7a438fffbf161"
+      },
+      "web": {
+        "bytes": 1629037,
+        "sha256": "818f305e7aff27356ec6f6cf9263a33406814710b28a3fc2b6b83102426a37d4"
+      },
+      "luma8_percentiles_1_50_99": [
+        3,
+        116,
+        222
+      ],
+      "luma8_le_1_pct": 0.66763,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "04-auditorium": {
+      "lens_mm": 31,
+      "aperture": 6.3,
+      "focus_m": 57,
+      "seconds": 869.56,
+      "full": {
+        "bytes": 35409284,
+        "sha256": "215493a83cc40f312a8b0d1dc1227ec1c16378de8211314877bd26b40ce3e569"
+      },
+      "web": {
+        "bytes": 983312,
+        "sha256": "39aaf38627a7112f24a2284026ea5d4bdf20bdb14a150b8e1282412525622895"
+      },
+      "luma8_percentiles_1_50_99": [
+        16,
+        111,
+        194
+      ],
+      "luma8_le_1_pct": 0.0,
+      "luma8_ge_254_pct": 0.0161,
+      "magenta_pct": 0.0
+    },
+    "05-boulevard": {
+      "lens_mm": 35,
+      "aperture": 6.3,
+      "focus_m": 38,
+      "seconds": 858.23,
+      "full": {
+        "bytes": 37926078,
+        "sha256": "ec731817620383bf0fa0a91185fc3643f6bc27c6449db643aa6496e874284a22"
+      },
+      "web": {
+        "bytes": 1177237,
+        "sha256": "8c241b8a044fe695a18e2fa0dd34af0835914c4435534157b95614ba62d17cc8"
+      },
+      "luma8_percentiles_1_50_99": [
+        13,
+        86,
+        212
+      ],
+      "luma8_le_1_pct": 0.00093,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "06-bough": {
+      "lens_mm": 34,
+      "aperture": 3.5,
+      "focus_m": 2.7,
+      "seconds": 996.95,
+      "full": {
+        "bytes": 36884665,
+        "sha256": "d82ae3a49b6415f9e7b6dd40b852465e8aff1094fcc91f67c7493c71f6ece13a"
+      },
+      "web": {
+        "bytes": 1428251,
+        "sha256": "612fe4ecb944dcdf3c3352a5b28d6debabdd7f902a9f3ecde4769d57915b7fe1"
+      },
+      "luma8_percentiles_1_50_99": [
+        20,
+        130,
+        218
+      ],
+      "luma8_le_1_pct": 7e-05,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "07-hydrangea": {
+      "lens_mm": 35,
+      "aperture": 3.8,
+      "focus_m": 3.5,
+      "seconds": 604.29,
+      "full": {
+        "bytes": 39117177,
+        "sha256": "ba6955e88f88e09beead7c7f8a80ac256b24baa0ee8a1073e3c8dc07a0a9de50"
+      },
+      "web": {
+        "bytes": 1604913,
+        "sha256": "2593889264a8e9fbea4d6c7453096e62a508191b048fc3df606c0f770f23d301"
+      },
+      "luma8_percentiles_1_50_99": [
+        5,
+        109,
+        211
+      ],
+      "luma8_le_1_pct": 0.30967,
+      "luma8_ge_254_pct": 0.0,
+      "magenta_pct": 0.0
+    },
+    "08-dusk": {
+      "lens_mm": 26,
+      "aperture": 7.1,
+      "focus_m": 110,
+      "seconds": 432.52,
+      "full": {
+        "bytes": 31339782,
+        "sha256": "dde3f8584195199b91905f0108b18471c68cef32cdb8593abe7ae09058467a4e"
+      },
+      "web": {
+        "bytes": 1006513,
+        "sha256": "40dbb2ac54900f4bda2b8a777b9ea6bb9fd7e2630e425973b727162ca12f6ce9"
+      },
+      "luma8_percentiles_1_50_99": [
+        3,
+        122,
+        252
+      ],
+      "luma8_le_1_pct": 0.55371,
+      "luma8_ge_254_pct": 0.48949,
+      "magenta_pct": 0.0
+    }
+  }
+}

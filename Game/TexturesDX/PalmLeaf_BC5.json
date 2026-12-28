@@ -1,0 +1,25 @@
+{
+ "file": "PalmLeaf_BC5.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 83,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "PalmLeaf_NormalGL.jpg": "3e3646f56ee0aba675f6716e76629ec7e988b29eb3db635e37bbe91ba8234ccb"
+ },
+ "payload": 1398128,
+ "sha256": "90bfe5f2c9adef5ea5b549e8d37fcf2175fc71dcdc4d2c19445310f08c7c0795",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "PalmLeaf_NormalGL.jpg",
+   "cell": 0,
+   "angular_samples": 1048576,
+   "normal_mean_degrees": 0.65864,
+   "normal_p99_degrees": 2.68955
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

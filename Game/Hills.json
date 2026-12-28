@@ -1,0 +1,722 @@
+{
+  "path": "Hills.glb",
+  "file_bytes": 42519340,
+  "sha256": "e4941abad3ebfa390c219a74b4a37fb22110715e9e234fef3e283600e61ba73e",
+  "materials": 6,
+  "textures": {
+    "Tree_MassonPine_A_Views.png": [
+      2048,
+      1024
+    ],
+    "Bark_Base.jpg": [
+      2048,
+      2048
+    ],
+    "Bark_ORM.png": [
+      2048,
+      2048
+    ],
+    "Bark_NormalGL.jpg": [
+      2048,
+      2048
+    ],
+    "Canopy_Base.png": [
+      2048,
+      2048
+    ],
+    "Canopy_ORM.png": [
+      2048,
+      2048
+    ],
+    "Canopy_NormalGL.jpg": [
+      2048,
+      2048
+    ],
+    "Tree_MassonPine_B_Views.png": [
+      2048,
+      1024
+    ],
+    "Tree_Schima_A_Views.png": [
+      2048,
+      1024
+    ],
+    "Tree_Sweetgum_A_Views.png": [
+      2048,
+      1024
+    ]
+  },
+  "prototypes": [
+    {
+      "name": "Tree_MassonPine_A_Collision",
+      "triangles": 28,
+      "vertices": 16,
+      "render_vertices": 48,
+      "draw_sections": 1,
+      "slots": 0,
+      "geometry_bytes": 1320,
+      "bounds": [
+        [
+          -0.20791999995708466,
+          0.0,
+          -0.20791999995708466
+        ],
+        [
+          0.20791999995708466,
+          3.4636740684509277,
+          0.20791999995708466
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_MassonPine_A_Impostor",
+      "triangles": 2,
+      "vertices": 4,
+      "render_vertices": 4,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 268,
+      "bounds": [
+        [
+          -2.6950879096984863,
+          0.0,
+          -0.0
+        ],
+        [
+          2.6950879096984863,
+          12.826000213623047,
+          -0.0
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_MassonPine_A_LOD0",
+      "triangles": 28098,
+      "vertices": 27096,
+      "render_vertices": 30128,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 2217292,
+      "bounds": [
+        [
+          -2.641822576522827,
+          0.0,
+          -2.4229443073272705
+        ],
+        [
+          2.598177194595337,
+          12.826000213623047,
+          2.469038248062134
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 1364,
+      "single_blades": 568,
+      "coverage": 0.3356
+    },
+    {
+      "name": "Tree_MassonPine_A_LOD1",
+      "triangles": 11026,
+      "vertices": 11572,
+      "render_vertices": 13121,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 958384,
+      "bounds": [
+        [
+          -2.641822576522827,
+          0.0,
+          -2.4229443073272705
+        ],
+        [
+          2.598177194595337,
+          12.826000213623047,
+          2.469038248062134
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 818,
+      "single_blades": 0,
+      "coverage": 0.3411
+    },
+    {
+      "name": "Tree_MassonPine_A_LOD2",
+      "triangles": 3888,
+      "vertices": 4525,
+      "render_vertices": 4878,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 355032,
+      "bounds": [
+        [
+          -2.641822576522827,
+          0.0,
+          -2.4229443073272705
+        ],
+        [
+          2.598177194595337,
+          12.826000213623047,
+          2.469038248062134
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 557,
+      "single_blades": 0,
+      "coverage": 0.3062
+    },
+    {
+      "name": "Tree_MassonPine_A_LOD3",
+      "triangles": 910,
+      "vertices": 1348,
+      "render_vertices": 1416,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 101748,
+      "bounds": [
+        [
+          -2.641822576522827,
+          0.0,
+          -2.4229443073272705
+        ],
+        [
+          2.598177194595337,
+          12.826000213623047,
+          2.469038248062134
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 258,
+      "single_blades": 0,
+      "coverage": 0.2901
+    },
+    {
+      "name": "Tree_MassonPine_B_Collision",
+      "triangles": 28,
+      "vertices": 16,
+      "render_vertices": 48,
+      "draw_sections": 1,
+      "slots": 0,
+      "geometry_bytes": 1320,
+      "bounds": [
+        [
+          -0.23955999314785004,
+          0.0,
+          -0.23955999314785004
+        ],
+        [
+          0.26504507660865784,
+          3.7526841163635254,
+          0.23955999314785004
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_MassonPine_B_Impostor",
+      "triangles": 2,
+      "vertices": 4,
+      "render_vertices": 4,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 268,
+      "bounds": [
+        [
+          -3.263705253601074,
+          0.0,
+          -0.0
+        ],
+        [
+          3.263705253601074,
+          11.927000045776367,
+          -0.0
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_MassonPine_B_LOD0",
+      "triangles": 28080,
+      "vertices": 28732,
+      "render_vertices": 31121,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 2284708,
+      "bounds": [
+        [
+          -2.72463059425354,
+          0.0,
+          -3.1732919216156006
+        ],
+        [
+          2.63909912109375,
+          11.927000045776367,
+          2.596708059310913
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 1015,
+      "single_blades": 2030,
+      "coverage": 0.3333
+    },
+    {
+      "name": "Tree_MassonPine_B_LOD1",
+      "triangles": 10698,
+      "vertices": 11722,
+      "render_vertices": 12923,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 942952,
+      "bounds": [
+        [
+          -2.72463059425354,
+          0.0,
+          -3.1732919216156006
+        ],
+        [
+          2.63909912109375,
+          11.927000045776367,
+          2.596708059310913
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 836,
+      "single_blades": 222,
+      "coverage": 0.3384
+    },
+    {
+      "name": "Tree_MassonPine_B_LOD2",
+      "triangles": 3888,
+      "vertices": 4805,
+      "render_vertices": 5078,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 368632,
+      "bounds": [
+        [
+          -2.72463059425354,
+          0.0,
+          -3.1732919216156006
+        ],
+        [
+          2.63909912109375,
+          11.927000045776367,
+          2.596708059310913
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 647,
+      "single_blades": 0,
+      "coverage": 0.3056
+    },
+    {
+      "name": "Tree_MassonPine_B_LOD3",
+      "triangles": 910,
+      "vertices": 1363,
+      "render_vertices": 1416,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 101748,
+      "bounds": [
+        [
+          -2.72463059425354,
+          0.0,
+          -3.1732919216156006
+        ],
+        [
+          2.63909912109375,
+          11.927000045776367,
+          2.596708059310913
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 258,
+      "single_blades": 0,
+      "coverage": 0.292
+    },
+    {
+      "name": "Tree_Schima_A_Collision",
+      "triangles": 28,
+      "vertices": 16,
+      "render_vertices": 48,
+      "draw_sections": 1,
+      "slots": 0,
+      "geometry_bytes": 1320,
+      "bounds": [
+        [
+          -0.21017999947071075,
+          0.0,
+          -0.21017999947071075
+        ],
+        [
+          0.21017999947071075,
+          2.295599937438965,
+          0.21017999947071075
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_Schima_A_Impostor",
+      "triangles": 2,
+      "vertices": 4,
+      "render_vertices": 4,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 268,
+      "bounds": [
+        [
+          -4.087935447692871,
+          0.0,
+          -0.0
+        ],
+        [
+          4.087935447692871,
+          9.600000381469727,
+          -0.0
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_Schima_A_LOD0",
+      "triangles": 28100,
+      "vertices": 27939,
+      "render_vertices": 30707,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 2256676,
+      "bounds": [
+        [
+          -2.5302276611328125,
+          0.0,
+          -3.839827299118042
+        ],
+        [
+          2.6671900749206543,
+          9.600000381469727,
+          2.6801724433898926
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 1249,
+      "single_blades": 1149,
+      "coverage": 0.4795
+    },
+    {
+      "name": "Tree_Schima_A_LOD1",
+      "triangles": 10700,
+      "vertices": 11518,
+      "render_vertices": 12887,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 940516,
+      "bounds": [
+        [
+          -2.5302276611328125,
+          0.0,
+          -3.839827060699463
+        ],
+        [
+          2.6671900749206543,
+          9.600000381469727,
+          2.6801724433898926
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 836,
+      "single_blades": 78,
+      "coverage": 0.4584
+    },
+    {
+      "name": "Tree_Schima_A_LOD2",
+      "triangles": 3888,
+      "vertices": 4706,
+      "render_vertices": 5008,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 363872,
+      "bounds": [
+        [
+          -2.5302276611328125,
+          0.0,
+          -3.839827299118042
+        ],
+        [
+          2.6671900749206543,
+          9.600000381469727,
+          2.6801724433898926
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 614,
+      "single_blades": 0,
+      "coverage": 0.443
+    },
+    {
+      "name": "Tree_Schima_A_LOD3",
+      "triangles": 908,
+      "vertices": 1364,
+      "render_vertices": 1414,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 101600,
+      "bounds": [
+        [
+          -2.5302276611328125,
+          0.0,
+          -3.839827060699463
+        ],
+        [
+          2.6671900749206543,
+          9.600000381469727,
+          2.6801724433898926
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 258,
+      "single_blades": 0,
+      "coverage": 0.4131
+    },
+    {
+      "name": "Tree_Sweetgum_A_Collision",
+      "triangles": 28,
+      "vertices": 16,
+      "render_vertices": 48,
+      "draw_sections": 1,
+      "slots": 0,
+      "geometry_bytes": 1320,
+      "bounds": [
+        [
+          -0.19661998748779297,
+          0.0,
+          -0.19661998748779297
+        ],
+        [
+          0.19661998748779297,
+          2.3647499084472656,
+          0.19661998748779297
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_Sweetgum_A_Impostor",
+      "triangles": 2,
+      "vertices": 4,
+      "render_vertices": 4,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 268,
+      "bounds": [
+        [
+          -3.789325714111328,
+          0.0,
+          -0.0
+        ],
+        [
+          3.789325714111328,
+          9.3100004196167,
+          -0.0
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Tree_Sweetgum_A_LOD0",
+      "triangles": 28100,
+      "vertices": 28440,
+      "render_vertices": 30985,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 2275580,
+      "bounds": [
+        [
+          -3.661770820617676,
+          0.0,
+          -3.7775092124938965
+        ],
+        [
+          2.9991071224212646,
+          9.3100004196167,
+          3.002490758895874
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 1090,
+      "single_blades": 1722,
+      "coverage": 0.4686
+    },
+    {
+      "name": "Tree_Sweetgum_A_LOD1",
+      "triangles": 10698,
+      "vertices": 11657,
+      "render_vertices": 12942,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 944244,
+      "bounds": [
+        [
+          -3.661770820617676,
+          0.0,
+          -3.7775092124938965
+        ],
+        [
+          2.9991071224212646,
+          9.3100004196167,
+          3.002490758895874
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 836,
+      "single_blades": 161,
+      "coverage": 0.4625
+    },
+    {
+      "name": "Tree_Sweetgum_A_LOD2",
+      "triangles": 3888,
+      "vertices": 4781,
+      "render_vertices": 5064,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 367680,
+      "bounds": [
+        [
+          -3.661770820617676,
+          0.0,
+          -3.7775089740753174
+        ],
+        [
+          2.9991071224212646,
+          9.3100004196167,
+          3.002490758895874
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 638,
+      "single_blades": 0,
+      "coverage": 0.4473
+    },
+    {
+      "name": "Tree_Sweetgum_A_LOD3",
+      "triangles": 896,
+      "vertices": 1355,
+      "render_vertices": 1402,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 100712,
+      "bounds": [
+        [
+          -3.661770820617676,
+          0.0,
+          -3.7775092124938965
+        ],
+        [
+          2.9991071224212646,
+          9.3100004196167,
+          3.002490758895874
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0.0,
+      "foliage_cards": 258,
+      "single_blades": 0,
+      "coverage": 0.4106
+    }
+  ]
+}

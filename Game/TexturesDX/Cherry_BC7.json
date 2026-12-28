@@ -1,0 +1,28 @@
+{
+ "file": "Cherry_BC7.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Cherry_Base.jpg": "27a004a57e761e8eff6d47814c6ad0369134661ef445a964b2e4f1f819c23fa9"
+ },
+ "payload": 1398128,
+ "sha256": "4269857cc561818d5d35484fd1d27923e7a1d3d8a07f71151f6c258b62a80fec",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Cherry_Base.jpg",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.9603400230407715,
+    0.762719988822937,
+    0.9161099791526794,
+    0.22450000047683716
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

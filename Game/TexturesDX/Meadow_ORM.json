@@ -1,0 +1,29 @@
+{
+ "file": "Meadow_ORM.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Meadow_ORM.png": "1974aa3eefb319b4c8d6b6a44ca7ec30e7a17d03b4eaf594be1ecde2d720b595"
+ },
+ "payload": 1398128,
+ "sha256": "c2e78ec61b1630f3b1543a60ab373d026112e0ed75de4154eefe11cb4f654792",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Meadow_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.18178999423980713,
+    0.14196999371051788,
+    0.013299999758601189,
+    0.11585000157356262
+   ],
+   "metallic_blue_max": 2
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

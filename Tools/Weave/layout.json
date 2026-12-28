@@ -1,0 +1,882 @@
+{
+ "seed": 2026122716,
+ "forms": [
+  "Shrub_Evergreen_A_LOD0",
+  "Shrub_Evergreen_B_LOD0",
+  "Shrub_Evergreen_C_LOD0",
+  "Shrub_Azalea_A_LOD0",
+  "Shrub_Azalea_B_LOD0",
+  "Shrub_Azalea_C_LOD0"
+ ],
+ "stats": {
+  "candidates": 12159,
+  "centre_ok": 4612,
+  "feet_ok": 4597,
+  "final": 1822,
+  "unique_shrub_forms": {
+   "Shrub_Evergreen_A_LOD0": 586,
+   "Shrub_Evergreen_B_LOD0": 332,
+   "Shrub_Evergreen_C_LOD0": 588,
+   "Shrub_Azalea_A_LOD0": 109,
+   "Shrub_Azalea_B_LOD0": 71,
+   "Shrub_Azalea_C_LOD0": 136
+  },
+  "new_root_min_separation_m": 0.3900337333964614,
+  "old_woody_min_separation_m": 0.23540183723430916,
+  "supporting_samples": 111750,
+  "lowest_measured_foot_embed_mm": 12.999524813150032,
+  "max_embed_mm": 119.83643909812614,
+  "min_normal_z": 0.5206989049911499,
+  "by_id": {
+   "1": 2,
+   "2": 11,
+   "3": 4,
+   "4": 6,
+   "5": 28,
+   "6": 6,
+   "7": 1,
+   "8": 9,
+   "9": 16,
+   "10": 20,
+   "11": 43,
+   "12": 172,
+   "13": 206,
+   "14": 3,
+   "15": 2,
+   "16": 4,
+   "17": 7,
+   "18": 3,
+   "19": 10,
+   "20": 13,
+   "21": 9,
+   "22": 178,
+   "23": 179,
+   "24": 13,
+   "25": 0,
+   "26": 65,
+   "27": 66,
+   "28": 5,
+   "29": 4,
+   "30": 38,
+   "31": 38,
+   "32": 112,
+   "33": 54,
+   "34": 44,
+   "35": 59,
+   "36": 17,
+   "37": 98,
+   "38": 33,
+   "39": 47,
+   "40": 32,
+   "41": 38,
+   "42": 115,
+   "43": 12
+  },
+  "model_scale_min": [
+   0.6030842661857605,
+   0.47352108359336853,
+   0.3361785411834717
+  ],
+  "model_scale_max": [
+   1.0636385679244995,
+   1.0487419366836548,
+   1.0507351160049438
+  ],
+  "spaced_for_older_roots_count": 3,
+  "min_distance_to_adjusted_shrubs": 0.19278323188257077
+ },
+ "ground_labels": {
+  "18": "V14 · SW05｜拓展场 · 草堤台地和下口片石",
+  "20": "V14 · SW07｜拓展场 · 双木屋、电房与山墙门廊",
+  "26": "V14 · ST02｜至善路 · 分仓挡墙和山路两侧整坡",
+  "28": "V14 · ST03｜三色慢行 · 竹苑三折石阶与红色支路",
+  "34": "V14 · ST05｜0643 林场 · 北坡错层与上下道路基床"
+ },
+ "sha256": "8a4335ea8b5227e25eb2af858d92fb49422ea47d91a690c7263f2fd9173ccd12",
+ "archives": [
+  {
+   "name": "V14 · SW08｜拓展场 · 横木条、窄窗和栏板",
+   "mesh": "59",
+   "total": 81236,
+   "pre_sha256": "9b9c5e490ee43d7a500a1ac7bdb8fac536a9b3af65ad8dfefb72b09f2e691aab",
+   "turf_face_ranges": [],
+   "trim_ranges": [
+    [
+     4128,
+     7148
+    ],
+    [
+     9416,
+     11236
+    ],
+    [
+     12748,
+     13956
+    ],
+    [
+     15308,
+     62192
+    ],
+    [
+     62248,
+     72596
+    ],
+    [
+     79280,
+     79848
+    ],
+    [
+     80244,
+     81236
+    ]
+   ],
+   "removal_by_material": {
+    "MW · grassDark": 13584,
+    "MW · leaf": 19959,
+    "MW · olive": 16021,
+    "MW · herb": 6160,
+    "V14 · palm": 7693,
+    "MW · bark": 1239,
+    "V14 · tileRed": 44,
+    "V14 · oldBrick": 76,
+    "V14 · tileRust": 64
+   },
+   "hidden_faces": 64840,
+   "hidden_triangles": 107704,
+   "supporting_faces": 0,
+   "retained_original": 16396
+  },
+  {
+   "name": "V14 · STD2｜至善路 · 临空格栏、肩石和植被基座",
+   "mesh": "60",
+   "total": 12164,
+   "pre_sha256": "77859db7d2056eba87fc024f501dad436bd18ab6a2cc15cc55bb09c877e5548f",
+   "turf_face_ranges": [],
+   "trim_ranges": [
+    [
+     0,
+     1172
+    ],
+    [
+     8534,
+     12164
+    ]
+   ],
+   "removal_by_material": {
+    "MW · leaf": 2112,
+    "MW · olive": 1358,
+    "MW · grassDark": 1088,
+    "MW · herb": 244
+   },
+   "hidden_faces": 4802,
+   "hidden_triangles": 9628,
+   "supporting_faces": 0,
+   "retained_original": 7362
+  },
+  {
+   "name": "V14 · STD4｜三色慢行 · 雨篦、砖缝与白干",
+   "mesh": "61",
+   "total": 21413,
+   "pre_sha256": "bb108e8a061256c1301d38a4feb07961b5d6e6e2448097211fbaa45a89f279cc",
+   "turf_face_ranges": [],
+   "trim_ranges": [
+    [
+     1408,
+     1964
+    ],
+    [
+     2085,
+     2669
+    ],
+    [
+     2789,
+     5403
+    ],
+    [
+     9756,
+     12796
+    ]
+   ],
+   "removal_by_material": {
+    "MW · grassDark": 1184,
+    "MW · leaf": 2943,
+    "MW · olive": 1920,
+    "MW · herb": 747
+   },
+   "hidden_faces": 6794,
+   "hidden_triangles": 13648,
+   "supporting_faces": 0,
+   "retained_original": 14619
+  },
+  {
+   "name": "V14 · STD8｜0643 观松苑 · 方灯、地栽与绿篱",
+   "mesh": "63",
+   "total": 67380,
+   "pre_sha256": "3b11144fda1c37f3656381786ed7c3983399d3436b2393721c0b007a5eb37800",
+   "turf_face_ranges": [
+    [
+     12253,
+     12519
+    ]
+   ],
+   "trim_ranges": [
+    [
+     11871,
+     11963
+    ],
+    [
+     13798,
+     16240
+    ]
+   ],
+   "removal_by_material": {
+    "MW · grassDark": 658,
+    "MW · leaf": 1226,
+    "MW · olive": 650
+   },
+   "hidden_faces": 2534,
+   "hidden_triangles": 5110,
+   "supporting_faces": 266,
+   "retained_original": 64580
+  }
+ ],
+ "extra_ranges": {
+  "59": {
+   "stair_weed": [
+    71888,
+    72596
+   ],
+   "folded_shoots": [
+    44846,
+    62192
+   ]
+  }
+ },
+ "method": "Masks use zero-based half-open original polygon spans. The ST08 shelf (#25) and only surveyed supporting strips are not deleted. Turf replaces their material non-destructively. All planted stems are sampled over their actual GLB base vertices + centre, not a screen-space projection.",
+ "guide": {
+  "wall_count": 31,
+  "bed_count": 12,
+  "rib_count": 2388,
+  "wall_quads": 14142,
+  "three_leaf_groups": 2600,
+  "mass_roof_polygons": 6908,
+  "stems": 6454,
+  "mass_leaf_faces": 25816,
+  "total_parts": [
+   142755,
+   14142,
+   7800,
+   62,
+   6908,
+   6454,
+   25816
+  ],
+  "selected_faces": 61182,
+  "retained_faces": 142755,
+  "selected_triangles": 116096,
+  "selected_vertices": 238460,
+  "shared_vertices_with_kept": 0,
+  "wall_length_xy_m": 931.7082640776472,
+  "terrain_hits": 9942,
+  "terrain_missing": 1
+ },
+ "guide_sha256": "8f464f06e233a41e3d568cb95e78c1f605d1430356da83734087a8bb85590b3b",
+ "terrain_sha256": "c7f67a04e6c19391fb0b82647243daf3ca64f57e0d238644e7a0e71085377460",
+ "terrain_slots": 129,
+ "references": [
+  {
+   "id": 1,
+   "mesh": 59,
+   "range": [
+    4128,
+    5036
+   ],
+   "guide": "拓展石阶",
+   "source_line": 483,
+   "sections": 54,
+   "length_xy_m": 10.9353094470547
+  },
+  {
+   "id": 2,
+   "mesh": 59,
+   "range": [
+    5036,
+    5614
+   ],
+   "guide": "拓展木屋",
+   "source_line": 487,
+   "sections": 39,
+   "length_xy_m": 8.893929140471954
+  },
+  {
+   "id": 3,
+   "mesh": 59,
+   "range": [
+    5614,
+    6498
+   ],
+   "guide": "拓展石阶",
+   "source_line": 483,
+   "sections": 54,
+   "length_xy_m": 11.063999999999991
+  },
+  {
+   "id": 4,
+   "mesh": 59,
+   "range": [
+    6498,
+    7148
+   ],
+   "guide": "拓展木屋",
+   "source_line": 487,
+   "sections": 39,
+   "length_xy_m": 7.766578053393829
+  },
+  {
+   "id": 5,
+   "mesh": 59,
+   "range": [
+    9416,
+    11236
+   ],
+   "guide": "拓展坡下",
+   "source_line": 498,
+   "sections": 112,
+   "length_xy_m": 42.305240130336244
+  },
+  {
+   "id": 6,
+   "mesh": 59,
+   "range": [
+    12748,
+    13956
+   ],
+   "guide": "拓展坡下",
+   "source_line": 498,
+   "sections": 74,
+   "length_xy_m": 12.161497521884924
+  },
+  {
+   "id": 7,
+   "mesh": 59,
+   "range": [
+    79280,
+    79384
+   ],
+   "guide": "配电房边缘",
+   "source_line": 702,
+   "sections": 8,
+   "length_xy_m": 1.4003240348923005
+  },
+  {
+   "id": 8,
+   "mesh": 59,
+   "range": [
+    79384,
+    79848
+   ],
+   "guide": "配电房边缘",
+   "source_line": 702,
+   "sections": 32,
+   "length_xy_m": 6.501948398631783
+  },
+  {
+   "id": 9,
+   "mesh": 59,
+   "range": [
+    80244,
+    81236
+   ],
+   "guide": "三色下阶",
+   "source_line": 718,
+   "sections": 60,
+   "length_xy_m": 12.284000000000002
+  },
+  {
+   "id": 10,
+   "mesh": 60,
+   "range": [
+    0,
+    1172
+   ],
+   "guide": "分岔三角带",
+   "source_line": 782,
+   "sections": 74,
+   "length_xy_m": 15.089159017584167
+  },
+  {
+   "id": 11,
+   "mesh": 60,
+   "range": [
+    8534,
+    8908
+   ],
+   "guide": "慢行内缘",
+   "source_line": 825,
+   "sections": 63,
+   "length_xy_m": 29.59851624217392
+  },
+  {
+   "id": 12,
+   "mesh": 60,
+   "range": [
+    8908,
+    10350
+   ],
+   "guide": "慢行内缘",
+   "source_line": 825,
+   "sections": 241,
+   "length_xy_m": 113.90453925508962
+  },
+  {
+   "id": 13,
+   "mesh": 60,
+   "range": [
+    10350,
+    12164
+   ],
+   "guide": "慢行外缘",
+   "source_line": 826,
+   "sections": 303,
+   "length_xy_m": 143.0400168614225
+  },
+  {
+   "id": 14,
+   "mesh": 61,
+   "range": [
+    1408,
+    1692
+   ],
+   "guide": "入山下口",
+   "source_line": 1271,
+   "sections": 18,
+   "length_xy_m": 3.495988044935567
+  },
+  {
+   "id": 15,
+   "mesh": 61,
+   "range": [
+    1692,
+    1964
+   ],
+   "guide": "入山下口",
+   "source_line": 1271,
+   "sections": 18,
+   "length_xy_m": 3.563349178010864
+  },
+  {
+   "id": 16,
+   "mesh": 61,
+   "range": [
+    2085,
+    2669
+   ],
+   "guide": "东缘上口",
+   "source_line": 1303,
+   "sections": 36,
+   "length_xy_m": 7.150444080894622
+  },
+  {
+   "id": 17,
+   "mesh": 61,
+   "range": [
+    2789,
+    2863
+   ],
+   "guide": "东侧沿栏",
+   "source_line": 1307,
+   "sections": 13,
+   "length_xy_m": 5.5595401221584
+  },
+  {
+   "id": 18,
+   "mesh": 61,
+   "range": [
+    2863,
+    2937
+   ],
+   "guide": "东侧沿栏",
+   "source_line": 1307,
+   "sections": 13,
+   "length_xy_m": 5.543273002718052
+  },
+  {
+   "id": 19,
+   "mesh": 61,
+   "range": [
+    2937,
+    3791
+   ],
+   "guide": "至善路坡下绿带",
+   "source_line": 1315,
+   "sections": 51,
+   "length_xy_m": 10.31709367923575
+  },
+  {
+   "id": 20,
+   "mesh": 61,
+   "range": [
+    3791,
+    4591
+   ],
+   "guide": "至善路坡下绿带",
+   "source_line": 1315,
+   "sections": 52,
+   "length_xy_m": 10.628132922344054
+  },
+  {
+   "id": 21,
+   "mesh": 61,
+   "range": [
+    4591,
+    5403
+   ],
+   "guide": "至善路坡下绿带",
+   "source_line": 1315,
+   "sections": 54,
+   "length_xy_m": 10.93910839482237
+  },
+  {
+   "id": 22,
+   "mesh": 61,
+   "range": [
+    9756,
+    11270
+   ],
+   "guide": "竹苑临崖",
+   "source_line": 1382,
+   "sections": 253,
+   "length_xy_m": 119.37628725093887
+  },
+  {
+   "id": 23,
+   "mesh": 61,
+   "range": [
+    11270,
+    12796
+   ],
+   "guide": "竹苑上坡",
+   "source_line": 1383,
+   "sections": 255,
+   "length_xy_m": 120.20432437349817
+  },
+  {
+   "id": 24,
+   "mesh": 63,
+   "range": [
+    11871,
+    11963
+   ],
+   "guide": "候息坪外绿篱",
+   "source_line": 2096,
+   "sections": 16,
+   "length_xy_m": 7.3337979036622665
+  },
+  {
+   "id": 25,
+   "mesh": 63,
+   "range": [
+    12253,
+    12519
+   ],
+   "guide": "候息坪外绿篱",
+   "source_line": 2096,
+   "sections": 45,
+   "length_xy_m": 20.735394209033082
+  },
+  {
+   "id": 26,
+   "mesh": 63,
+   "range": [
+    13798,
+    14526
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 122,
+   "length_xy_m": 57.35538480172582
+  },
+  {
+   "id": 27,
+   "mesh": 63,
+   "range": [
+    14526,
+    15254
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 122,
+   "length_xy_m": 57.41686513443441
+  },
+  {
+   "id": 28,
+   "mesh": 63,
+   "range": [
+    15254,
+    15316
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 11,
+   "length_xy_m": 4.798749442227583
+  },
+  {
+   "id": 29,
+   "mesh": 63,
+   "range": [
+    15316,
+    15378
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 11,
+   "length_xy_m": 4.835372050872593
+  },
+  {
+   "id": 30,
+   "mesh": 63,
+   "range": [
+    15378,
+    15812
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 73,
+   "length_xy_m": 34.03154327010056
+  },
+  {
+   "id": 31,
+   "mesh": 63,
+   "range": [
+    15812,
+    16240
+   ],
+   "guide": "上层石径绿篱",
+   "source_line": 2116,
+   "sections": 72,
+   "length_xy_m": 33.47855811309829
+  },
+  {
+   "id": 32,
+   "mesh": 59,
+   "range": [
+    15308,
+    21943
+   ],
+   "source_line": 956,
+   "grid_shape": [
+    56,
+    22,
+    4
+   ],
+   "stems": 1096
+  },
+  {
+   "id": 33,
+   "mesh": 59,
+   "range": [
+    21943,
+    26323
+   ],
+   "source_line": 957,
+   "grid_shape": [
+    56,
+    15,
+    4
+   ],
+   "stems": 722
+  },
+  {
+   "id": 34,
+   "mesh": 59,
+   "range": [
+    26323,
+    28186
+   ],
+   "source_line": 958,
+   "grid_shape": [
+    27,
+    14,
+    4
+   ],
+   "stems": 305
+  },
+  {
+   "id": 35,
+   "mesh": 59,
+   "range": [
+    28186,
+    33018
+   ],
+   "source_line": 959,
+   "grid_shape": [
+    52,
+    18,
+    4
+   ],
+   "stems": 793
+  },
+  {
+   "id": 36,
+   "mesh": 59,
+   "range": [
+    33018,
+    34336
+   ],
+   "source_line": 960,
+   "grid_shape": [
+    10,
+    28,
+    4
+   ],
+   "stems": 215
+  },
+  {
+   "id": 37,
+   "mesh": 59,
+   "range": [
+    34336,
+    35806
+   ],
+   "source_line": 961,
+   "grid_shape": [
+    10,
+    31,
+    4
+   ],
+   "stems": 240
+  },
+  {
+   "id": 38,
+   "mesh": 59,
+   "range": [
+    35806,
+    38871
+   ],
+   "source_line": 962,
+   "grid_shape": [
+    31,
+    19,
+    4
+   ],
+   "stems": 505
+  },
+  {
+   "id": 39,
+   "mesh": 59,
+   "range": [
+    38871,
+    42309
+   ],
+   "source_line": 963,
+   "grid_shape": [
+    27,
+    24,
+    4
+   ],
+   "stems": 568
+  },
+  {
+   "id": 40,
+   "mesh": 59,
+   "range": [
+    42309,
+    44846
+   ],
+   "source_line": 964,
+   "grid_shape": [
+    24,
+    20,
+    4
+   ],
+   "stems": 420
+  },
+  {
+   "id": 41,
+   "mesh": 59,
+   "range": [
+    62248,
+    64574
+   ],
+   "source_line": 1008,
+   "grid_shape": [
+    53,
+    9,
+    4
+   ],
+   "stems": 382
+  },
+  {
+   "id": 42,
+   "mesh": 59,
+   "range": [
+    64574,
+    70210
+   ],
+   "source_line": 1009,
+   "grid_shape": [
+    59,
+    18,
+    4
+   ],
+   "stems": 930
+  },
+  {
+   "id": 43,
+   "mesh": 59,
+   "range": [
+    70210,
+    71888
+   ],
+   "source_line": 1010,
+   "grid_shape": [
+    19,
+    17,
+    4
+   ],
+   "stems": 278
+  }
+ ],
+ "bank": {
+  "seed": 2026122721,
+  "forms": [
+   "Meadow_Ophiopogon_A",
+   "Meadow_Ophiopogon_B",
+   "Meadow_Carex_A",
+   "Meadow_Carex_B",
+   "Meadow_Nephrolepis_A",
+   "Meadow_Nephrolepis_B"
+  ],
+  "stats": {
+   "candidates": 44904,
+   "centre_ok": 7397,
+   "final": 2102,
+   "ridge": 1720,
+   "steep": 692,
+   "unique_forms": {
+    "Meadow_Ophiopogon_A": 323,
+    "Meadow_Ophiopogon_B": 322,
+    "Meadow_Carex_A": 256,
+    "Meadow_Carex_B": 235,
+    "Meadow_Nephrolepis_A": 474,
+    "Meadow_Nephrolepis_B": 492
+   },
+   "new_min_separation_m": 0.2440120635805268,
+   "old_min_separation_m": 0.1972012888514931,
+   "supporting_samples": 145650,
+   "lowest_measured_foot_embed_mm": 8.999581193892325,
+   "max_embed_mm": 83.70005201870967,
+   "min_normal_z": 0.23744747042655945,
+   "by_terrain": {
+    "V14 · SW05｜拓展场 · 草堤台地和下口片石": 1720,
+    "V14 · ST05｜0643 林场 · 北坡错层与上下道路基床": 184,
+    "V14 · ST03｜三色慢行 · 竹苑三折石阶与红色支路": 133,
+    "V14 · ST02｜至善路 · 分仓挡墙和山路两侧整坡": 64,
+    "V14 · ST08｜0643 林下转角 · 石座坪与圆收边": 1
+   },
+   "spaced_for_older_roots_count": 14,
+   "min_distance_to_adjusted_shrubs": 0.1853428874000284
+  },
+  "sha256": "b52b7fc94f976bafd51088d820aa77a3d44d8f3e279bc376c013a5a4e8c7109c"
+ }
+}

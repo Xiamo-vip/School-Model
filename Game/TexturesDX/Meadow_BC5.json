@@ -1,0 +1,25 @@
+{
+ "file": "Meadow_BC5.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 83,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Meadow_NormalGL.png": "894a1c3c5452179ca3a7964ccd32ad144431219c1b3ce8b330e82f931083a7a7"
+ },
+ "payload": 1398128,
+ "sha256": "87ecdc351738893880217be82ca08c143f3d32bcc880416b0d4e32060eb0d7c0",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Meadow_NormalGL.png",
+   "cell": 0,
+   "angular_samples": 1048576,
+   "normal_mean_degrees": 0.41878,
+   "normal_p99_degrees": 2.26624
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

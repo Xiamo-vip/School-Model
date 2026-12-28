@@ -1,0 +1,28 @@
+{
+ "file": "Shrub_BC7.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Shrub_BC.jpg": "93d6776b535a5f6a9502902f9fee7663af2fc5f3c0653063a5f5ea52d49ff29a"
+ },
+ "payload": 1398128,
+ "sha256": "3db56a56b4fa2a947a91af932dbdd429024cff1358c5f6e4462f73193d5cf211",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Shrub_BC.jpg",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.30873000621795654,
+    0.3214699923992157,
+    0.3422299921512604,
+    0.17071999609470367
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

@@ -1,0 +1,1230 @@
+{
+ "format": "HJ20-DDS/1",
+ "cellSize": 512,
+ "viewFirst": {
+  "Tree_Banyan_A": 0,
+  "Tree_Bauhinia_A": 8,
+  "Tree_BlackPine_A": 16,
+  "Tree_Camphor_A": 24,
+  "Tree_Camphor_B": 32,
+  "Tree_Crape_A": 40,
+  "Tree_DawnRedwood_A": 48,
+  "Tree_FanPalm_A": 56,
+  "Tree_Flame_A": 64,
+  "Tree_Ginkgo_A": 72,
+  "Tree_Jacaranda_A": 80,
+  "Tree_Kanzan_A": 88,
+  "Tree_Kawazu_A": 96,
+  "Tree_Magnolia_A": 104,
+  "Tree_Maple_A": 112,
+  "Tree_MassonPine_A": 120,
+  "Tree_MassonPine_B": 128,
+  "Tree_Osmanthus_A": 136,
+  "Tree_Pendula_A": 144,
+  "Tree_Podocarpus_A": 152,
+  "Tree_RoyalPalm_A": 160,
+  "Tree_Schima_A": 168,
+  "Tree_Sweetgum_A": 176,
+  "Tree_Tallow_A": 184,
+  "Tree_Trumpet_A": 192,
+  "Tree_WhiteMagnolia_A": 200,
+  "Tree_Willow_A": 208,
+  "Tree_Yoshino_A": 216,
+  "Tree_Zelkova_A": 224
+ },
+ "viewArray": "View_BC7",
+ "leafArrays": [
+  "Leaf_BC7",
+  "Leaf_BC5",
+  "Leaf_ORMT"
+ ],
+ "sheets": {
+  "Canopy": 0,
+  "Garden": 16
+ },
+ "libraries": {
+  "Trees": {
+   "sha256": "f8b31d80055eba9af2d58775f4b08cdea00a8e86c12322a6f1abfa0cf044e403",
+   "materials": [
+    {
+     "mode": "view",
+     "base": 0
+    },
+    {
+     "mode": "surface",
+     "color": "Bark_BC7",
+     "normal": "Bark_BC5",
+     "packed": "Bark_ORM"
+    },
+    {
+     "mode": "blade",
+     "base": 0
+    },
+    {
+     "mode": "view",
+     "base": 8
+    },
+    {
+     "mode": "blade",
+     "base": 16
+    },
+    {
+     "mode": "view",
+     "base": 16
+    },
+    {
+     "mode": "view",
+     "base": 24
+    },
+    {
+     "mode": "view",
+     "base": 32
+    },
+    {
+     "mode": "view",
+     "base": 40
+    },
+    {
+     "mode": "surface",
+     "color": "Cherry_BC7",
+     "normal": "Cherry_BC5",
+     "packed": "Cherry_ORM"
+    },
+    {
+     "mode": "view",
+     "base": 48
+    },
+    {
+     "mode": "view",
+     "base": 56
+    },
+    {
+     "mode": "surface",
+     "color": "PalmBark_BC7",
+     "normal": "PalmBark_BC5",
+     "packed": "PalmBark_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "PalmLeaf_BC7",
+     "normal": "PalmLeaf_BC5",
+     "packed": "PalmLeaf_ORM"
+    },
+    {
+     "mode": "view",
+     "base": 64
+    },
+    {
+     "mode": "view",
+     "base": 72
+    },
+    {
+     "mode": "view",
+     "base": 80
+    },
+    {
+     "mode": "view",
+     "base": 88
+    },
+    {
+     "mode": "view",
+     "base": 96
+    },
+    {
+     "mode": "view",
+     "base": 104
+    },
+    {
+     "mode": "view",
+     "base": 112
+    },
+    {
+     "mode": "view",
+     "base": 136
+    },
+    {
+     "mode": "view",
+     "base": 144
+    },
+    {
+     "mode": "view",
+     "base": 152
+    },
+    {
+     "mode": "view",
+     "base": 160
+    },
+    {
+     "mode": "view",
+     "base": 184
+    },
+    {
+     "mode": "view",
+     "base": 192
+    },
+    {
+     "mode": "view",
+     "base": 200
+    },
+    {
+     "mode": "view",
+     "base": 208
+    },
+    {
+     "mode": "view",
+     "base": 216
+    },
+    {
+     "mode": "view",
+     "base": 224
+    }
+   ],
+   "leafVertices": 687298,
+   "leafTriangles": 524470,
+   "edgeVertices": 132354,
+   "layers": {
+    "Tree_Banyan_A_LOD0": {
+     "1": {
+      "byteOffset": 0,
+      "count": 15165
+     }
+    },
+    "Tree_Banyan_A_LOD1": {
+     "1": {
+      "byteOffset": 15165,
+      "count": 6688
+     }
+    },
+    "Tree_Banyan_A_LOD2": {
+     "1": {
+      "byteOffset": 21853,
+      "count": 3468
+     }
+    },
+    "Tree_Banyan_A_LOD3": {
+     "1": {
+      "byteOffset": 25321,
+      "count": 1204
+     }
+    },
+    "Tree_Bauhinia_A_LOD0": {
+     "1": {
+      "byteOffset": 26525,
+      "count": 19085
+     }
+    },
+    "Tree_Bauhinia_A_LOD1": {
+     "1": {
+      "byteOffset": 45610,
+      "count": 7423
+     }
+    },
+    "Tree_Bauhinia_A_LOD2": {
+     "1": {
+      "byteOffset": 53033,
+      "count": 3828
+     }
+    },
+    "Tree_Bauhinia_A_LOD3": {
+     "1": {
+      "byteOffset": 56861,
+      "count": 1204
+     }
+    },
+    "Tree_BlackPine_A_LOD0": {
+     "1": {
+      "byteOffset": 58065,
+      "count": 19395
+     }
+    },
+    "Tree_BlackPine_A_LOD1": {
+     "1": {
+      "byteOffset": 77460,
+      "count": 7468
+     }
+    },
+    "Tree_BlackPine_A_LOD2": {
+     "1": {
+      "byteOffset": 84928,
+      "count": 3774
+     }
+    },
+    "Tree_BlackPine_A_LOD3": {
+     "1": {
+      "byteOffset": 88702,
+      "count": 1182
+     }
+    },
+    "Tree_Camphor_A_LOD0": {
+     "1": {
+      "byteOffset": 89884,
+      "count": 16825
+     }
+    },
+    "Tree_Camphor_A_LOD1": {
+     "1": {
+      "byteOffset": 106709,
+      "count": 6858
+     }
+    },
+    "Tree_Camphor_A_LOD2": {
+     "1": {
+      "byteOffset": 113567,
+      "count": 3630
+     }
+    },
+    "Tree_Camphor_A_LOD3": {
+     "1": {
+      "byteOffset": 117197,
+      "count": 1204
+     }
+    },
+    "Tree_Camphor_B_LOD0": {
+     "1": {
+      "byteOffset": 118401,
+      "count": 17780
+     }
+    },
+    "Tree_Camphor_B_LOD1": {
+     "1": {
+      "byteOffset": 136181,
+      "count": 6958
+     }
+    },
+    "Tree_Camphor_B_LOD2": {
+     "1": {
+      "byteOffset": 143139,
+      "count": 3660
+     }
+    },
+    "Tree_Camphor_B_LOD3": {
+     "1": {
+      "byteOffset": 146799,
+      "count": 1204
+     }
+    },
+    "Tree_Crape_A_LOD0": {
+     "1": {
+      "byteOffset": 148003,
+      "count": 18920
+     }
+    },
+    "Tree_Crape_A_LOD1": {
+     "1": {
+      "byteOffset": 166923,
+      "count": 7448
+     }
+    },
+    "Tree_Crape_A_LOD2": {
+     "1": {
+      "byteOffset": 174371,
+      "count": 3846
+     }
+    },
+    "Tree_Crape_A_LOD3": {
+     "1": {
+      "byteOffset": 178217,
+      "count": 1204
+     }
+    },
+    "Tree_DawnRedwood_A_LOD0": {
+     "1": {
+      "byteOffset": 179421,
+      "count": 16740
+     }
+    },
+    "Tree_DawnRedwood_A_LOD1": {
+     "1": {
+      "byteOffset": 196161,
+      "count": 6544
+     }
+    },
+    "Tree_DawnRedwood_A_LOD2": {
+     "1": {
+      "byteOffset": 202705,
+      "count": 3342
+     }
+    },
+    "Tree_DawnRedwood_A_LOD3": {
+     "1": {
+      "byteOffset": 206047,
+      "count": 1134
+     }
+    },
+    "Tree_Flame_A_LOD0": {
+     "1": {
+      "byteOffset": 207181,
+      "count": 16720
+     }
+    },
+    "Tree_Flame_A_LOD1": {
+     "1": {
+      "byteOffset": 223901,
+      "count": 6823
+     }
+    },
+    "Tree_Flame_A_LOD2": {
+     "1": {
+      "byteOffset": 230724,
+      "count": 3612
+     }
+    },
+    "Tree_Flame_A_LOD3": {
+     "1": {
+      "byteOffset": 234336,
+      "count": 1204
+     }
+    },
+    "Tree_Ginkgo_A_LOD0": {
+     "1": {
+      "byteOffset": 235540,
+      "count": 18340
+     }
+    },
+    "Tree_Ginkgo_A_LOD1": {
+     "1": {
+      "byteOffset": 253880,
+      "count": 7893
+     }
+    },
+    "Tree_Ginkgo_A_LOD2": {
+     "1": {
+      "byteOffset": 261773,
+      "count": 3954
+     }
+    },
+    "Tree_Ginkgo_A_LOD3": {
+     "1": {
+      "byteOffset": 265727,
+      "count": 1204
+     }
+    },
+    "Tree_Jacaranda_A_LOD0": {
+     "1": {
+      "byteOffset": 266931,
+      "count": 17880
+     }
+    },
+    "Tree_Jacaranda_A_LOD1": {
+     "1": {
+      "byteOffset": 284811,
+      "count": 6998
+     }
+    },
+    "Tree_Jacaranda_A_LOD2": {
+     "1": {
+      "byteOffset": 291809,
+      "count": 3696
+     }
+    },
+    "Tree_Jacaranda_A_LOD3": {
+     "1": {
+      "byteOffset": 295505,
+      "count": 1204
+     }
+    },
+    "Tree_Kanzan_A_LOD0": {
+     "1": {
+      "byteOffset": 296709,
+      "count": 18135
+     }
+    },
+    "Tree_Kanzan_A_LOD1": {
+     "1": {
+      "byteOffset": 314844,
+      "count": 7048
+     }
+    },
+    "Tree_Kanzan_A_LOD2": {
+     "1": {
+      "byteOffset": 321892,
+      "count": 3720
+     }
+    },
+    "Tree_Kanzan_A_LOD3": {
+     "1": {
+      "byteOffset": 325612,
+      "count": 1204
+     }
+    },
+    "Tree_Kawazu_A_LOD0": {
+     "1": {
+      "byteOffset": 326816,
+      "count": 17840
+     }
+    },
+    "Tree_Kawazu_A_LOD1": {
+     "1": {
+      "byteOffset": 344656,
+      "count": 7048
+     }
+    },
+    "Tree_Kawazu_A_LOD2": {
+     "1": {
+      "byteOffset": 351704,
+      "count": 3720
+     }
+    },
+    "Tree_Kawazu_A_LOD3": {
+     "1": {
+      "byteOffset": 355424,
+      "count": 1204
+     }
+    },
+    "Tree_Magnolia_A_LOD0": {
+     "1": {
+      "byteOffset": 356628,
+      "count": 19405
+     }
+    },
+    "Tree_Magnolia_A_LOD1": {
+     "1": {
+      "byteOffset": 376033,
+      "count": 7483
+     }
+    },
+    "Tree_Magnolia_A_LOD2": {
+     "1": {
+      "byteOffset": 383516,
+      "count": 3822
+     }
+    },
+    "Tree_Magnolia_A_LOD3": {
+     "1": {
+      "byteOffset": 387338,
+      "count": 1204
+     }
+    },
+    "Tree_Maple_A_LOD0": {
+     "1": {
+      "byteOffset": 388542,
+      "count": 18040
+     }
+    },
+    "Tree_Maple_A_LOD1": {
+     "1": {
+      "byteOffset": 406582,
+      "count": 7033
+     }
+    },
+    "Tree_Maple_A_LOD2": {
+     "1": {
+      "byteOffset": 413615,
+      "count": 3714
+     }
+    },
+    "Tree_Maple_A_LOD3": {
+     "1": {
+      "byteOffset": 417329,
+      "count": 1204
+     }
+    },
+    "Tree_Osmanthus_A_LOD0": {
+     "1": {
+      "byteOffset": 418533,
+      "count": 19640
+     }
+    },
+    "Tree_Osmanthus_A_LOD1": {
+     "1": {
+      "byteOffset": 438173,
+      "count": 7518
+     }
+    },
+    "Tree_Osmanthus_A_LOD2": {
+     "1": {
+      "byteOffset": 445691,
+      "count": 3846
+     }
+    },
+    "Tree_Osmanthus_A_LOD3": {
+     "1": {
+      "byteOffset": 449537,
+      "count": 1204
+     }
+    },
+    "Tree_Pendula_A_LOD0": {
+     "1": {
+      "byteOffset": 450741,
+      "count": 18665
+     }
+    },
+    "Tree_Pendula_A_LOD1": {
+     "1": {
+      "byteOffset": 469406,
+      "count": 7433
+     }
+    },
+    "Tree_Pendula_A_LOD2": {
+     "1": {
+      "byteOffset": 476839,
+      "count": 3840
+     }
+    },
+    "Tree_Pendula_A_LOD3": {
+     "1": {
+      "byteOffset": 480679,
+      "count": 1204
+     }
+    },
+    "Tree_Podocarpus_A_LOD0": {
+     "1": {
+      "byteOffset": 481883,
+      "count": 16545
+     }
+    },
+    "Tree_Podocarpus_A_LOD1": {
+     "1": {
+      "byteOffset": 498428,
+      "count": 6544
+     }
+    },
+    "Tree_Podocarpus_A_LOD2": {
+     "1": {
+      "byteOffset": 504972,
+      "count": 3342
+     }
+    },
+    "Tree_Podocarpus_A_LOD3": {
+     "1": {
+      "byteOffset": 508314,
+      "count": 1146
+     }
+    },
+    "Tree_Tallow_A_LOD0": {
+     "1": {
+      "byteOffset": 509460,
+      "count": 17760
+     }
+    },
+    "Tree_Tallow_A_LOD1": {
+     "1": {
+      "byteOffset": 527220,
+      "count": 6978
+     }
+    },
+    "Tree_Tallow_A_LOD2": {
+     "1": {
+      "byteOffset": 534198,
+      "count": 3678
+     }
+    },
+    "Tree_Tallow_A_LOD3": {
+     "1": {
+      "byteOffset": 537876,
+      "count": 1204
+     }
+    },
+    "Tree_Trumpet_A_LOD0": {
+     "1": {
+      "byteOffset": 539080,
+      "count": 17985
+     }
+    },
+    "Tree_Trumpet_A_LOD1": {
+     "1": {
+      "byteOffset": 557065,
+      "count": 7033
+     }
+    },
+    "Tree_Trumpet_A_LOD2": {
+     "1": {
+      "byteOffset": 564098,
+      "count": 3714
+     }
+    },
+    "Tree_Trumpet_A_LOD3": {
+     "1": {
+      "byteOffset": 567812,
+      "count": 1204
+     }
+    },
+    "Tree_WhiteMagnolia_A_LOD0": {
+     "1": {
+      "byteOffset": 569016,
+      "count": 19005
+     }
+    },
+    "Tree_WhiteMagnolia_A_LOD1": {
+     "1": {
+      "byteOffset": 588021,
+      "count": 7423
+     }
+    },
+    "Tree_WhiteMagnolia_A_LOD2": {
+     "1": {
+      "byteOffset": 595444,
+      "count": 3828
+     }
+    },
+    "Tree_WhiteMagnolia_A_LOD3": {
+     "1": {
+      "byteOffset": 599272,
+      "count": 1204
+     }
+    },
+    "Tree_Willow_A_LOD0": {
+     "1": {
+      "byteOffset": 600476,
+      "count": 16590
+     }
+    },
+    "Tree_Willow_A_LOD1": {
+     "1": {
+      "byteOffset": 617066,
+      "count": 6808
+     }
+    },
+    "Tree_Willow_A_LOD2": {
+     "1": {
+      "byteOffset": 623874,
+      "count": 3612
+     }
+    },
+    "Tree_Willow_A_LOD3": {
+     "1": {
+      "byteOffset": 627486,
+      "count": 1204
+     }
+    },
+    "Tree_Yoshino_A_LOD0": {
+     "1": {
+      "byteOffset": 628690,
+      "count": 17630
+     }
+    },
+    "Tree_Yoshino_A_LOD1": {
+     "1": {
+      "byteOffset": 646320,
+      "count": 7033
+     }
+    },
+    "Tree_Yoshino_A_LOD2": {
+     "1": {
+      "byteOffset": 653353,
+      "count": 3714
+     }
+    },
+    "Tree_Yoshino_A_LOD3": {
+     "1": {
+      "byteOffset": 657067,
+      "count": 1204
+     }
+    },
+    "Tree_Zelkova_A_LOD0": {
+     "1": {
+      "byteOffset": 658271,
+      "count": 17315
+     }
+    },
+    "Tree_Zelkova_A_LOD1": {
+     "1": {
+      "byteOffset": 675586,
+      "count": 6878
+     }
+    },
+    "Tree_Zelkova_A_LOD2": {
+     "1": {
+      "byteOffset": 682464,
+      "count": 3630
+     }
+    },
+    "Tree_Zelkova_A_LOD3": {
+     "1": {
+      "byteOffset": 686094,
+      "count": 1204
+     }
+    }
+   }
+  },
+  "Hills": {
+   "sha256": "e4941abad3ebfa390c219a74b4a37fb22110715e9e234fef3e283600e61ba73e",
+   "materials": [
+    {
+     "mode": "view",
+     "base": 120
+    },
+    {
+     "mode": "surface",
+     "color": "Bark_BC7",
+     "normal": "Bark_BC5",
+     "packed": "Bark_ORM"
+    },
+    {
+     "mode": "blade",
+     "base": 0
+    },
+    {
+     "mode": "view",
+     "base": 128
+    },
+    {
+     "mode": "view",
+     "base": 168
+    },
+    {
+     "mode": "view",
+     "base": 176
+    }
+   ],
+   "leafVertices": 122910,
+   "leafTriangles": 93916,
+   "edgeVertices": 23064,
+   "layers": {
+    "Tree_MassonPine_A_LOD0": {
+     "1": {
+      "byteOffset": 687298,
+      "count": 16480
+     }
+    },
+    "Tree_MassonPine_A_LOD1": {
+     "1": {
+      "byteOffset": 703778,
+      "count": 6544
+     }
+    },
+    "Tree_MassonPine_A_LOD2": {
+     "1": {
+      "byteOffset": 710322,
+      "count": 3342
+     }
+    },
+    "Tree_MassonPine_A_LOD3": {
+     "1": {
+      "byteOffset": 713664,
+      "count": 1134
+     }
+    },
+    "Tree_MassonPine_B_LOD0": {
+     "1": {
+      "byteOffset": 714798,
+      "count": 20300
+     }
+    },
+    "Tree_MassonPine_B_LOD1": {
+     "1": {
+      "byteOffset": 735098,
+      "count": 7798
+     }
+    },
+    "Tree_MassonPine_B_LOD2": {
+     "1": {
+      "byteOffset": 742896,
+      "count": 3882
+     }
+    },
+    "Tree_MassonPine_B_LOD3": {
+     "1": {
+      "byteOffset": 746778,
+      "count": 1194
+     }
+    },
+    "Tree_Schima_A_LOD0": {
+     "1": {
+      "byteOffset": 747972,
+      "count": 18235
+     }
+    },
+    "Tree_Schima_A_LOD1": {
+     "1": {
+      "byteOffset": 766207,
+      "count": 7078
+     }
+    },
+    "Tree_Schima_A_LOD2": {
+     "1": {
+      "byteOffset": 773285,
+      "count": 3684
+     }
+    },
+    "Tree_Schima_A_LOD3": {
+     "1": {
+      "byteOffset": 776969,
+      "count": 1204
+     }
+    },
+    "Tree_Sweetgum_A_LOD0": {
+     "1": {
+      "byteOffset": 778173,
+      "count": 19510
+     }
+    },
+    "Tree_Sweetgum_A_LOD1": {
+     "1": {
+      "byteOffset": 797683,
+      "count": 7493
+     }
+    },
+    "Tree_Sweetgum_A_LOD2": {
+     "1": {
+      "byteOffset": 805176,
+      "count": 3828
+     }
+    },
+    "Tree_Sweetgum_A_LOD3": {
+     "1": {
+      "byteOffset": 809004,
+      "count": 1204
+     }
+    }
+   }
+  },
+  "Understory": {
+   "sha256": "518139b7653e7c49c8bf128a2958e00efb72cae65af8df56eb7ffac6222852a6",
+   "materials": [
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    }
+   ],
+   "leafVertices": 0,
+   "leafTriangles": 0,
+   "edgeVertices": 0,
+   "layers": {}
+  },
+  "LakeEast": {
+   "sha256": "bbc2a5974ad0cf105160629186003017da8361809a6049c30191264ecf8f2dd2",
+   "materials": [
+    {
+     "mode": "surface",
+     "color": "Bark_BC7",
+     "normal": "Bark_BC5",
+     "packed": "Bark_ORM"
+    },
+    {
+     "mode": "blade",
+     "base": 0
+    },
+    {
+     "mode": "blade",
+     "base": 16
+    },
+    {
+     "mode": "surface",
+     "color": "Cherry_BC7",
+     "normal": "Cherry_BC5",
+     "packed": "Cherry_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Meadow_BC7",
+     "normal": "Meadow_BC5",
+     "packed": "Meadow_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Shrub_BC7",
+     "normal": "Shrub_BC5",
+     "packed": "Shrub_ORM"
+    },
+    {
+     "mode": "surface",
+     "color": "Sward_BC7",
+     "normal": "Sward_BC5",
+     "packed": "Sward_ORM"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    },
+    {
+     "mode": "factor"
+    }
+   ],
+   "leafVertices": 197520,
+   "leafTriangles": 158016,
+   "edgeVertices": 25540,
+   "layers": {
+    "Tree_BlackPine_A_LOD0": {
+     "1": {
+      "byteOffset": 810208,
+      "count": 19395
+     }
+    },
+    "Tree_Camphor_A_LOD0": {
+     "1": {
+      "byteOffset": 829603,
+      "count": 16825
+     }
+    },
+    "Tree_Camphor_B_LOD0": {
+     "1": {
+      "byteOffset": 846428,
+      "count": 17780
+     }
+    },
+    "Tree_DawnRedwood_A_LOD0": {
+     "1": {
+      "byteOffset": 864208,
+      "count": 16740
+     }
+    },
+    "Tree_Ginkgo_A_LOD0": {
+     "1": {
+      "byteOffset": 880948,
+      "count": 18340
+     }
+    },
+    "Tree_Jacaranda_A_LOD0": {
+     "1": {
+      "byteOffset": 899288,
+      "count": 17880
+     }
+    },
+    "Tree_Kanzan_A_LOD0": {
+     "1": {
+      "byteOffset": 917168,
+      "count": 18135
+     }
+    },
+    "Tree_Kawazu_A_LOD0": {
+     "1": {
+      "byteOffset": 935303,
+      "count": 17840
+     }
+    },
+    "Tree_Osmanthus_A_LOD0": {
+     "1": {
+      "byteOffset": 953143,
+      "count": 19640
+     }
+    },
+    "Tree_Yoshino_A_LOD0": {
+     "1": {
+      "byteOffset": 972783,
+      "count": 17630
+     }
+    },
+    "Tree_Zelkova_A_LOD0": {
+     "1": {
+      "byteOffset": 990413,
+      "count": 17315
+     }
+    }
+   }
+  }
+ },
+ "layers": {
+  "file": "LeafLayer.bin",
+  "format": "R8_UINT",
+  "bytes": 1007728,
+  "sha256": "56a170d87f47a697226599225ccb69fb114af506c49591c77cab7123c1003545"
+ }
+}

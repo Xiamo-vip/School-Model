@@ -1,0 +1,318 @@
+{
+  "scope": "Blender 5.3.1 | V20 grass, sedge, wildflower and fern prototypes | m | +Z up",
+  "sha256": {
+    "meadow.py": "21647762568bcb9f663f23c222efe3be0e5707af5d3db4c323c7be88ce0b8491",
+    "Meadow_Sources.json": "b851a7045c4d6c5101c359ce95869deec5f678193a3a51c5e31aa44c541711a9",
+    "Meadow_BaseColor.png": "d208c8105055714c951fb48fe59ae62e47436f6ba3b2b669fef998620fb869e0",
+    "Meadow_NormalGL.png": "894a1c3c5452179ca3a7964ccd32ad144431219c1b3ce8b330e82f931083a7a7",
+    "Meadow_ORM.png": "1974aa3eefb319b4c8d6b6a44ca7ec30e7a17d03b4eaf594be1ecde2d720b595"
+  },
+  "prototypes": {
+    "lawn": [
+      {
+        "object": "Meadow_Cynodon_A",
+        "size": [
+          1.73407,
+          1.59144,
+          0.11249
+        ],
+        "xymax": 1.07637,
+        "root_r": 1.06639,
+        "zmin": -0.006,
+        "zmax": 0.106486,
+        "tri": 500,
+        "vert": 900,
+        "slots": 1,
+        "minArea": 7.61551782488823e-05,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Cynodon_B",
+        "size": [
+          1.66637,
+          1.65186,
+          0.12748
+        ],
+        "xymax": 1.07312,
+        "root_r": 1.01987,
+        "zmin": -0.006,
+        "zmax": 0.121482,
+        "tri": 512,
+        "vert": 912,
+        "slots": 1,
+        "minArea": 7.983354589669034e-05,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Cynodon_C",
+        "size": [
+          1.68039,
+          1.71527,
+          0.134
+        ],
+        "xymax": 1.10897,
+        "root_r": 1.05461,
+        "zmin": -0.006,
+        "zmax": 0.128,
+        "tri": 516,
+        "vert": 916,
+        "slots": 1,
+        "minArea": 7.036620809230953e-05,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Cynodon_D",
+        "size": [
+          1.72161,
+          1.71701,
+          0.1228
+        ],
+        "xymax": 1.13709,
+        "root_r": 1.05074,
+        "zmin": -0.006,
+        "zmax": 0.116795,
+        "tri": 506,
+        "vert": 906,
+        "slots": 1,
+        "minArea": 6.586848758161068e-05,
+        "zeroTangents": 0
+      }
+    ],
+    "tussock": [
+      {
+        "object": "Meadow_Ophiopogon_A",
+        "size": [
+          0.34031,
+          0.3843,
+          0.24469
+        ],
+        "xymax": 0.20794,
+        "root_r": 0.03475,
+        "zmin": -0.009089,
+        "zmax": 0.235601,
+        "tri": 405,
+        "vert": 495,
+        "slots": 1,
+        "minArea": 3.382505747140385e-05,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Ophiopogon_B",
+        "size": [
+          0.53586,
+          0.49741,
+          0.23945
+        ],
+        "xymax": 0.2853,
+        "root_r": 0.04779,
+        "zmin": -0.009112,
+        "zmax": 0.230339,
+        "tri": 540,
+        "vert": 660,
+        "slots": 1,
+        "minArea": 3.624971941462718e-05,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Carex_A",
+        "size": [
+          0.46792,
+          0.48328,
+          0.41726
+        ],
+        "xymax": 0.27747,
+        "root_r": 0.04281,
+        "zmin": -0.0091,
+        "zmax": 0.40816,
+        "tri": 606,
+        "vert": 750,
+        "slots": 1,
+        "minArea": 3.0143332878651563e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Carex_B",
+        "size": [
+          0.35069,
+          0.35887,
+          0.37811
+        ],
+        "xymax": 0.19206,
+        "root_r": 0.03376,
+        "zmin": -0.009046,
+        "zmax": 0.369068,
+        "tri": 690,
+        "vert": 862,
+        "slots": 1,
+        "minArea": 3.3103353871410945e-06,
+        "zeroTangents": 0
+      }
+    ],
+    "flower": [
+      {
+        "object": "Meadow_Bellis",
+        "size": [
+          0.28476,
+          0.24511,
+          0.18022
+        ],
+        "xymax": 0.16356,
+        "root_r": 0.10863,
+        "zmin": -0.006537,
+        "zmax": 0.173678,
+        "tri": 1005,
+        "vert": 1190,
+        "slots": 2,
+        "minArea": 1.860908696471597e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Gazania",
+        "size": [
+          0.27611,
+          0.31587,
+          0.21944
+        ],
+        "xymax": 0.20188,
+        "root_r": 0.10058,
+        "zmin": -0.006433,
+        "zmax": 0.213005,
+        "tri": 882,
+        "vert": 1023,
+        "slots": 2,
+        "minArea": 8.490039363096002e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Vinca",
+        "size": [
+          0.27528,
+          0.28503,
+          0.26932
+        ],
+        "xymax": 0.17431,
+        "root_r": 0.09924,
+        "zmin": -0.006402,
+        "zmax": 0.262915,
+        "tri": 665,
+        "vert": 770,
+        "slots": 2,
+        "minArea": 5.639456958306255e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Catharanthus",
+        "size": [
+          0.24711,
+          0.228,
+          0.30712
+        ],
+        "xymax": 0.15443,
+        "root_r": 0.08084,
+        "zmin": -0.006392,
+        "zmax": 0.300727,
+        "tri": 532,
+        "vert": 616,
+        "slots": 2,
+        "minArea": 5.616504950012313e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Taraxacum",
+        "size": [
+          0.35177,
+          0.21892,
+          0.22365
+        ],
+        "xymax": 0.19499,
+        "root_r": 0.08773,
+        "zmin": -0.006364,
+        "zmax": 0.217284,
+        "tri": 1290,
+        "vert": 1542,
+        "slots": 2,
+        "minArea": 1.3314165698830038e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Trifolium",
+        "size": [
+          0.30431,
+          0.30655,
+          0.16534
+        ],
+        "xymax": 0.19183,
+        "root_r": 0.1119,
+        "zmin": -0.006469,
+        "zmax": 0.158875,
+        "tri": 1565,
+        "vert": 1875,
+        "slots": 2,
+        "minArea": 3.3002541499627114e-07,
+        "zeroTangents": 0
+      }
+    ],
+    "fern": [
+      {
+        "object": "Meadow_Nephrolepis_A",
+        "size": [
+          0.49527,
+          0.41714,
+          0.2636
+        ],
+        "xymax": 0.26588,
+        "root_r": 0.01885,
+        "zmin": -0.009593,
+        "zmax": 0.254009,
+        "tri": 1337,
+        "vert": 1505,
+        "slots": 1,
+        "minArea": 3.1377680898003746e-06,
+        "zeroTangents": 0
+      },
+      {
+        "object": "Meadow_Nephrolepis_B",
+        "size": [
+          0.54252,
+          0.56148,
+          0.3155
+        ],
+        "xymax": 0.36208,
+        "root_r": 0.01982,
+        "zmin": -0.009944,
+        "zmax": 0.305555,
+        "tri": 2007,
+        "vert": 2259,
+        "slots": 1,
+        "minArea": 3.29083945871389e-06,
+        "zeroTangents": 0
+      }
+    ]
+  },
+  "bladesPerLawnPatch": 200,
+  "lawnRootZ": -0.006,
+  "lawnPatchNominalWidth": 1.6,
+  "renderChecks": "Cycles CPU 3 threads | 1460 x 820 | 10 spp | 3 views of a standalone inspection bed. Five petal cultivars, curved pinnae, lowered grass infill, diffuse back-light.",
+  "gameChecks": {
+    "note": "Standalone source-stage GLB roundtrip header inspection, not the integrated game package. COLOR_0 is wind, not a base-colour multiplier.",
+    "prototypeTriangles": 13558,
+    "sourceVertices": 17181,
+    "indexedVertexCount": 17181,
+    "meshes": 16,
+    "materialSlotsPerMesh": [
+      1,
+      2
+    ],
+    "prototypeSharedMaterials": 6,
+    "atlasImages": 3,
+    "atlasSize": 1024,
+    "atlasFormats": "sRGB Base Color, linear OpenGL Normal, linear ORM",
+    "estimatedAtlasMiB_RGBA8_fullMipChain": 16,
+    "estimatedAtlasMiB_BC7_BC5_BC7_fullMipChain": 4,
+    "normalTangentsOK": true,
+    "rootAnchoringOK": true,
+    "doubleSided": true,
+    "zeroDegenerateTriangles": true,
+    "packedWind": "VC_Wind FLOAT_COLOR POINT: overall, flexibility, flutter, phase"
+  }
+}

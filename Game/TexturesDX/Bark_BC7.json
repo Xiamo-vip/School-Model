@@ -1,0 +1,28 @@
+{
+ "file": "Bark_BC7.dds",
+ "width": 2048,
+ "height": 2048,
+ "mips": 12,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Bark_Base.jpg": "946cbd80d8b57edea211ae59e06401f499de411b2cd22f6031a83f0af4ed7a7a"
+ },
+ "payload": 5592432,
+ "sha256": "771591d83d488cd6badc3af03f092934cc1ba5b80e8b3b5fa44fd0d620be926a",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Bark_Base.jpg",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.6078600287437439,
+    0.5926600098609924,
+    0.6478599905967712,
+    0.4099400043487549
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

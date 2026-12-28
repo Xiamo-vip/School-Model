@@ -1,0 +1,29 @@
+{
+ "file": "PalmBark_ORM.dds",
+ "width": 2048,
+ "height": 2048,
+ "mips": 12,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "PalmBark_ORM.png": "7441407b263b2dab1782842bae760835b72df3bb777927d34b9d78dd3fabfee3"
+ },
+ "payload": 5592432,
+ "sha256": "7d06d5c3c96fee51e62708a5cd850455424aa3cd42fc74627dbfd4d6400da461",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "PalmBark_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.6177999973297119,
+    0.6030099987983704,
+    0.004769999999552965,
+    0.06712000072002411
+   ],
+   "metallic_blue_max": 2
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

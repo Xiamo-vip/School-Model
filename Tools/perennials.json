@@ -1,0 +1,764 @@
+{
+  "source": "b27e66567badbd58b1eed006f7cd4368e363a13cad33bd807b18a6698eee1e68",
+  "blender": "5.3.1",
+  "lights": "cycles CPU; no GPU",
+  "prototypes": [
+    {
+      "name": "Meadow_Begonia_A_LOD0",
+      "cover": "begonia",
+      "index": 0,
+      "latin": "Begonia Semperflorens-Cultorum Group",
+      "vertices": 2490,
+      "triangles": 2460,
+      "size_m": [
+        0.33877,
+        0.38736,
+        0.36501
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Rose"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.645591,
+        0.918283
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.005633576773107052,
+      "min_area": 4.444366652478493e-07,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Begonia_B_LOD0",
+      "cover": "begonia",
+      "index": 1,
+      "latin": "Begonia Semperflorens-Cultorum Group",
+      "vertices": 2941,
+      "triangles": 2910,
+      "size_m": [
+        0.43372,
+        0.34702,
+        0.34128
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Rose"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.648226,
+        0.680205
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.005730732344090939,
+      "min_area": 4.181248129953019e-07,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Begonia_A_LOD1",
+      "cover": "begonia_far",
+      "index": 0,
+      "latin": "Begonia Semperflorens-Cultorum Group",
+      "vertices": 652,
+      "triangles": 482,
+      "size_m": [
+        0.33877,
+        0.38736,
+        0.36501
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Rose"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.65,
+        0.918283
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.005633576773107052,
+      "min_area": 7.288303095265292e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Begonia_B_LOD1",
+      "cover": "begonia_far",
+      "index": 1,
+      "latin": "Begonia Semperflorens-Cultorum Group",
+      "vertices": 770,
+      "triangles": 570,
+      "size_m": [
+        0.43372,
+        0.34702,
+        0.34128
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Rose"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.65,
+        0.680205
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.005730732344090939,
+      "min_area": 6.292266789387213e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Coreopsis_A_LOD0",
+      "cover": "coreopsis",
+      "index": 0,
+      "latin": "Coreopsis lanceolata",
+      "vertices": 2163,
+      "triangles": 1736,
+      "size_m": [
+        0.38523,
+        0.34331,
+        0.51266
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Gold"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.789816,
+        0.945771
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.003584464779123664,
+      "min_area": 2.1362573079386493e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Coreopsis_B_LOD0",
+      "cover": "coreopsis",
+      "index": 1,
+      "latin": "Coreopsis lanceolata",
+      "vertices": 2472,
+      "triangles": 1984,
+      "size_m": [
+        0.42861,
+        0.42803,
+        0.49732
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Gold"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.789277,
+        0.887737
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.0036226664669811726,
+      "min_area": 2.012600816669874e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Coreopsis_A_LOD1",
+      "cover": "coreopsis_far",
+      "index": 0,
+      "latin": "Coreopsis lanceolata",
+      "vertices": 658,
+      "triangles": 511,
+      "size_m": [
+        0.38523,
+        0.34331,
+        0.51266
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Gold"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.789891,
+        0.945771
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.003584464779123664,
+      "min_area": 1.4996852769399993e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Coreopsis_B_LOD1",
+      "cover": "coreopsis_far",
+      "index": 1,
+      "latin": "Coreopsis lanceolata",
+      "vertices": 752,
+      "triangles": 584,
+      "size_m": [
+        0.42861,
+        0.42803,
+        0.49732
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Gold"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.78846,
+        0.887737
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.0036226664669811726,
+      "min_area": 1.4410284165933263e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Iris_A_LOD0",
+      "cover": "iris",
+      "index": 0,
+      "latin": "Iris tectorum",
+      "vertices": 1293,
+      "triangles": 1320,
+      "size_m": [
+        0.48913,
+        0.45018,
+        0.58389
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Violet"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.77,
+        0.665295
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00877874530851841,
+      "min_area": 6.6327534113952424e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Iris_B_LOD0",
+      "cover": "iris",
+      "index": 1,
+      "latin": "Iris tectorum",
+      "vertices": 1724,
+      "triangles": 1760,
+      "size_m": [
+        0.51734,
+        0.46877,
+        0.6166
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Violet"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.77,
+        0.816267
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00904024951159954,
+      "min_area": 7.862200618546922e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Iris_A_LOD1",
+      "cover": "iris_far",
+      "index": 0,
+      "latin": "Iris tectorum",
+      "vertices": 423,
+      "triangles": 333,
+      "size_m": [
+        0.48913,
+        0.45018,
+        0.58389
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Violet"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.77,
+        0.665295
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00877874530851841,
+      "min_area": 1.3601161299447995e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Iris_B_LOD1",
+      "cover": "iris_far",
+      "index": 1,
+      "latin": "Iris tectorum",
+      "vertices": 564,
+      "triangles": 444,
+      "size_m": [
+        0.51734,
+        0.46877,
+        0.6166
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Violet"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.77,
+        0.816267
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00904024951159954,
+      "min_area": 1.4796519280935172e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Miscanthus_A_LOD0",
+      "cover": "miscanthus",
+      "index": 0,
+      "latin": "Miscanthus sinensis",
+      "vertices": 3482,
+      "triangles": 2524,
+      "size_m": [
+        1.31286,
+        1.35282,
+        1.49771
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Ivory"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.92,
+        0.99672
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.009115984663367271,
+      "min_area": 2.2466501832241192e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Miscanthus_B_LOD0",
+      "cover": "miscanthus",
+      "index": 1,
+      "latin": "Miscanthus sinensis",
+      "vertices": 4077,
+      "triangles": 2943,
+      "size_m": [
+        1.40608,
+        1.46687,
+        1.54576
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Ivory"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.92,
+        0.991021
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00911952368915081,
+      "min_area": 2.236178443126846e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Miscanthus_A_LOD1",
+      "cover": "miscanthus_far",
+      "index": 0,
+      "latin": "Miscanthus sinensis",
+      "vertices": 711,
+      "triangles": 515,
+      "size_m": [
+        1.31286,
+        1.35282,
+        1.49771
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Ivory"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.91,
+        0.99672
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.009115984663367271,
+      "min_area": 3.334213761263527e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Miscanthus_B_LOD1",
+      "cover": "miscanthus_far",
+      "index": 1,
+      "latin": "Miscanthus sinensis",
+      "vertices": 807,
+      "triangles": 585,
+      "size_m": [
+        1.40608,
+        1.46687,
+        1.54576
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "MAT_Meadow_V20_Ivory"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.91,
+        0.991021
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.00911952368915081,
+      "min_area": 3.234398172935471e-05,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Salvia_A_LOD0",
+      "cover": "salvia",
+      "index": 0,
+      "latin": "Salvia splendens",
+      "vertices": 2280,
+      "triangles": 2500,
+      "size_m": [
+        0.36242,
+        0.29217,
+        0.52673
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "V20_Shrub_Coral"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.82,
+        0.731946
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.006718769669532776,
+      "min_area": 1.384549818794767e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Salvia_B_LOD0",
+      "cover": "salvia",
+      "index": 1,
+      "latin": "Salvia splendens",
+      "vertices": 2736,
+      "triangles": 3000,
+      "size_m": [
+        0.33116,
+        0.37549,
+        0.55918
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "V20_Shrub_Coral"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.82,
+        0.919352
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.006406320258975029,
+      "min_area": 1.6319265796482796e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Salvia_A_LOD1",
+      "cover": "salvia_far",
+      "index": 0,
+      "latin": "Salvia splendens",
+      "vertices": 720,
+      "triangles": 490,
+      "size_m": [
+        0.36242,
+        0.29217,
+        0.52673
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "V20_Shrub_Coral"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.72,
+        0.731946
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.006718769669532776,
+      "min_area": 8.688183697813656e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Salvia_B_LOD1",
+      "cover": "salvia_far",
+      "index": 1,
+      "latin": "Salvia splendens",
+      "vertices": 864,
+      "triangles": 588,
+      "size_m": [
+        0.33116,
+        0.37549,
+        0.55918
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf",
+        "V20_Shrub_Coral"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.72,
+        0.919352
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.006406320258975029,
+      "min_area": 9.028000022226479e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    }
+  ],
+  "materials": [
+    "MAT_Meadow_V20_Gold",
+    "MAT_Meadow_V20_Ivory",
+    "MAT_Meadow_V20_Leaf",
+    "MAT_Meadow_V20_Rose",
+    "MAT_Meadow_V20_Violet",
+    "V20_Shrub_Coral"
+  ],
+  "images": [
+    "Meadow_BaseColor.png",
+    "Meadow_NormalGL.png",
+    "Meadow_ORM.png",
+    "Shrub_BC.jpg",
+    "Shrub_N.png",
+    "Shrub_ORM.png"
+  ],
+  "lod0_triangles": 23137,
+  "lod1_triangles": 5102,
+  "seed_policy": "Near and far share stem and flowering-root seed; axis-wise matching around root",
+  "note": "V20 campus understorey additions in isolation. Blender-local UVMap tangents, VC_Wind, positions in m. Full GLB metrics live in Understory.csv.",
+  "links": {
+    "begonia": [
+      "https://plants.ces.ncsu.edu/plants/begonia-wax-types/common-name/wax-begonia/"
+    ],
+    "coreopsis": [
+      "https://www.wildflower.org/plants/result.php?id_plant=cola5",
+      "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200023717",
+      "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=108000"
+    ],
+    "iris": [
+      "https://plants.ces.ncsu.edu/plants/iris/",
+      "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/wall-iris/"
+    ],
+    "miscanthus": [
+      "https://plants.ces.ncsu.edu/plants/miscanthus-sinensis/",
+      "https://plants.ces.ncsu.edu/plants/miscanthus-sinensis-morning-light/common-name/chinese-silver-grass-morning-light/"
+    ],
+    "salvia": [
+      "https://plants.ces.ncsu.edu/plants/salvia-splendens/common-name/salvia/"
+    ],
+    "textures": [
+      "Meadow_Sources.json",
+      "ShrubSources.json",
+      "https://polyhaven.com/license"
+    ]
+  },
+  "silhouette": {
+    "method": "Orthographic envelope of max 42 px in 64x64, conservative coverage rasterized at 4x. Compare summed pixel min/max for coverage. Contour diagnostic: threshold >10% then dilate by 1 pixel and compare binary IoU; not a fine-geometry match.",
+    "angles": "azimuth 0:45:315, elevations 12 and 38 degrees",
+    "projection_pairs": 160,
+    "data": {
+      "Meadow_Begonia_A": {
+        "coverage_iou_min": 0.4762,
+        "coverage_iou_mean": 0.6074,
+        "contour_iou_min": 0.7869,
+        "contour_iou_mean": 0.8436,
+        "far_near_area_ratio": [
+          0.9449,
+          1.0417
+        ]
+      },
+      "Meadow_Begonia_B": {
+        "coverage_iou_min": 0.5075,
+        "coverage_iou_mean": 0.6393,
+        "contour_iou_min": 0.8298,
+        "contour_iou_mean": 0.8541,
+        "far_near_area_ratio": [
+          0.9201,
+          1.0127
+        ]
+      },
+      "Meadow_Coreopsis_A": {
+        "coverage_iou_min": 0.6957,
+        "coverage_iou_mean": 0.7379,
+        "contour_iou_min": 0.9021,
+        "contour_iou_mean": 0.923,
+        "far_near_area_ratio": [
+          0.8289,
+          0.8947
+        ]
+      },
+      "Meadow_Coreopsis_B": {
+        "coverage_iou_min": 0.7366,
+        "coverage_iou_mean": 0.7703,
+        "contour_iou_min": 0.9083,
+        "contour_iou_mean": 0.9382,
+        "far_near_area_ratio": [
+          0.8138,
+          0.8749
+        ]
+      },
+      "Meadow_Iris_A": {
+        "coverage_iou_min": 0.7363,
+        "coverage_iou_mean": 0.7901,
+        "contour_iou_min": 0.9059,
+        "contour_iou_mean": 0.9235,
+        "far_near_area_ratio": [
+          0.9077,
+          0.9801
+        ]
+      },
+      "Meadow_Iris_B": {
+        "coverage_iou_min": 0.792,
+        "coverage_iou_mean": 0.8272,
+        "contour_iou_min": 0.9026,
+        "contour_iou_mean": 0.9254,
+        "far_near_area_ratio": [
+          0.931,
+          0.9991
+        ]
+      },
+      "Meadow_Miscanthus_A": {
+        "coverage_iou_min": 0.7227,
+        "coverage_iou_mean": 0.7499,
+        "contour_iou_min": 0.8901,
+        "contour_iou_mean": 0.9278,
+        "far_near_area_ratio": [
+          0.8222,
+          0.881
+        ]
+      },
+      "Meadow_Miscanthus_B": {
+        "coverage_iou_min": 0.7383,
+        "coverage_iou_mean": 0.7607,
+        "contour_iou_min": 0.9276,
+        "contour_iou_mean": 0.938,
+        "far_near_area_ratio": [
+          0.839,
+          0.885
+        ]
+      },
+      "Meadow_Salvia_A": {
+        "coverage_iou_min": 0.5441,
+        "coverage_iou_mean": 0.6518,
+        "contour_iou_min": 0.8778,
+        "contour_iou_mean": 0.9044,
+        "far_near_area_ratio": [
+          0.9384,
+          1.029
+        ]
+      },
+      "Meadow_Salvia_B": {
+        "coverage_iou_min": 0.6149,
+        "coverage_iou_mean": 0.6953,
+        "contour_iou_min": 0.9047,
+        "contour_iou_mean": 0.919,
+        "far_near_area_ratio": [
+          0.9309,
+          1.0398
+        ]
+      }
+    }
+  },
+  "materials_used": 6,
+  "new_images": 0,
+  "zero_motion_rule": "All plant vertices at or below soil plane Z=0 have exactly zero RGB in VC_Wind.",
+  "triangles_total": 28239
+}

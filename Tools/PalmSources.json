@@ -1,0 +1,37 @@
+{
+  "bark": {
+    "page": "https://polyhaven.com/a/palm_tree_bark",
+    "license": "https://polyhaven.com/license",
+    "credit": "Palm Tree Bark, Dimitrios Savva & Rico Cilliers, Poly Haven, CC0",
+    "maps": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_diff_1k.jpg",
+        "size": 1974940,
+        "md5": "d9c9ffbc6c32e51f81696416c0fc661e",
+        "sha256": "38da1d987ea88af120cedd66ad7d2f26ea3351d23c061e7d22bebc37ed22d9ef"
+      },
+      "nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_nor_gl_1k.jpg",
+        "size": 1514646,
+        "md5": "c98b2f2f05b5178b68e74c3272a4fe77",
+        "sha256": "37fb300d7db0b3c6de701d533c6fdf0ec7a1028f244813eee63c9a63a867257d"
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/palm_tree_bark/palm_tree_bark_arm_1k.jpg",
+        "size": 1644244,
+        "md5": "87ddc2127e429d08a2b853e5b34165db",
+        "sha256": "382a67953ce3cf3dd1d75de0ff20743b455dce0ffc516a1a1fbdbd74bae6f929"
+      }
+    }
+  },
+  "leaf": "Original seamless longitudinal vein and crownshaft shading. PalmAtlas.py, procedural synthesis. No alpha sheets.",
+  "morphology": {
+    "Livistona chinensis": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2649",
+      "https://edis.ifas.ufl.edu/publication/ST365/pdf"
+    ],
+    "Roystonea regia": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2682"
+    ]
+  }
+}

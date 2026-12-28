@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="tech">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; connect-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-src 'none'; base-uri 'none'">
+<title>涵江树木志 · V20</title>
+<link rel="icon" href="leaf.svg" type="image/svg+xml">
+<link rel="stylesheet" href="viewer.css">
+<script defer src="three-r180.js"></script>
+<script defer src="foliage.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="leaf.svg" alt=""><h1>涵江树木志</h1><small>V20</small></div>
+  <nav id="mode" aria-label="观察模式">
+    <button data-mode="single" aria-pressed="true">单株</button>
+    <button data-mode="forest" aria-pressed="false">实例林</button>
+  </nav>
+  <div class="tools">
+    <button id="auto" aria-pressed="false" aria-label="环绕" title="环绕 (R)"><svg viewBox="0 0 24 24"><path d="M8 7h6.5a6 6 0 1 1 0 12H9M12 3 8 7l4 4M3 14a6 6 0 0 0 3 4"/></svg></button>
+    <button id="sun" aria-pressed="false" aria-label="切换逆光" title="切换逆光 (B)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button>
+    <button id="fit" aria-label="复位视角" title="复位视角 (F)"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <button id="panel" aria-label="统计" title="渲染统计 (I)" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15V9m6 6V4m6 11v-3"/></svg></button>
+  </div>
+</header>
+<main>
+  <canvas id="view" aria-label="植被三维视口，拖动环绕，滚轮缩放，右键平移" tabindex="0"></canvas>
+  <div id="identity">
+    <div id="specimen">春日校园</div>
+    <div id="species"></div><div id="size"></div>
+  </div>
+  <aside id="metrics">
+    <div class="numHead"><span title="树木主视图提交，过渡计入相邻两级。导出可查看全部绘制批次。">实时渲染</span><span id="fps" title="前台窗口 requestAnimationFrame 平均更新频率">— FPS</span></div>
+    <dl class="numbers">
+      <div title="通过视锥测试的树木，不重复计过渡中相邻两级"><dt>可见树木</dt><dd id="visible">—</dd></div>
+      <div title="通过视锥测试且采用双级互补抖动的树木"><dt>过渡中</dt><dd id="transitions">—</dd></div>
+      <div title="主视图中树木提交的三角形数，含过渡双级，不含地面和阴影"><dt>树木三角面</dt><dd id="tris">—</dd></div>
+      <div title="树木主视图绘制批次 / 全部绘制批次，后者包含阴影、环境和碰撞调试"><dt>绘制批次</dt><dd id="calls">—</dd></div>
+      <div title="包含透明遮罩的影贴图遍数，以实际绘制批次计"><dt>阴影批次</dt><dd id="shadowCalls">—</dd></div>
+    </dl>
+    <table aria-label="各细节级别实际提交数量，含过渡期双级"><thead><tr><th>层级</th><th>实例</th><th>三角面</th></tr></thead><tbody id="rows"></tbody></table>
+    <div class="metricsFoot"><button id="save" title="保存当前帧 JSON 数据" aria-label="导出当前帧数据">导出</button><span id="resolution">WebGL 2</span></div>
+  </aside>
+  <div id="actions">
+    <button id="bounds" aria-pressed="false" title="仅单株，叠加树干低模碰撞体 (C)">碰撞</button>
+    <button id="weights" aria-pressed="false" title="显示受风 / 柔韧 / 颤动三个通道 (V)">风权重</button>
+    <button id="pause" aria-pressed="false" title="冻结或恢复风动 (空格)">暂停风动</button>
+  </div>
+  <div id="legend" hidden><span>受风</span><span>柔韧</span><span>颤动</span></div>
+  <div id="hint">拖动环绕　滚轮缩放　右键平移</div>
+  <div id="dialog" role="status">
+    <div>
+      <img src="leaf.svg" alt="">
+      <h2 id="message">正在载入树木</h2>
+      <p id="detail">Trees.glb</p>
+      <label id="pick" hidden>选择 Trees.glb<input id="file" type="file" accept=".glb"></label>
+    </div>
+  </div>
+</main>
+<footer>
+  <div id="choice" class="group"><label for="model">树种</label><select id="model"></select></div>
+  <div id="level" class="group">
+    <span>细节</span>
+    <div class="choices" aria-label="细节层级">
+      <button data-lod="-1" aria-pressed="false" title="按投影误差自动切换 (A)">自动</button>
+      <button data-lod="0" aria-pressed="true">L0</button>
+      <button data-lod="1" aria-pressed="false">L1</button>
+      <button data-lod="2" aria-pressed="false">L2</button>
+      <button data-lod="3" aria-pressed="false">L3</button>
+      <button data-lod="4" aria-pressed="false" title="八方向替身">L4</button>
+    </div>
+  </div>
+  <div id="count" class="group" hidden>
+    <span>树木数量</span>
+    <div class="choices" aria-label="实例总数">
+      <button data-count="256" aria-pressed="false">256</button>
+      <button data-count="1024" aria-pressed="true">1,024</button>
+      <button data-count="4096" aria-pressed="false">4,096</button>
+    </div>
+  </div>
+  <div class="group wind"><label for="wind">风力</label><input id="wind" type="range" min="0" max="200" value="70" step="1"><output id="strength" for="wind">70%</output></div>
+</footer>
+</body>
+</html>

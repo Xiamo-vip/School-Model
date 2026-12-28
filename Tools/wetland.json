@@ -1,0 +1,189 @@
+{
+  "source": "823227dcfcbd29f2b921fcf9a5501b8db9d9481b7933cc9ea9bcc3354837f155",
+  "blender": "5.3.1",
+  "lights": "cycles CPU; no GPU",
+  "prototypes": [
+    {
+      "name": "Meadow_Acorus_A_LOD0",
+      "cover": "acorus",
+      "index": 0,
+      "latin": "Acorus calamus",
+      "vertices": 1217,
+      "triangles": 1322,
+      "size_m": [
+        1.23381,
+        1.19254,
+        0.92119
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.887,
+        0.926609
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.008778845891356468,
+      "min_area": 7.600965091114631e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Acorus_B_LOD0",
+      "cover": "acorus",
+      "index": 1,
+      "latin": "Acorus calamus",
+      "vertices": 1320,
+      "triangles": 1454,
+      "size_m": [
+        0.98288,
+        1.16679,
+        0.84539
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.887,
+        0.873616
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.008696289733052254,
+      "min_area": 6.645743269473314e-06,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Acorus_A_LOD1",
+      "cover": "acorus_far",
+      "index": 0,
+      "latin": "Acorus calamus",
+      "vertices": 531,
+      "triangles": 409,
+      "size_m": [
+        1.23381,
+        1.19254,
+        0.92119
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.887,
+        0.926609
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.008778845891356468,
+      "min_area": 0.00018165276560466737,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    },
+    {
+      "name": "Meadow_Acorus_B_LOD1",
+      "cover": "acorus_far",
+      "index": 1,
+      "latin": "Acorus calamus",
+      "vertices": 576,
+      "triangles": 442,
+      "size_m": [
+        0.98288,
+        1.16679,
+        0.84539
+      ],
+      "slots": [
+        "MAT_Meadow_V20_Leaf"
+      ],
+      "wind": [
+        1.0,
+        0.9,
+        0.887,
+        0.873616
+      ],
+      "root_motion": 0.0,
+      "bounds_delta": 0.0,
+      "min_z": -0.008696289733052254,
+      "min_area": 0.00015470881771761924,
+      "uv_bad": 0,
+      "tangent_bad": 0,
+      "normal_bad": 0
+    }
+  ],
+  "materials": [
+    "MAT_Meadow_V20_Leaf"
+  ],
+  "images": [
+    "Meadow_BaseColor.png",
+    "Meadow_NormalGL.png",
+    "Meadow_ORM.png"
+  ],
+  "lod0_triangles": 2776,
+  "lod1_triangles": 851,
+  "seed_policy": "Near and far share stem and flowering-root seed; axis-wise matching around root",
+  "note": "V20 campus understorey additions in isolation. Blender-local UVMap tangents, VC_Wind, positions in m. Full GLB metrics live in Understory.csv.",
+  "links": {
+    "acorus": [
+      "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=100307",
+      "https://plants.ces.ncsu.edu/plants/acorus-calamus/",
+      "https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=2970"
+    ],
+    "textures": [
+      "Meadow_Sources.json",
+      "https://polyhaven.com/license"
+    ]
+  },
+  "traits": {
+    "A": {
+      "fans": 6,
+      "blades": 55,
+      "spadices": 2
+    },
+    "B": {
+      "fans": 7,
+      "blades": 58,
+      "spadices": 3
+    }
+  },
+  "silhouette": {
+    "method": "Orthographic envelope of max 42 px in 64x64, conservative coverage rasterized at 4x. Compare summed pixel min/max for coverage. Contour diagnostic: threshold >10% then dilate by 1 pixel and compare binary IoU; not a fine-geometry match.",
+    "angles": "azimuth 0:45:315, elevations 12 and 38 degrees",
+    "projection_pairs": 32,
+    "data": {
+      "Meadow_Acorus_A": {
+        "coverage_iou_min": 0.8557,
+        "coverage_iou_mean": 0.8778,
+        "contour_iou_min": 0.9721,
+        "contour_iou_mean": 0.9804,
+        "far_near_area_ratio": [
+          1.0056,
+          1.057
+        ]
+      },
+      "Meadow_Acorus_B": {
+        "coverage_iou_min": 0.8677,
+        "coverage_iou_mean": 0.8841,
+        "contour_iou_min": 0.979,
+        "contour_iou_mean": 0.985,
+        "far_near_area_ratio": [
+          1.0055,
+          1.0467
+        ]
+      }
+    }
+  },
+  "materials_used": 1,
+  "new_images": 0,
+  "zero_motion_rule": "All plant vertices at or below soil plane Z=0 have exactly zero RGB in VC_Wind.",
+  "triangles_total": 3627
+}

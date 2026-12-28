@@ -1,0 +1,164 @@
+{
+  "anchors.npz": {
+    "first": "33d6acbd8f138cfe19120a01ce3e20638ac07f2bd487c5cb6e3fdc650ebd084f",
+    "repeat": "5c7663cc1a2342231dc42af151ca4a2fbed90d8486a88e69d5866f9a1fb3a849",
+    "identical": false,
+    "logical_equal": true
+  },
+  "audit.json": {
+    "first": "21ba941f9de54664b60821856ad43e8ea59cefce7e76428f1da7513c399e492f",
+    "repeat": "b85e05f76272200d132f055e4a0aaf8f97528f6aa3595b0f1e735895f2d6ebc2",
+    "identical": false,
+    "logical_equal_except_optional_cameras": true
+  },
+  "audit.py": {
+    "first": "1667413986df79ffe267c15e3ed4999b1dc91edc1647e28b675302c4b270bb1e",
+    "repeat": "1667413986df79ffe267c15e3ed4999b1dc91edc1647e28b675302c4b270bb1e",
+    "identical": true
+  },
+  "data.json": {
+    "first": "cca7553b8fe654c466f51bef88d8a66fd9e38a5fed4264c04084feffbc4d0f6b",
+    "repeat": "cca7553b8fe654c466f51bef88d8a66fd9e38a5fed4264c04084feffbc4d0f6b",
+    "identical": true
+  },
+  "draft.npz": {
+    "first": "8f1bf569474c3b76575d5ded0e16934f35eea7deb92976a05b1d8ba6fce72d72",
+    "repeat": "8f1bf569474c3b76575d5ded0e16934f35eea7deb92976a05b1d8ba6fce72d72",
+    "identical": true
+  },
+  "extract.py": {
+    "first": "49bae9c0dac25231b0e139bc70bb372ed42364b10117244e74361e04cba05eb9",
+    "repeat": "49bae9c0dac25231b0e139bc70bb372ed42364b10117244e74361e04cba05eb9",
+    "identical": true
+  },
+  "focus.png": {
+    "first": "a75291fa94172da008590ebfc19f0fbd032fc0d999af656e924cf711512af5e4",
+    "repeat": "a75291fa94172da008590ebfc19f0fbd032fc0d999af656e924cf711512af5e4",
+    "identical": true
+  },
+  "ground.npz": {
+    "first": "28fb918fdb19fd9d99a062a8a3da64260b042abf366b90adb473f3704d2bac5b",
+    "repeat": "28fb918fdb19fd9d99a062a8a3da64260b042abf366b90adb473f3704d2bac5b",
+    "identical": true
+  },
+  "guard.py": {
+    "first": "7286c613b8f126dc20ac341d3d9fda1567207e6d12f0602311f3e2834f2228cf",
+    "repeat": "7286c613b8f126dc20ac341d3d9fda1567207e6d12f0602311f3e2834f2228cf",
+    "identical": true
+  },
+  "map.png": {
+    "first": "24495663fe2326869936d7f91d75742240489c3e9b47d6ee24a37b174b2db494",
+    "repeat": "24495663fe2326869936d7f91d75742240489c3e9b47d6ee24a37b174b2db494",
+    "identical": true
+  },
+  "mask.npz": {
+    "first": "644159775530b34e4730d45d51726ea727e0ad5fa596cff424c9d8ec417f8968",
+    "repeat": "644159775530b34e4730d45d51726ea727e0ad5fa596cff424c9d8ec417f8968",
+    "identical": true
+  },
+  "moxiang.png": {
+    "first": "4f0ad2353267677686ed454326e718ca3ceb835e5dfbfd18177b1af96979e1ac",
+    "repeat": "4f0ad2353267677686ed454326e718ca3ceb835e5dfbfd18177b1af96979e1ac",
+    "identical": true
+  },
+  "plot.py": {
+    "first": "b3294ca80e91f2d863d14453f71f30493345118b7de5468db0f74de0e06b1a66",
+    "repeat": "b3294ca80e91f2d863d14453f71f30493345118b7de5468db0f74de0e06b1a66",
+    "identical": true
+  },
+  "points.npz": {
+    "first": "e8a2fe7315ffa788a68eeb5406c89faaedd96c289915b91f2a78ba3cd7a83efd",
+    "repeat": "e8a2fe7315ffa788a68eeb5406c89faaedd96c289915b91f2a78ba3cd7a83efd",
+    "identical": true
+  },
+  "projected_00.npz": {
+    "first": "b168133924303469263d56dfc7af765d4f7a347a69b9a79192b01b1c97db22c5",
+    "repeat": "b168133924303469263d56dfc7af765d4f7a347a69b9a79192b01b1c97db22c5",
+    "identical": true
+  },
+  "projected_01.npz": {
+    "first": "a677753d62dbfdaf7a7c7434f9447dde9010cb143711fc60c97cc9854d011e91",
+    "repeat": "a677753d62dbfdaf7a7c7434f9447dde9010cb143711fc60c97cc9854d011e91",
+    "identical": true
+  },
+  "projected_02.npz": {
+    "first": "a5568b695cc0f46a9d03eca45430d75bd09b2888f00616dffc182bc52a15be05",
+    "repeat": "a5568b695cc0f46a9d03eca45430d75bd09b2888f00616dffc182bc52a15be05",
+    "identical": true
+  },
+  "projected_03.npz": {
+    "first": "b5225ccccee810ed36c03b837a2057808e132a5eedf3d41904078ee33c9188bf",
+    "repeat": "b5225ccccee810ed36c03b837a2057808e132a5eedf3d41904078ee33c9188bf",
+    "identical": true
+  },
+  "projected_04.npz": {
+    "first": "436e8d258d948332c6a2eff95a94a60a9b3005865159f4db1cd7970105452d17",
+    "repeat": "436e8d258d948332c6a2eff95a94a60a9b3005865159f4db1cd7970105452d17",
+    "identical": true
+  },
+  "projected_05.npz": {
+    "first": "9abe3013eb585e3caca6a0089c4345d50013fe4d97012d64a0dc9795de8a509f",
+    "repeat": "9abe3013eb585e3caca6a0089c4345d50013fe4d97012d64a0dc9795de8a509f",
+    "identical": true
+  },
+  "projected_06.npz": {
+    "first": "c34e551fc3c8b22c1ba7a631da0d3b91d8caa90a8b50f206a940d6a044a87b17",
+    "repeat": "c34e551fc3c8b22c1ba7a631da0d3b91d8caa90a8b50f206a940d6a044a87b17",
+    "identical": true
+  },
+  "projected_07.npz": {
+    "first": "32c1eaaf80131de3e75e1914161b5008568db39d197ac05eb5df7fcf0ca63f3a",
+    "repeat": "32c1eaaf80131de3e75e1914161b5008568db39d197ac05eb5df7fcf0ca63f3a",
+    "identical": true
+  },
+  "projected_08.npz": {
+    "first": "4310218ea0746d9d317e8130562622e94339585c2ce61e95e51d0311f6ce0afc",
+    "repeat": "4310218ea0746d9d317e8130562622e94339585c2ce61e95e51d0311f6ce0afc",
+    "identical": true
+  },
+  "projected_09.npz": {
+    "first": "123c42106cda26ee9f48b2d10c50498d463546a90e9ebc264a27c683ba9308a4",
+    "repeat": "123c42106cda26ee9f48b2d10c50498d463546a90e9ebc264a27c683ba9308a4",
+    "identical": true
+  },
+  "projected_10.npz": {
+    "first": "2bacda6979ca316b63ffc89c4c5c84cf351939d2b0f9c29fd9e0d17b07975bad",
+    "repeat": "2bacda6979ca316b63ffc89c4c5c84cf351939d2b0f9c29fd9e0d17b07975bad",
+    "identical": true
+  },
+  "projected_11.npz": {
+    "first": "5115abee3b14bb7ac018447d240607c4198d02ca2c6e1111cdce15c7836057c4",
+    "repeat": "5115abee3b14bb7ac018447d240607c4198d02ca2c6e1111cdce15c7836057c4",
+    "identical": true
+  },
+  "projected_12.npz": {
+    "first": "2b98c66e5497721f93cabde0ff08a23739925f2fde5a473a87bb323176e39afc",
+    "repeat": "2b98c66e5497721f93cabde0ff08a23739925f2fde5a473a87bb323176e39afc",
+    "identical": true
+  },
+  "raster.py": {
+    "first": "0554278032333a2eeaee959c848fffb36af365a6fcc46ef84042cab6bfacd0df",
+    "repeat": "0554278032333a2eeaee959c848fffb36af365a6fcc46ef84042cab6bfacd0df",
+    "identical": true
+  },
+  "reference.png": {
+    "first": "972c8ffd2ad85afd53df7a1c24dd167c062ae659e53d14ea593e7254a23809ad",
+    "repeat": "972c8ffd2ad85afd53df7a1c24dd167c062ae659e53d14ea593e7254a23809ad",
+    "identical": true
+  },
+  "scatter.py": {
+    "first": "3ec61426ee1521ed4a99308493e7d0d76fce3f61dce940c58d7dad618dcdcefa",
+    "repeat": "3ec61426ee1521ed4a99308493e7d0d76fce3f61dce940c58d7dad618dcdcefa",
+    "identical": true
+  },
+  "site.png": {
+    "first": "777abedf4a39c1d2b8dbeea5a424dc91396fa669595d87ccc7d9e75e78bf6b40",
+    "repeat": "777abedf4a39c1d2b8dbeea5a424dc91396fa669595d87ccc7d9e75e78bf6b40",
+    "identical": true
+  },
+  "summary.json": {
+    "first": "37c82cb927023ba8c307653d4abe37a30afdf8f9e11ab5428ac28c1bd0e8a2a2",
+    "repeat": "37c82cb927023ba8c307653d4abe37a30afdf8f9e11ab5428ac28c1bd0e8a2a2",
+    "identical": true
+  }
+}

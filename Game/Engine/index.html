@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><title>春日校园 · 植被漫游 V20</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/Engine/mark.svg"><link rel="stylesheet" href="/Engine/walk.css">
+<script type="module" src="/Engine/tour.mjs"></script></head>
+<body>
+<canvas id="view" tabindex="0" aria-label="春日校园植被，拖动环视，W A S D 移动"></canvas>
+<main id="interface" hidden>
+<header>
+  <div class="brand"><img src="/Engine/mark.svg" width="40" height="40" alt=""><div>春日校园<small>植被漫游　/　V20</small></div></div>
+  <nav aria-label="显示设置">
+   <button id="sun" aria-label="植被投影" aria-pressed="true" title="植被投影"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><span>树影</span></button>
+   <button id="wind" aria-label="风动" aria-pressed="true" title="风动 · 空格"><svg viewBox="0 0 24 24"><path d="M3 8h9a3 3 0 1 0-3-3M1.5 12h17a3 3 0 1 0-3-3m-12 7h9a3 3 0 1 1-3 3"/></svg><span>风动</span></button>
+   <button id="stats" aria-label="绘制统计" aria-pressed="false" title="绘制统计 · I"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>实测</span></button>
+   <button id="full" aria-label="切换全屏" title="切换全屏 · F"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+  </nav>
+</header>
+<aside id="panel" hidden>
+<h2>实时绘制 <span id="speed">—</span></h2>
+<dl>
+<dt>画布像素</dt><dd id="size"></dd>
+<dt>可见候选 / 总株点</dt><dd id="visible"></dd>
+<dt>树木 / 过渡株</dt><dd id="trees"></dd>
+<dt>植被三角面</dt><dd id="tris"></dd>
+<dt>主视图植被绘制</dt><dd id="calls"></dd>
+<dt>八向替身 / 绘制</dt><dd id="sprites"></dd>
+<dt>投影更新三角面</dt><dd id="shadow"></dd>
+<dt>底景三角面</dt><dd id="base"></dd>
+</dl>
+<p>帧率按浏览器实际绘制间隔统计，静止且关闭风动时暂停绘制。建筑与地表仅作定位。</p>
+</aside>
+<div id="message" role="status"></div>
+<footer>
+ <div class="place">
+   <div class="index"><b id="number">01</b><i></i><span>14</span></div>
+   <h1 id="title">湖东草坪</h1>
+   <p id="hint">拖动环视　滚轮进退　W A S D 移动　Q E 升降　H 隐藏</p>
+ </div>
+ <div class="controls">
+  <button id="prev" aria-label="上一机位" title="上一机位"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <label class="chooser"><svg viewBox="0 0 24 24"><path d="M3 6h5l2-2h4l2 2h5v13H3Z"/><circle cx="12" cy="12.5" r="3.6"/></svg>机位<select id="camera" aria-label="选择校园机位"></select><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></label>
+  <button id="next" aria-label="下一机位" title="下一机位"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button id="reset" title="回到原位 · R" aria-label="回到原位"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4.2 11a8 8 0 1 1 2 7"/></svg></button>
+ </div>
+</footer>
+</main>
+<section id="load"><div>
+<div class="badge"><img src="/Engine/mark.svg" width="46" height="46" alt="">春日校园　/　V20</div>
+<h2 id="state">正在载入校园植被</h2><div class="line"><div id="progress"></div></div>
+<p id="stage" role="status">准备图形设备</p>
+<button id="retry" hidden>重新载入</button>
+</div></section>
+</body></html>

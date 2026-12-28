@@ -1,0 +1,68 @@
+{
+  "method": "Planting.bin groups in six LakeEast cameras, zfar=280 m. Conservative group visibility before per-plant distances. Three artificial normalized depth fixtures (clear, left 48%, solid). Not real building occlusion or rendered frame counts.",
+  "stream": "91ba2d3a760807bdc7537c6fa59f0ad256a39ca3f0be44a87a50aafb1689a4d5",
+  "roots": 291574,
+  "groups": 12224,
+  "results": [
+    {
+      "camera": "Ref2",
+      "visibleBatches": 2237,
+      "frustumCandidates": 75213,
+      "rejectedByFrustum": 216361,
+      "clearRejected": 0,
+      "leftRejected": 21433,
+      "solidRejected": 66483,
+      "nearCrossings": 8730
+    },
+    {
+      "camera": "Ref1",
+      "visibleBatches": 1657,
+      "frustumCandidates": 60888,
+      "rejectedByFrustum": 230686,
+      "clearRejected": 0,
+      "leftRejected": 12359,
+      "solidRejected": 55584,
+      "nearCrossings": 5304
+    },
+    {
+      "camera": "Lake",
+      "visibleBatches": 1086,
+      "frustumCandidates": 49656,
+      "rejectedByFrustum": 241918,
+      "clearRejected": 0,
+      "leftRejected": 9220,
+      "solidRejected": 39913,
+      "nearCrossings": 9743
+    },
+    {
+      "camera": "Bed",
+      "visibleBatches": 770,
+      "frustumCandidates": 31007,
+      "rejectedByFrustum": 260567,
+      "clearRejected": 0,
+      "leftRejected": 3679,
+      "solidRejected": 21143,
+      "nearCrossings": 9864
+    },
+    {
+      "camera": "Grove",
+      "visibleBatches": 1210,
+      "frustumCandidates": 49947,
+      "rejectedByFrustum": 241627,
+      "clearRejected": 0,
+      "leftRejected": 8395,
+      "solidRejected": 45276,
+      "nearCrossings": 4671
+    },
+    {
+      "camera": "Overview",
+      "visibleBatches": 714,
+      "frustumCandidates": 32803,
+      "rejectedByFrustum": 258771,
+      "clearRejected": 0,
+      "leftRejected": 3387,
+      "solidRejected": 31579,
+      "nearCrossings": 1224
+    }
+  ]
+}

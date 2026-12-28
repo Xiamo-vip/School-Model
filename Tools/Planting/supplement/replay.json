@@ -1,0 +1,25 @@
+{
+  "release_replayed_exactly": {
+    "points.npz": "66054359a99407c4c0096a98b5d3b6636404796087650a391f23af46033eb3d5",
+    "groups.npz": "049b575b17a0551b6acbb39ddcc92adae72f1b59bb673714d44410aa56f83618",
+    "plan.json": "f31c73d632c0de9f0dd15b149e7f16f17b40696a4671d3ae58f61159ce50e543",
+    "reference.png": "79051590f2232d018b4298b03ea202bd903dbbdf64cd94fed2d127b5518fb3b8"
+  },
+  "base_files_read_only": {
+    "points.npz": "e8a2fe7315ffa788a68eeb5406c89faaedd96c289915b91f2a78ba3cd7a83efd",
+    "summary.json": "37c82cb927023ba8c307653d4abe37a30afdf8f9e11ab5428ac28c1bd0e8a2a2",
+    "audit.json": "21ba941f9de54664b60821856ad43e8ea59cefce7e76428f1da7513c399e492f",
+    "replay_test.json": "d6ce2c3361a34b1d0e11fdff087f9b6dda7d5f20827cc56b48c5b4b38a2efc91"
+  },
+  "simulated_stacked_sizes": {
+    "lawn": 144204,
+    "tussock": 15999,
+    "flower": 17568,
+    "fern": 3750,
+    "shrub": 1254,
+    "azalea": 918
+  },
+  "peak_MB": 309.8,
+  "python": "3.14.0",
+  "numpy": "2.4.3"
+}

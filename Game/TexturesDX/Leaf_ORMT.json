@@ -1,0 +1,438 @@
+{
+ "file": "Leaf_ORMT.dds",
+ "width": 512,
+ "height": 512,
+ "mips": 10,
+ "layers": 32,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Canopy_ORM.png": "1b5242f91efb3f44e64e854393fe1553b629e7b8ca8678bfac77e9204d29f3fe",
+  "Garden_ORM.png": "5f48e29699c26edf93ffa99603b65f7a55d6b1fe0f376177982825e2c08925d9",
+  "Canopy_Thickness.png": "4eebb67cec830ccb135b818e66dd51e16e3a586227fe254b1e92dd4d6a6ea14f",
+  "Garden_Thickness.png": "4c37d10f0b6d83a46cd54d17799e203f10658de631d8a8eb7f5a4244af7baa74",
+  "Canopy_Base.png": "5d99a70d8142e178516e6743559e8c26f8b876a094ab8f347e4c3518cfe1fcef",
+  "Garden_Base.png": "ceaf117ca85223686a6bc696c4308a53c8e09cd523e377c80ddcf1fb75ea2f43"
+ },
+ "payload": 11185664,
+ "sha256": "0f611dadfa0f5525122ed5ef4caecd008e6e449bca9d8b2eccf51d085b0dbb12",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Canopy_ORM.png",
+   "cell": 0,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.48517000675201416,
+    0.536270022392273,
+    0.05418999865651131,
+    0.5463899970054626
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 1,
+   "original": "Canopy_ORM.png",
+   "cell": 1,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.5286700129508972,
+    0.5782999992370605,
+    0.057029999792575836,
+    0.6126800179481506
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 2,
+   "original": "Canopy_ORM.png",
+   "cell": 2,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.5104100108146667,
+    0.5618100166320801,
+    0.05728999897837639,
+    0.5779399871826172
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 3,
+   "original": "Canopy_ORM.png",
+   "cell": 3,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.515250027179718,
+    0.5694299936294556,
+    0.05592000111937523,
+    0.5804499983787537
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 4,
+   "original": "Canopy_ORM.png",
+   "cell": 4,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.5699999928474426,
+    0.649649977684021,
+    0.048489999026060104,
+    0.6387900114059448
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 5,
+   "original": "Canopy_ORM.png",
+   "cell": 5,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.6334800124168396,
+    0.7290800213813782,
+    0.05375999957323074,
+    0.7137600183486938
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 6,
+   "original": "Canopy_ORM.png",
+   "cell": 6,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.4431000053882599,
+    0.4269599914550781,
+    0.08098000288009644,
+    0.5059800148010254
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 7,
+   "original": "Canopy_ORM.png",
+   "cell": 7,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.9533299803733826,
+    0.8791400194168091,
+    0.029769999906420708,
+    0.9019700288772583
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 8,
+   "original": "Canopy_ORM.png",
+   "cell": 8,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.19616000354290009,
+    0.2955699861049652,
+    0.015720000490546227,
+    0.3110499978065491
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 9,
+   "original": "Canopy_ORM.png",
+   "cell": 9,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.21585999429225922,
+    0.3436200022697449,
+    0.01947000063955784,
+    0.3039500117301941
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 10,
+   "original": "Canopy_ORM.png",
+   "cell": 10,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.4248400032520294,
+    0.39621999859809875,
+    0.07089000195264816,
+    0.5100700259208679
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 11,
+   "original": "Canopy_ORM.png",
+   "cell": 11,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.37821000814437866,
+    0.41756999492645264,
+    0.029769999906420708,
+    0.45131000876426697
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 12,
+   "original": "Canopy_ORM.png",
+   "cell": 12,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.9242900013923645,
+    0.858519971370697,
+    0.029079999774694443,
+    0.869979977607727
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 13,
+   "original": "Canopy_ORM.png",
+   "cell": 13,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.3555299937725067,
+    0.4294700026512146,
+    0.02556000091135502,
+    0.4546700119972229
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 14,
+   "original": "Canopy_ORM.png",
+   "cell": 14,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.10160999745130539,
+    0.08845999836921692,
+    0.01348000019788742,
+    0.16312000155448914
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 15,
+   "original": "Canopy_ORM.png",
+   "cell": 15,
+   "thickness": "Canopy_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.010060000233352184,
+    0.037060000002384186,
+    0.0002300000051036477,
+    0.11421000212430954
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 16,
+   "original": "Garden_ORM.png",
+   "cell": 0,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.13771000504493713,
+    0.2692599892616272,
+    0.03449000045657158,
+    0.2791900038719177
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 17,
+   "original": "Garden_ORM.png",
+   "cell": 1,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.12725000083446503,
+    0.24403999745845795,
+    0.03108000010251999,
+    0.26054999232292175
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 18,
+   "original": "Garden_ORM.png",
+   "cell": 2,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.5267400145530701,
+    0.5782399773597717,
+    0.06001000106334686,
+    0.609279990196228
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 19,
+   "original": "Garden_ORM.png",
+   "cell": 3,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.1163799986243248,
+    0.28703001141548157,
+    0.028510000556707382,
+    0.26482000946998596
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 20,
+   "original": "Garden_ORM.png",
+   "cell": 4,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.5699999928474426,
+    0.649649977684021,
+    0.048489999026060104,
+    0.6387900114059448
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 21,
+   "original": "Garden_ORM.png",
+   "cell": 5,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.6334800124168396,
+    0.7290800213813782,
+    0.05375999957323074,
+    0.7137600183486938
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 22,
+   "original": "Garden_ORM.png",
+   "cell": 6,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.3963100016117096,
+    0.38749000430107117,
+    0.06626000255346298,
+    0.4795899987220764
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 23,
+   "original": "Garden_ORM.png",
+   "cell": 7,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.10293000191450119,
+    0.16035999357700348,
+    0.04592999815940857,
+    0.2859500050544739
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 24,
+   "original": "Garden_ORM.png",
+   "cell": 8,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.31321999430656433,
+    0.3580699861049652,
+    0.0364300012588501,
+    0.3976700007915497
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 25,
+   "original": "Garden_ORM.png",
+   "cell": 9,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.37171998620033264,
+    0.44732001423835754,
+    0.04459000006318092,
+    0.43584999442100525
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 26,
+   "original": "Garden_ORM.png",
+   "cell": 10,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.10648000240325928,
+    0.17159999907016754,
+    0.02020999975502491,
+    0.23309999704360962
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 27,
+   "original": "Garden_ORM.png",
+   "cell": 11,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.13485999405384064,
+    0.27757999300956726,
+    0.04809999838471413,
+    0.28613999485969543
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 28,
+   "original": "Garden_ORM.png",
+   "cell": 12,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.11258000135421753,
+    0.17810000479221344,
+    0.04648999869823456,
+    0.30386000871658325
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 29,
+   "original": "Garden_ORM.png",
+   "cell": 13,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.3075299859046936,
+    0.3983199894428253,
+    0.025259999558329582,
+    0.4054499864578247
+   ],
+   "metallic_blue_max": 4
+  },
+  {
+   "layer": 30,
+   "original": "Garden_ORM.png",
+   "cell": 14,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.10160999745130539,
+    0.08845999836921692,
+    0.01348000019788742,
+    0.16312000155448914
+   ],
+   "metallic_blue_max": 1
+  },
+  {
+   "layer": 31,
+   "original": "Garden_ORM.png",
+   "cell": 15,
+   "thickness": "Garden_Thickness.png",
+   "mean_abs_code_rgba": [
+    0.010060000233352184,
+    0.037060000002384186,
+    0.0002300000051036477,
+    0.11421000212430954
+   ],
+   "metallic_blue_max": 1
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

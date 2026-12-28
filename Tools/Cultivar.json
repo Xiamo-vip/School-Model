@@ -1,0 +1,15 @@
+{
+  "preset": "Tree_Camphor_A",
+  "variant": "C",
+  "seed": 53071,
+  "height": 9.85,
+  "trunk_radius": 0.249,
+  "crown_width": 11.42,
+  "branch_density": 1.08,
+  "branch_angle": 63.0,
+  "branch_curvature": 1.19,
+  "leaf_density": 1.06,
+  "leaf_scale": 0.94,
+  "age": 37,
+  "wind_strength": 0.83
+}

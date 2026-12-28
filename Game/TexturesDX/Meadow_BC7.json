@@ -1,0 +1,28 @@
+{
+ "file": "Meadow_BC7.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Meadow_BaseColor.png": "d208c8105055714c951fb48fe59ae62e47436f6ba3b2b669fef998620fb869e0"
+ },
+ "payload": 1398128,
+ "sha256": "8be90c302289363747ba97e2de129ce776cf43ae2bb09cbab0aeb83ddd9336a5",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Meadow_BaseColor.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.3037300109863281,
+    0.30643001198768616,
+    0.3167000114917755,
+    0.23074999451637268
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

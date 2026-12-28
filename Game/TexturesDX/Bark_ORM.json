@@ -1,0 +1,29 @@
+{
+ "file": "Bark_ORM.dds",
+ "width": 2048,
+ "height": 2048,
+ "mips": 12,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Bark_ORM.png": "31470876e014d6649b2168c6c9b4b7c454da3ab23c1a2221929800745f122b3b"
+ },
+ "payload": 5592432,
+ "sha256": "35d1da642d828b247db7dfd598a691b114a7ac200e1dd242d95f2b9e6a5b9cb7",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Bark_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.8963500261306763,
+    0.7717099785804749,
+    0.014120000414550304,
+    0.04926000162959099
+   ],
+   "metallic_blue_max": 7
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

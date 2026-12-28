@@ -1,0 +1,54 @@
+{
+ "arrays": {
+  "Sampling.hlsl": "3098a6af8592b250e30c5a6657811aacec35825e5fddcfbad99646a4462f03fd",
+  "Check.hlsl": "17b76e07378a907acc25979bc3c72d654b165ae92c12e7a9dc845c3ef8798b2c",
+  "ShaderCheck.hlsl": "fe106a0375878f67f2ffccef57153d9ffbecb7aa059e39ffc033a45cae73a878"
+ },
+ "version": "Windows-11-10.0.26200-SP0",
+ "compiler": "D3DCompile / d3dcompiler_47.dll, SM5 strict + warnings as errors",
+ "sha256": "39559189a0622ae860e031c6b349d6f68f5ee70bdb75f1c2c732f3795d83af53",
+ "tests": [
+  {
+   "entry": "TestVertex",
+   "profile": "vs_5_0",
+   "compiled_bytes": 5556,
+   "sha256": "c601d84730085ba33773ae6b137fe0d72441eef739955caf01763fbaddf34fca",
+   "log": ""
+  },
+  {
+   "entry": "TestLeaf",
+   "profile": "ps_5_0",
+   "compiled_bytes": 2940,
+   "sha256": "9feb7dc8d766ec1ef13fd56119e14e6f51d0d3a1cd44321edc4ba7751f34159f",
+   "log": ""
+  },
+  {
+   "entry": "TestBillboard",
+   "profile": "ps_5_0",
+   "compiled_bytes": 3804,
+   "sha256": "bbeaee266aebe4a3c9600216d74667442897adc1f5b1ea3ac6012ca54ff606cf",
+   "log": ""
+  },
+  {
+   "entry": "TestCalibrated",
+   "profile": "vs_5_0",
+   "compiled_bytes": 6596,
+   "sha256": "9d08f307a9b65c0cbb1c6b2fa0f5c924c135552cd7caa3ec0b4904fead362506",
+   "log": ""
+  },
+  {
+   "entry": "ArrayBlade",
+   "profile": "ps_5_0",
+   "compiled_bytes": 2076,
+   "sha256": "3fc206b653b60fcb9dd12d129a3d9037df27417674e8d7a130b627737878bada",
+   "log": ""
+  },
+  {
+   "entry": "ArrayView",
+   "profile": "ps_5_0",
+   "compiled_bytes": 2700,
+   "sha256": "a4f765a3f1d54859782759f7bfb19295681aab77c4b87ef943035213e55e81a1",
+   "log": ""
+  }
+ ]
+}

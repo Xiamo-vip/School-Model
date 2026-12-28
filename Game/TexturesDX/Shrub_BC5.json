@@ -1,0 +1,25 @@
+{
+ "file": "Shrub_BC5.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 83,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Shrub_N.png": "4a428e1545905dee3f0d6069014e61df30288df0c46a01fb2b2d60102cfa8dea"
+ },
+ "payload": 1398128,
+ "sha256": "d9c2317dcf811f90bea19fcf2cf5531613fc841d6c5a6024024aed740ef4879e",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Shrub_N.png",
+   "cell": 0,
+   "angular_samples": 1048576,
+   "normal_mean_degrees": 0.4106,
+   "normal_p99_degrees": 2.45597
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

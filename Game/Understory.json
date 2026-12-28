@@ -1,0 +1,2050 @@
+{
+  "path": "Understory.glb",
+  "file_bytes": 21096656,
+  "sha256": "518139b7653e7c49c8bf128a2958e00efb72cae65af8df56eb7ffac6222852a6",
+  "materials": 19,
+  "textures": {
+    "Meadow_BaseColor.png": [
+      1024,
+      1024
+    ],
+    "Meadow_ORM.png": [
+      1024,
+      1024
+    ],
+    "Meadow_NormalGL.png": [
+      1024,
+      1024
+    ],
+    "Shrub_BC.jpg": [
+      1024,
+      1024
+    ],
+    "Shrub_ORM.png": [
+      1024,
+      1024
+    ],
+    "Shrub_N.png": [
+      1024,
+      1024
+    ]
+  },
+  "prototypes": [
+    {
+      "name": "Meadow_Acorus_A_LOD0",
+      "triangles": 1322,
+      "vertices": 1217,
+      "render_vertices": 1217,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 85820,
+      "bounds": [
+        [
+          -0.6119431853294373,
+          -0.008778845891356468,
+          -0.5291310548782349
+        ],
+        [
+          0.6218703985214233,
+          0.9124115705490112,
+          0.6634088158607483
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Acorus_A_LOD1",
+      "triangles": 409,
+      "vertices": 531,
+      "render_vertices": 531,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 36438,
+      "bounds": [
+        [
+          -0.6119431853294373,
+          -0.008778845891356468,
+          -0.5291310548782349
+        ],
+        [
+          0.6218703985214233,
+          0.9124115705490112,
+          0.6634088158607483
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Acorus_B_LOD0",
+      "triangles": 1454,
+      "vertices": 1320,
+      "render_vertices": 1320,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 93204,
+      "bounds": [
+        [
+          -0.3492231070995331,
+          -0.008696289733052254,
+          -0.6706297397613525
+        ],
+        [
+          0.6336559057235718,
+          0.8366898894309998,
+          0.4961642622947693
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Acorus_B_LOD1",
+      "triangles": 442,
+      "vertices": 576,
+      "render_vertices": 576,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 39516,
+      "bounds": [
+        [
+          -0.3492231070995331,
+          -0.008696289733052254,
+          -0.6706297397613525
+        ],
+        [
+          0.6336559057235718,
+          0.8366898894309998,
+          0.4961642622947693
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Begonia_A_LOD0",
+      "triangles": 2460,
+      "vertices": 2490,
+      "render_vertices": 2490,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 174120,
+      "bounds": [
+        [
+          -0.18578721582889557,
+          -0.005633576773107052,
+          -0.2326137274503708
+        ],
+        [
+          0.15298303961753845,
+          0.35937821865081787,
+          0.15474757552146912
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Begonia_A_LOD1",
+      "triangles": 482,
+      "vertices": 652,
+      "render_vertices": 652,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 44620,
+      "bounds": [
+        [
+          -0.18578721582889557,
+          -0.005633576773107052,
+          -0.2326137274503708
+        ],
+        [
+          0.15298303961753845,
+          0.35937821865081787,
+          0.15474757552146912
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Begonia_B_LOD0",
+      "triangles": 2910,
+      "vertices": 2941,
+      "render_vertices": 2941,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 205684,
+      "bounds": [
+        [
+          -0.1946340948343277,
+          -0.005730732344090939,
+          -0.18688346445560455
+        ],
+        [
+          0.23908749222755432,
+          0.3355514109134674,
+          0.1601341962814331
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Begonia_B_LOD1",
+      "triangles": 570,
+      "vertices": 770,
+      "render_vertices": 770,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 52700,
+      "bounds": [
+        [
+          -0.1946340948343277,
+          -0.005730732344090939,
+          -0.18688346445560455
+        ],
+        [
+          0.23908749222755432,
+          0.3355514109134674,
+          0.1601341962814331
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Bellis",
+      "triangles": 1005,
+      "vertices": 1190,
+      "render_vertices": 1190,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 82190,
+      "bounds": [
+        [
+          -0.14186060428619385,
+          -0.006537182256579399,
+          -0.12767314910888672
+        ],
+        [
+          0.1429014354944229,
+          0.1736784279346466,
+          0.11743711680173874
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Carex_A",
+      "triangles": 606,
+      "vertices": 750,
+      "render_vertices": 750,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 51636,
+      "bounds": [
+        [
+          -0.2210037112236023,
+          -0.00910026766359806,
+          -0.23557953536510468
+        ],
+        [
+          0.24691784381866455,
+          0.40815970301628113,
+          0.24769684672355652
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Carex_B",
+      "triangles": 690,
+      "vertices": 862,
+      "render_vertices": 862,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 59308,
+      "bounds": [
+        [
+          -0.17171074450016022,
+          -0.009046352468430996,
+          -0.18619869649410248
+        ],
+        [
+          0.17897966504096985,
+          0.3690682351589203,
+          0.17267604172229767
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Catharanthus",
+      "triangles": 532,
+      "vertices": 616,
+      "render_vertices": 616,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 42616,
+      "bounds": [
+        [
+          -0.11206454038619995,
+          -0.006392286159098148,
+          -0.13416612148284912
+        ],
+        [
+          0.13504663109779358,
+          0.30072706937789917,
+          0.09382923692464828
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Coreopsis_A_LOD0",
+      "triangles": 1736,
+      "vertices": 2163,
+      "render_vertices": 2163,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 148848,
+      "bounds": [
+        [
+          -0.186916783452034,
+          -0.003584464779123664,
+          -0.1904803365468979
+        ],
+        [
+          0.1983136236667633,
+          0.509070634841919,
+          0.15282897651195526
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Coreopsis_A_LOD1",
+      "triangles": 511,
+      "vertices": 658,
+      "render_vertices": 658,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 45178,
+      "bounds": [
+        [
+          -0.186916783452034,
+          -0.003584464779123664,
+          -0.1904803365468979
+        ],
+        [
+          0.1983136236667633,
+          0.509070634841919,
+          0.15282897651195526
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Coreopsis_B_LOD0",
+      "triangles": 1984,
+      "vertices": 2472,
+      "render_vertices": 2472,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 170112,
+      "bounds": [
+        [
+          -0.21861295402050018,
+          -0.0036226664669811726,
+          -0.1723816990852356
+        ],
+        [
+          0.21000009775161743,
+          0.4936993718147278,
+          0.25564706325531006
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Coreopsis_B_LOD1",
+      "triangles": 584,
+      "vertices": 752,
+      "render_vertices": 752,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 51632,
+      "bounds": [
+        [
+          -0.21861295402050018,
+          -0.0036226664669811726,
+          -0.1723816990852356
+        ],
+        [
+          0.21000009775161743,
+          0.4936993718147278,
+          0.25564706325531006
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Cynodon_A",
+      "triangles": 500,
+      "vertices": 900,
+      "render_vertices": 900,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 60600,
+      "bounds": [
+        [
+          -0.8567857146263123,
+          -0.006000003311783075,
+          -0.7916099429130554
+        ],
+        [
+          0.8772839903831482,
+          0.10648579150438309,
+          0.7998294830322266
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Cynodon_B",
+      "triangles": 512,
+      "vertices": 912,
+      "render_vertices": 912,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 61440,
+      "bounds": [
+        [
+          -0.8213843107223511,
+          -0.006000002380460501,
+          -0.8228939771652222
+        ],
+        [
+          0.84498131275177,
+          0.12148173153400421,
+          0.8289672136306763
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Cynodon_C",
+      "triangles": 516,
+      "vertices": 916,
+      "render_vertices": 916,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 61720,
+      "bounds": [
+        [
+          -0.8512486815452576,
+          -0.006000003311783075,
+          -0.8629307150840759
+        ],
+        [
+          0.8291434049606323,
+          0.12800000607967377,
+          0.8523368835449219
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Cynodon_D",
+      "triangles": 506,
+      "vertices": 906,
+      "render_vertices": 906,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 61020,
+      "bounds": [
+        [
+          -0.8697677850723267,
+          -0.006000003311783075,
+          -0.8440374135971069
+        ],
+        [
+          0.8518410921096802,
+          0.11679510772228241,
+          0.8729691505432129
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Gazania",
+      "triangles": 882,
+      "vertices": 1023,
+      "render_vertices": 1023,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 70764,
+      "bounds": [
+        [
+          -0.16082218289375305,
+          -0.006433432921767235,
+          -0.15944714844226837
+        ],
+        [
+          0.11529024690389633,
+          0.21300454437732697,
+          0.15642264485359192
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Iris_A_LOD0",
+      "triangles": 1320,
+      "vertices": 1293,
+      "render_vertices": 1293,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 90672,
+      "bounds": [
+        [
+          -0.22719207406044006,
+          -0.00877874530851841,
+          -0.2723003029823303
+        ],
+        [
+          0.2619374692440033,
+          0.5751161575317383,
+          0.17787517607212067
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Iris_A_LOD1",
+      "triangles": 333,
+      "vertices": 423,
+      "render_vertices": 423,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 29070,
+      "bounds": [
+        [
+          -0.22719207406044006,
+          -0.00877874530851841,
+          -0.2723003029823303
+        ],
+        [
+          0.2619374692440033,
+          0.5751161575317383,
+          0.17787517607212067
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Iris_B_LOD0",
+      "triangles": 1760,
+      "vertices": 1724,
+      "render_vertices": 1724,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 120896,
+      "bounds": [
+        [
+          -0.2642329931259155,
+          -0.00904024951159954,
+          -0.271128386259079
+        ],
+        [
+          0.25310850143432617,
+          0.6075596213340759,
+          0.19763965904712677
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Iris_B_LOD1",
+      "triangles": 444,
+      "vertices": 564,
+      "render_vertices": 564,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 38760,
+      "bounds": [
+        [
+          -0.2642329931259155,
+          -0.00904024951159954,
+          -0.271128386259079
+        ],
+        [
+          0.25310850143432617,
+          0.6075596213340759,
+          0.19763965904712677
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Miscanthus_A_LOD0",
+      "triangles": 2524,
+      "vertices": 3482,
+      "render_vertices": 3482,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 237992,
+      "bounds": [
+        [
+          -0.6510342955589294,
+          -0.009115984663367271,
+          -0.6581159234046936
+        ],
+        [
+          0.6618281006813049,
+          1.4885953664779663,
+          0.6947031021118164
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Miscanthus_A_LOD1",
+      "triangles": 515,
+      "vertices": 711,
+      "render_vertices": 711,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 48594,
+      "bounds": [
+        [
+          -0.6510342955589294,
+          -0.009115984663367271,
+          -0.6581159234046936
+        ],
+        [
+          0.6618281006813049,
+          1.4885953664779663,
+          0.6947031021118164
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Miscanthus_B_LOD0",
+      "triangles": 2943,
+      "vertices": 4077,
+      "render_vertices": 4077,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 278586,
+      "bounds": [
+        [
+          -0.6605122089385986,
+          -0.00911952368915081,
+          -0.7584757208824158
+        ],
+        [
+          0.7455679774284363,
+          1.5366389751434326,
+          0.7083991765975952
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Miscanthus_B_LOD1",
+      "triangles": 585,
+      "vertices": 807,
+      "render_vertices": 807,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 55158,
+      "bounds": [
+        [
+          -0.6605122089385986,
+          -0.00911952368915081,
+          -0.7584757208824158
+        ],
+        [
+          0.7455679774284363,
+          1.5366389751434326,
+          0.7083991765975952
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Nephrolepis_A",
+      "triangles": 1337,
+      "vertices": 1505,
+      "render_vertices": 1505,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 104342,
+      "bounds": [
+        [
+          -0.247929185628891,
+          -0.009592883288860321,
+          -0.260863333940506
+        ],
+        [
+          0.24733784794807434,
+          0.25400859117507935,
+          0.1562756448984146
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Nephrolepis_B",
+      "triangles": 2007,
+      "vertices": 2259,
+      "render_vertices": 2259,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 156618,
+      "bounds": [
+        [
+          -0.20078779757022858,
+          -0.009944494813680649,
+          -0.2354186326265335
+        ],
+        [
+          0.34173011779785156,
+          0.3055547773838043,
+          0.32606613636016846
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Ophiopogon_A",
+      "triangles": 405,
+      "vertices": 495,
+      "render_vertices": 495,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 34110,
+      "bounds": [
+        [
+          -0.17861437797546387,
+          -0.009088854305446148,
+          -0.19442179799079895
+        ],
+        [
+          0.16169875860214233,
+          0.2356014847755432,
+          0.18988053500652313
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Ophiopogon_B",
+      "triangles": 540,
+      "vertices": 660,
+      "render_vertices": 660,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 45480,
+      "bounds": [
+        [
+          -0.2699810266494751,
+          -0.00911242701113224,
+          -0.25033438205718994
+        ],
+        [
+          0.2658824324607849,
+          0.2303394079208374,
+          0.24707408249378204
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Salvia_A_LOD0",
+      "triangles": 2500,
+      "vertices": 2280,
+      "render_vertices": 2280,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 160920,
+      "bounds": [
+        [
+          -0.1915673315525055,
+          -0.006718769669532776,
+          -0.12259163707494736
+        ],
+        [
+          0.17085304856300354,
+          0.5200133323669434,
+          0.16957853734493256
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Salvia_A_LOD1",
+      "triangles": 490,
+      "vertices": 720,
+      "render_vertices": 720,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 49020,
+      "bounds": [
+        [
+          -0.1915673315525055,
+          -0.006718769669532776,
+          -0.12259163707494736
+        ],
+        [
+          0.17085304856300354,
+          0.5200133323669434,
+          0.16957853734493256
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Salvia_B_LOD0",
+      "triangles": 3000,
+      "vertices": 2736,
+      "render_vertices": 2736,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 193104,
+      "bounds": [
+        [
+          -0.1536853015422821,
+          -0.006406320258975029,
+          -0.16658653318881989
+        ],
+        [
+          0.1774793565273285,
+          0.552773654460907,
+          0.20890527963638306
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Salvia_B_LOD1",
+      "triangles": 588,
+      "vertices": 864,
+      "render_vertices": 864,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 58824,
+      "bounds": [
+        [
+          -0.1536853015422821,
+          -0.006406320258975029,
+          -0.16658653318881989
+        ],
+        [
+          0.1774793565273285,
+          0.552773654460907,
+          0.20890527963638306
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Sward_A",
+      "triangles": 1700,
+      "vertices": 4452,
+      "render_vertices": 4452,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 295128,
+      "bounds": [
+        [
+          -0.854906439781189,
+          -0.007000006269663572,
+          -0.837182343006134
+        ],
+        [
+          0.8493432402610779,
+          0.08355575799942017,
+          0.842975914478302
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Sward_B",
+      "triangles": 1732,
+      "vertices": 4512,
+      "render_vertices": 4512,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 299160,
+      "bounds": [
+        [
+          -0.8494129180908203,
+          -0.007000006269663572,
+          -0.8237169981002808
+        ],
+        [
+          0.8376718163490295,
+          0.0859888568520546,
+          0.880535364151001
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Sward_C",
+      "triangles": 1735,
+      "vertices": 4509,
+      "render_vertices": 4509,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 298986,
+      "bounds": [
+        [
+          -0.8545874953269958,
+          -0.007000006269663572,
+          -0.8473620414733887
+        ],
+        [
+          0.8477122187614441,
+          0.0856594666838646,
+          0.8328640460968018
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Sward_D",
+      "triangles": 1731,
+      "vertices": 4497,
+      "render_vertices": 4497,
+      "draw_sections": 1,
+      "slots": 1,
+      "geometry_bytes": 298194,
+      "bounds": [
+        [
+          -0.8821345567703247,
+          -0.00700000487267971,
+          -0.845716655254364
+        ],
+        [
+          0.8656579852104187,
+          0.08477915823459625,
+          0.831283450126648
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Taraxacum",
+      "triangles": 1290,
+      "vertices": 1542,
+      "render_vertices": 1542,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 106428,
+      "bounds": [
+        [
+          -0.18768885731697083,
+          -0.00636434368789196,
+          -0.1331765353679657
+        ],
+        [
+          0.16407714784145355,
+          0.21728390455245972,
+          0.0857391208410263
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Trifolium",
+      "triangles": 1565,
+      "vertices": 1875,
+      "render_vertices": 1875,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 129390,
+      "bounds": [
+        [
+          -0.1497138887643814,
+          -0.006469012703746557,
+          -0.11726736277341843
+        ],
+        [
+          0.15459440648555756,
+          0.15887542068958282,
+          0.18927925825119019
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Meadow_Vinca",
+      "triangles": 665,
+      "vertices": 770,
+      "render_vertices": 770,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 53270,
+      "bounds": [
+        [
+          -0.1410607397556305,
+          -0.00640190439298749,
+          -0.17126542329788208
+        ],
+        [
+          0.13422398269176483,
+          0.2629154920578003,
+          0.11376189440488815
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_A_LOD0",
+      "triangles": 5596,
+      "vertices": 6912,
+      "render_vertices": 7316,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 501800,
+      "bounds": [
+        [
+          -0.400710791349411,
+          0.0,
+          -0.39049914479255676
+        ],
+        [
+          0.4260399043560028,
+          0.8054432272911072,
+          0.3880372643470764
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_A_LOD1",
+      "triangles": 1144,
+      "vertices": 1852,
+      "render_vertices": 1852,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 125392,
+      "bounds": [
+        [
+          -0.400710791349411,
+          0.0,
+          -0.39049914479255676
+        ],
+        [
+          0.4260399043560028,
+          0.8054432272911072,
+          0.3880372643470764
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_B_LOD0",
+      "triangles": 5384,
+      "vertices": 6689,
+      "render_vertices": 7068,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 484656,
+      "bounds": [
+        [
+          -0.5103524327278137,
+          0.0,
+          -0.36005640029907227
+        ],
+        [
+          0.4524341821670532,
+          0.9244799613952637,
+          0.4202090799808502
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_B_LOD1",
+      "triangles": 1094,
+      "vertices": 1797,
+      "render_vertices": 1797,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 121572,
+      "bounds": [
+        [
+          -0.5103524327278137,
+          0.0,
+          -0.36005640029907227
+        ],
+        [
+          0.4524341821670532,
+          0.9244799613952637,
+          0.4202090799808502
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_C_LOD0",
+      "triangles": 5862,
+      "vertices": 7311,
+      "render_vertices": 7716,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 528996,
+      "bounds": [
+        [
+          -0.4644300937652588,
+          0.0,
+          -0.3655570447444916
+        ],
+        [
+          0.4335748553276062,
+          0.7518545389175415,
+          0.4202038645744324
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Azalea_C_LOD1",
+      "triangles": 1170,
+      "vertices": 1923,
+      "render_vertices": 1923,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 130092,
+      "bounds": [
+        [
+          -0.4644300937652588,
+          0.0,
+          -0.3655570447444916
+        ],
+        [
+          0.4335748553276062,
+          0.7518545389175415,
+          0.4202038645744324
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Croton_A_LOD0",
+      "triangles": 12852,
+      "vertices": 8631,
+      "render_vertices": 8721,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 670140,
+      "bounds": [
+        [
+          -0.5300414562225342,
+          0.0,
+          -0.444521963596344
+        ],
+        [
+          0.4638122320175171,
+          1.1014376878738403,
+          0.45906198024749756
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 243,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Croton_A_LOD1",
+      "triangles": 1728,
+      "vertices": 1674,
+      "render_vertices": 1764,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 130320,
+      "bounds": [
+        [
+          -0.5300414562225342,
+          0.0,
+          -0.444521963596344
+        ],
+        [
+          0.4638122320175171,
+          1.1014376878738403,
+          0.45906198024749756
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 189,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Croton_B_LOD0",
+      "triangles": 12852,
+      "vertices": 8631,
+      "render_vertices": 8721,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 670140,
+      "bounds": [
+        [
+          -0.47301849722862244,
+          0.0,
+          -0.4969615340232849
+        ],
+        [
+          0.5015518069267273,
+          1.3152761459350586,
+          0.4652887284755707
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 243,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Croton_B_LOD1",
+      "triangles": 1728,
+      "vertices": 1674,
+      "render_vertices": 1764,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 130320,
+      "bounds": [
+        [
+          -0.47301849722862244,
+          0.0,
+          -0.4969615340232849
+        ],
+        [
+          0.5015518069267273,
+          1.3152761459350586,
+          0.4652887284755707
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 189,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_A_LOD0",
+      "triangles": 5042,
+      "vertices": 6618,
+      "render_vertices": 6858,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 469164,
+      "bounds": [
+        [
+          -0.5482833385467529,
+          0.0,
+          -0.45438116788864136
+        ],
+        [
+          0.4801788926124573,
+          0.9402164816856384,
+          0.5259296298027039
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_A_LOD1",
+      "triangles": 1086,
+      "vertices": 2052,
+      "render_vertices": 2052,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 137844,
+      "bounds": [
+        [
+          -0.5482833385467529,
+          0.0,
+          -0.45438116788864136
+        ],
+        [
+          0.4801788926124573,
+          0.9402164816856384,
+          0.5259296298027039
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_B_LOD0",
+      "triangles": 5352,
+      "vertices": 7020,
+      "render_vertices": 7276,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 497776,
+      "bounds": [
+        [
+          -0.4732235074043274,
+          0.0,
+          -0.4279978573322296
+        ],
+        [
+          0.3418026268482208,
+          1.3266760110855103,
+          0.3782082796096802
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_B_LOD1",
+      "triangles": 1152,
+      "vertices": 2176,
+      "render_vertices": 2176,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 146176,
+      "bounds": [
+        [
+          -0.4732235074043274,
+          0.0,
+          -0.4279978573322296
+        ],
+        [
+          0.3418026268482208,
+          1.3266760110855103,
+          0.3782082796096802
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_C_LOD0",
+      "triangles": 5022,
+      "vertices": 6588,
+      "render_vertices": 6828,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 467124,
+      "bounds": [
+        [
+          -0.49147117137908936,
+          0.0,
+          -0.4999902546405792
+        ],
+        [
+          0.5348379015922546,
+          0.7682839632034302,
+          0.5348105430603027
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Evergreen_C_LOD1",
+      "triangles": 1070,
+      "vertices": 2020,
+      "render_vertices": 2020,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 135700,
+      "bounds": [
+        [
+          -0.49147117137908936,
+          0.0,
+          -0.4999902546405792
+        ],
+        [
+          0.5348379015922546,
+          0.7682839632034302,
+          0.5348105430603027
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hedge_A_LOD0",
+      "triangles": 5674,
+      "vertices": 7440,
+      "render_vertices": 7712,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 527612,
+      "bounds": [
+        [
+          -0.5485208630561829,
+          0.0,
+          -0.35442477464675903
+        ],
+        [
+          0.5358003973960876,
+          0.7229768633842468,
+          0.3623531460762024
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hedge_A_LOD1",
+      "triangles": 1156,
+      "vertices": 2176,
+      "render_vertices": 2176,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 146200,
+      "bounds": [
+        [
+          -0.5485208630561829,
+          0.0,
+          -0.35442477464675903
+        ],
+        [
+          0.5358003973960876,
+          0.7229768633842468,
+          0.3623531460762024
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hedge_B_LOD0",
+      "triangles": 5682,
+      "vertices": 7452,
+      "render_vertices": 7724,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 528428,
+      "bounds": [
+        [
+          -0.5681803226470947,
+          0.0,
+          -0.40069687366485596
+        ],
+        [
+          0.5640824437141418,
+          0.828031599521637,
+          0.4084765613079071
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hedge_B_LOD1",
+      "triangles": 1156,
+      "vertices": 2176,
+      "render_vertices": 2176,
+      "draw_sections": 2,
+      "slots": 2,
+      "geometry_bytes": 146200,
+      "bounds": [
+        [
+          -0.5681803226470947,
+          0.0,
+          -0.40069687366485596
+        ],
+        [
+          0.5640824437141418,
+          0.828031599521637,
+          0.4084765613079071
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 0,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hydrangea_A_LOD0",
+      "triangles": 12765,
+      "vertices": 13039,
+      "render_vertices": 15321,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 1118418,
+      "bounds": [
+        [
+          -0.4646482765674591,
+          0.0,
+          -0.4700154662132263
+        ],
+        [
+          0.504522442817688,
+          0.9391705393791199,
+          0.42569291591644287
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 132,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hydrangea_A_LOD1",
+      "triangles": 1911,
+      "vertices": 2427,
+      "render_vertices": 3323,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 237430,
+      "bounds": [
+        [
+          -0.4646482765674591,
+          0.0,
+          -0.4700154662132263
+        ],
+        [
+          0.504522442817688,
+          0.9391705393791199,
+          0.42569291591644287
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 132,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hydrangea_B_LOD0",
+      "triangles": 11420,
+      "vertices": 11650,
+      "render_vertices": 13680,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 998760,
+      "bounds": [
+        [
+          -0.5514096021652222,
+          0.0,
+          -0.444182425737381
+        ],
+        [
+          0.5163898468017578,
+          0.8136463761329651,
+          0.48961448669433594
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 120,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Hydrangea_B_LOD1",
+      "triangles": 1716,
+      "vertices": 2178,
+      "render_vertices": 2976,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 212664,
+      "bounds": [
+        [
+          -0.5514096021652222,
+          0.0,
+          -0.444182425737381
+        ],
+        [
+          0.5163898468017578,
+          0.8136463761329651,
+          0.48961448669433594
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 120,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Loropetalum_A_LOD0",
+      "triangles": 12226,
+      "vertices": 14031,
+      "render_vertices": 14221,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 1040384,
+      "bounds": [
+        [
+          -0.5260452032089233,
+          0.0,
+          -0.5018106698989868
+        ],
+        [
+          0.5969139337539673,
+          0.9364330768585205,
+          0.5229157209396362
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 885,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Loropetalum_A_LOD1",
+      "triangles": 1900,
+      "vertices": 2798,
+      "render_vertices": 2988,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 214584,
+      "bounds": [
+        [
+          -0.5260452032089233,
+          0.0,
+          -0.5018106698989868
+        ],
+        [
+          0.5969139337539673,
+          0.9364330768585205,
+          0.5229157209396362
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 413,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Loropetalum_B_LOD0",
+      "triangles": 12646,
+      "vertices": 14616,
+      "render_vertices": 14806,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 1082684,
+      "bounds": [
+        [
+          -0.7914997339248657,
+          0.0,
+          -0.592786431312561
+        ],
+        [
+          0.8208511471748352,
+          0.826961874961853,
+          0.636529266834259
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 885,
+      "coverage": 0.0
+    },
+    {
+      "name": "Shrub_Loropetalum_B_LOD1",
+      "triangles": 1940,
+      "vertices": 2878,
+      "render_vertices": 3068,
+      "draw_sections": 3,
+      "slots": 3,
+      "geometry_bytes": 220264,
+      "bounds": [
+        [
+          -0.7914997339248657,
+          0.0,
+          -0.592786431312561
+        ],
+        [
+          0.8208511471748352,
+          0.826961874961853,
+          0.636529266834259
+        ]
+      ],
+      "zero_triangles": 0,
+      "uv_faults": 0,
+      "repaired_tangents": 0,
+      "root_motion": 0,
+      "foliage_cards": 0,
+      "single_blades": 413,
+      "coverage": 0.0
+    }
+  ]
+}

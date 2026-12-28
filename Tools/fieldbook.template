@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>湖东春色 · 春日校园植被图鉴 / V20</title>
+<meta name="color-scheme" content="light">
+<style>
+:root{--leaf:#214a36;--black:#15261e;--line:#d4dbd1;--paper:#f7f8f3;--lit:#dcf3a3;--pink:#f6c6c4;--gray:#55675c;--mono:Consolas,'Courier New',monospace;--serif:'Songti SC','STSong','SimSun',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--black);font-family:system-ui,'Microsoft YaHei',sans-serif;font-size:15px;line-height:1.72;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}button{padding:0;border:0;background:none}
+a{color:inherit;text-decoration:none}
+button,a,select,input{touch-action:manipulation;transition:background-color 160ms,color 160ms}
+:focus-visible{outline:3px solid #cd843e;outline-offset:4px}
+:disabled{opacity:.4;cursor:default}
+main{margin:auto;max-width:1880px}
+img,svg{display:block;max-width:100%}img{object-fit:cover}
+p,h1,h2,h3,figure,blockquote,dl,dd,ol{margin:0}h2,h3{line-height:1.25}
+h2{font-size:clamp(27px,3.1vw,44px);letter-spacing:.015em;font-family:var(--serif);font-weight:700}
+h3{font-size:22px;font-family:var(--serif)}
+small,.hint{color:var(--gray);font-size:13px}
+.mono,.eyebrow,td,.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow{display:flex;align-items:center;gap:11px;letter-spacing:.13em;font-size:12px;margin-bottom:10px;color:var(--leaf);line-height:1.2}
+.eyebrow:before{content:'';display:inline-block;border-top:1.5px solid currentColor;width:28px}
+.wrap{width:min(88%,1360px);margin-inline:auto}
+header{position:sticky;top:0;z-index:15;background:var(--paper);border-bottom:1px solid var(--line)}
+header>div,nav,.brand,.flex,.actions,.bar,.radiogroup,.head,.swatches,.cycle,.figfoot,.control{display:flex;align-items:center}
+header>div{height:64px;justify-content:space-between}
+.brand{gap:10px;font-weight:650;letter-spacing:.05em;font-size:17px}
+.brand svg{width:32px;height:32px;color:var(--leaf)}
+.brand span{font:13px var(--mono);color:var(--leaf);margin-left:3px;letter-spacing:.025em;border-left:1px solid var(--line);padding:3px 0 3px 14px}
+nav{gap:clamp(16px,3.2vw,54px);font-size:14px}
+nav a:hover,.link:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}
+.link{color:var(--leaf);white-space:nowrap;font-weight:600}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:17px;border-radius:45px;background:var(--lit);color:var(--black);font-weight:600;padding:11px 23px;font-size:14px}
+.pill:hover{background:#f2ffcc;color:var(--leaf)}
+.pill.outline{border:1px solid #bac8bdbb;background:#21342936;color:white}
+.pill.outline:hover{background:#ffffff27;border-color:white}
+.pill.small{background:var(--leaf);color:white;font-size:13px;padding:8px 18px}
+.pill.small:hover{background:#396646}
+.pill i{font-size:19px;line-height:1;font-weight:400;font-style:normal}
+.hero{position:relative;display:flex;align-items:flex-end;min-height:clamp(410px,40vw,670px);isolation:isolate;color:white;background:#17251f}
+.hero>img,.hero:before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-position:50% 58%}
+.hero:before{content:'';z-index:-1;background:linear-gradient(90deg,#0b1c16d9 0%,#132a1c86 29%,#13271f05 64%),linear-gradient(0deg,#09170fc9 0%,transparent 55%)}
+.hero .wrap{padding:80px 0 4.3%;display:flex;align-items:end;justify-content:space-between;gap:24px}
+.hero .eyebrow{color:var(--lit);margin-bottom:15px}
+h1{font:650 clamp(56px,6vw,98px)/1.2 var(--serif);letter-spacing:.08em;margin-left:-.055em;text-shadow:0 2px 15px #0002}
+.hero p{font-size:clamp(15px,1.25vw,19px);color:#fafbf6;letter-spacing:.055em;margin:12px 0 26px}
+.actions{gap:12px;flex-wrap:wrap}
+.hero .view{color:white;border-bottom:1px solid #ffffff82;font-size:13px;padding:3px 0}
+.stats{border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:33px 0}
+.stats>div{border-right:1px solid var(--line);padding-left:min(4vw,70px)}
+.stats>div:first-child{padding:0}.stats>div:last-child{border:0}
+.stats dt{font-size:14px;color:var(--gray)}
+.stats dd{display:flex;align-items:baseline;gap:8px;font-weight:500;font-size:14px}
+.num{font-weight:400;color:var(--leaf);font-size:clamp(28px,3.3vw,50px);line-height:1.2;letter-spacing:-.055em}
+section.wrap{padding:80px 0 0}
+.head,.bar,.figfoot{justify-content:space-between;gap:20px}
+.head{align-items:end;margin-bottom:26px}
+.head p{max-width:520px;letter-spacing:.01em;color:var(--gray);font-size:14px}
+.head .lead{max-width:565px}
+.bar{border-top:1px solid var(--line);padding:16px 0}
+.radiogroup{gap:5px;flex-wrap:wrap}
+.tab{padding:7px 15px;font-size:14px;font-weight:550;border-radius:25px;color:var(--gray)}
+.tab:hover{background:#e3eadd}
+.tab[aria-pressed=true]{color:white;background:var(--leaf)}
+.tag{font:12px var(--mono);padding:5px 8px;border:1px solid #c2cdbf;color:var(--leaf);border-radius:5px}
+.compare{position:relative;isolation:isolate;background:#e3e9df;aspect-ratio:16/9;overflow:hidden;border-radius:6px;--split:38%;user-select:none}
+.compare img,.compare input{display:block;width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+.compare img{object-fit:contain;-webkit-user-drag:none}
+.compare #older{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.compare input{opacity:0;cursor:ew-resize;margin:0;z-index:8;pointer-events:auto;touch-action:pan-y}
+.compare .marker{position:absolute;left:var(--split);top:0;height:100%;border-left:2px solid white;box-shadow:0 0 5px #121e1644;pointer-events:none}
+.marker span{position:absolute;top:50%;transform:translate(-52%,-50%);background:white;box-shadow:0 4px 16px #0002;width:46px;height:46px;border-radius:100%;font:600 19px var(--mono);letter-spacing:3px;padding-left:3px;display:grid;place-items:center}
+.compare:focus-within .marker span{outline:3px solid #e4ef9a;outline-offset:4px}
+.compare:not(.split) :is(.marker,#older,input,#v18){display:none}
+.compare:not(.split){cursor:zoom-in}
+.badge{position:absolute;top:22px;padding:6px 13px;font:600 12px/1.3 system-ui,sans-serif;border-radius:4px;background:#10251eda;color:white}
+#v18{left:22px}#v20{right:22px;background:var(--lit);color:var(--black)}
+.figfoot{margin-top:13px;font-size:13px;min-height:30px;flex-wrap:wrap;gap:12px}
+.figfoot .flex{gap:17px}
+.figfoot button{color:var(--leaf);font-weight:600}.figfoot a{font-weight:500;border-bottom:1px solid var(--leaf)}
+.gallery.companions{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+.companions .card:nth-child(odd)>div:before,.companions .card:nth-child(even)>div:before{pointer-events:none;content:'V18.1';font:600 12px var(--mono);position:absolute;z-index:4;left:10px;bottom:10px;color:white;letter-spacing:.04em;background:#1c342aea;border-radius:3px;padding:5px 8px}
+.companions .card:nth-child(even)>div:before{content:'V20';background:#d8efa5f2;color:#15301e}
+@media(max-width:620px){#serie .tab{padding:6px 7px}#serie{gap:1px}.companions .card:nth-child(n)>div:before{font-size:10px;padding:3px 5px;left:5px;bottom:5px}}
+.gallery{display:grid;gap:22px 16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card,.frame{display:block;text-align:left;width:100%;cursor:zoom-in}
+.card>div,.frame{border-radius:5px;overflow:hidden;background:#e1e8da;position:relative}
+.card img{aspect-ratio:16/9;transition:transform .35s;width:100%}
+.card>div:after,.frame:after{content:'↗';position:absolute;right:12px;top:12px;display:grid;place-items:center;color:white;background:#072014a8;font-size:18px;width:32px;height:32px;border-radius:50%;opacity:0;transition:opacity .2s}
+.card:hover>div:after,.frame:hover:after{opacity:1}
+.card:hover img{transform:scale(1.027)}
+.card strong,.card small{display:block}
+.card strong{font-family:var(--serif);font-size:19px;margin:10px 0 1px}
+.card small{color:var(--gray);font-size:13px}
+.frame img{width:100%;object-fit:contain}
+.botany{display:grid;grid-template-columns:minmax(260px,.87fr) minmax(400px,1.13fr);border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0;background:#fff}
+.studio{background:#e7ece2;display:flex;flex-direction:column;justify-content:space-between;padding:23px 26px;gap:10px}
+.cycle{gap:10px;justify-content:space-between}
+button.step{width:32px;height:32px;border:1px solid #aab9a6;display:grid;place-items:center;font-size:19px;line-height:1;background:#ffffff54;border-radius:50%}
+button.step:hover{background:white}
+.studio select{flex:1;border:0;background:none;font-size:17px;font-weight:600;max-width:calc(100% - 92px);padding:5px}
+.sprite{position:relative;display:grid;place-items:center;flex:1;min-height:270px;width:100%;overflow:hidden}
+.sprite #tree{position:absolute;background-size:400% 200%;background-repeat:no-repeat;filter:drop-shadow(0 3px 1px #1e332006);pointer-events:none}
+.sprite:active{cursor:grabbing}
+.sprite{cursor:grab;touch-action:pan-y}
+.swatches{justify-content:center;gap:4px;flex-wrap:wrap}
+.swatches .tab{font:13px/1 var(--mono);padding:8px}
+.info{padding:30px clamp(18px,2.4vw,41px);min-width:0;align-self:center}
+.info h3{font-size:30px;margin-top:14px}
+.info em{font-family:Georgia,serif;color:var(--gray);font-size:17px}
+.info p{margin-top:14px}
+.tbl{overflow-x:auto;max-width:100%}
+table{width:100%;font-size:13px;border-collapse:collapse;line-height:1.25;white-space:nowrap;margin:18px 0 10px}
+th,td{text-align:right;padding:10px 6px;border-top:1px solid #e2e7dc}
+th{font-size:12px;font-weight:500;color:var(--gray)}th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+tbody tr:hover{background:#f1f6ee}
+th+th{padding-left:12px}
+.info .hint a,.ref a,.under{border-bottom:1px solid #9cae9b;color:var(--leaf)}
+.textures{display:flex;gap:5px 14px;flex-wrap:wrap;font-size:12px;line-height:1.4}
+.textures a:hover{text-decoration:underline}
+.tier{margin:38px 0 24px;gap:16px;flex-wrap:wrap}
+.tier .radiogroup{gap:0}
+.tinfo{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-size:14px;font-family:var(--mono);padding:12px 0;border-bottom:1px solid var(--line)}
+.tinfo small{display:block;font-family:system-ui,sans-serif}
+aside{background:#152c24;color:#f8f8ed;margin-top:78px;padding:70px 0 62px}
+aside .head p,aside small{color:#c3d2c8}
+aside .eyebrow,aside .num{color:var(--lit)}
+.realtime{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.realtime figure img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#101c16}
+.realtime .frame{border:1px solid #466052;background:#0f241c}
+.realtime p{font-size:14px;color:#c3d2c8;margin:9px 0 18px}
+.realtime h3{margin-top:20px;font-size:24px}
+.realtime a{font-size:14px;border-bottom:1px solid #668477;color:var(--lit)}
+.realtime .actions{gap:20px}
+.asset-links{display:grid;grid-template-columns:1fr 1fr;gap:0 54px}
+.asset-links a{display:grid;align-items:center;grid-template-columns:1fr max-content;gap:3px 22px;border-top:1px solid var(--line);padding:17px 2px}
+.asset-links a b{font-weight:600;font-size:16px}
+.asset-links a small{grid-area:2/1}.asset-links a span{grid-area:1/2/3;font-size:21px}
+.asset-links a:hover b,.asset-links a:hover span{color:#6d573a}
+.ref{border-top:1px solid var(--line);margin-top:8px;display:flex;gap:9px 24px;padding:16px 0 8px;font-size:13px;flex-wrap:wrap}
+footer{margin:42px 0 34px;border-top:1px solid var(--line);padding-top:20px;font-size:12px;color:var(--gray)}
+footer .flex{justify-content:space-between;gap:16px;flex-wrap:wrap}
+dialog{padding:0;border:0;background:#122018;color:white;max-width:100%;height:100dvh;width:100%;max-height:100%;margin:0;overscroll-behavior:contain}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#111}body:has(dialog[open]){overflow:hidden}
+.dialogbar{flex-shrink:0;display:flex;align-items:center;gap:20px;padding:9px clamp(16px,4vw,56px);height:64px;font-size:14px}
+.dialogbar span{flex:1;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.dialogbar button{color:white;font-size:26px;line-height:1;min-width:32px}
+.dialogbar a{font-size:13px;color:var(--lit);white-space:nowrap}
+#lightPic{max-width:100%;width:100%;height:calc(100% - 64px);min-height:0;object-fit:contain;cursor:zoom-out}
+@media(max-width:980px){
+.wrap{width:92%}.head p{max-width:45vw}.studio{padding:14px}.swatches .tab{font-size:12px;padding:7px 5px}.botany{grid-template-columns:.8fr 1.2fr}.info{padding:21px}.tab{font-size:13px;padding:7px 10px}.stats dd{display:block}.stats .num{display:block}.hero .wrap{padding-bottom:38px}.brand span{display:none}
+}
+@media(max-width:760px){
+html{scroll-padding-top:55px}header>div{height:55px}.wrap{width:90%}.brand{font-size:15px;gap:5px}.brand svg{width:28px}nav{gap:16px;font-size:13px}nav a:nth-child(2){display:none}header .pill{display:none}
+.hero{min-height:405px}.hero>img{object-position:53% 50%}.hero:before{background:linear-gradient(0deg,#112319f2, #0f231869 58%,transparent 99%)}.hero p{font-size:14px;max-width:29em}.hero .view{display:none}.hero .wrap{padding-bottom:32px}
+.stats{grid-template-columns:1fr 1fr;padding:22px 0;gap:24px 0}.stats dd{display:flex;gap:6px;font-size:12px}.stats dt{font-size:12px}.stats>div:nth-child(2){border:0}.stats>div:nth-child(3){padding:0}.stats>div:nth-child(2n){padding-left:20px}
+section.wrap{padding-top:53px}.head,.bar{align-items:start;flex-direction:column;gap:14px}.head{margin-bottom:19px}.head p,.head .lead{max-width:none;font-size:13px}.bar{padding:13px 0;gap:10px}
+.bar .radiogroup{justify-content:start}.bar .tab{padding:6px 11px}.bar .radiogroup:nth-child(2){gap:2px}.bar .radiogroup:nth-child(2) .tab{padding:5px 10px}
+.badge{top:10px;font-size:11px;padding:4px 7px}#v18{left:10px}#v20{right:10px}.marker span{width:34px;height:34px;font-size:15px}.figfoot{font-size:12px}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 11px}.card strong{font-size:16px}.card small{font-size:12px}
+.botany{grid-template-columns:1fr}.studio{padding:16px 14px}.sprite{min-height:310px}.swatches .tab{padding:9px 6px}.info{padding:21px 15px}.info h3{font-size:26px}
+table{font-size:12px}th,td{padding:9px 4px}th+th{padding-left:7px}th{font-size:11px}
+.tier{margin-top:21px}.tier .tab{padding:6px}.tinfo small{font-size:11px}
+.realtime,.asset-links{grid-template-columns:1fr}aside{margin-top:45px;padding:48px 0}.realtime{gap:38px}
+.pill{font-size:13px;padding:10px 18px;gap:11px}
+}
+@media(max-width:400px){nav{gap:13px;font-size:12px}.stats .num{font-size:25px}.stats>div:nth-child(2n){padding-left:15px}.brand{font-size:14px}.brand svg{width:23px}.swatches{gap:1px}.swatches .tab{padding:8px 5px}.bar .radiogroup:nth-child(2) .tab{padding:5px 8px}.bar .tab{font-size:12px}.dialogbar{gap:11px}.hero .actions{gap:8px}.hero .pill{padding:10px 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.herbgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 13px;min-height:200px}
+.herbgrid .card>div{background:#e9ede4} .herbgrid .card img{aspect-ratio:1;object-fit:contain}
+.herbgrid .card strong{font-size:17px} .herbgrid .card small{font-size:12px;font-family:var(--mono)}
+.herbgrid .card small+small{font-size:12px;font-family:system-ui,sans-serif;color:#46614d}
+#showform{display:flex;justify-content:center;margin-top:12px;gap:8px}
+#showform button{font-size:13px;padding:6px 13px;border-radius:24px;font-weight:500;background:#ffffffcc;color:var(--leaf)}
+#showform button[aria-pressed=true]{color:white;background:var(--leaf)}
+#treePic{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#turn[hidden],#tree[hidden],#treePic[hidden]{display:none}
+#sprite.real{cursor:zoom-in}.sprite.real:after{content:'↗';position:absolute;right:4px;bottom:3px;font-size:18px;opacity:.7}
+.dialogbar span{line-height:1.4}
+dialog.plants{background:#e9ede4}dialog.plants .dialogbar{background:var(--black)}
+@media(max-width:1040px){.herbgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.herbgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 11px}.herbgrid .card strong{font-size:15px}.herbgrid .card small,.herbgrid .card small+small{font-size:11px}.herbgrid .card small{white-space:normal}}
+@media(max-width:480px){.herbgrid{grid-template-columns:repeat(2,minmax(0,1fr))}#herbs .tab{padding:6px 8px;font-size:12px}}
+</style></head>
+<body>
+<header><div class="wrap"><a href="#top" class="brand" aria-label="返回首图">
+<svg viewBox="0 0 42 42" aria-hidden="true"><g fill="currentColor"><path d="M20 24C15 19 11 9 22 2q7 12-2 22M16 29C5 27 2 20 2 10q16 4 14 19M25 26Q23 12 40 9q-2 14-15 17M23 34q5-10 17-7-7 12-17 7"/></g><path d="M21 39q-2-8-1-17m0 13-7-10m7 7 8-10" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>
+春日校园<span>V20</span></a>
+<nav aria-label="主要内容"><a href="#view">前后对照</a><a href="#shots">实景镜头</a><a href="#botany">树木图鉴</a><a href="#field">林下花草</a><a href="#game">实时测试</a></nav>
+<a class="pill small" href="#files">打开文件 <i>↓</i></a></div></header>
+<main id="top">
+<section class="hero">
+<img src="Views/Cycles_Lake.png" alt="真实校园模型渲染：樱花树、花境和临湖教学楼" fetchpriority="high">
+<div class="wrap"><div><div class="eyebrow">HANJIANG &nbsp; / &nbsp; VEGETATION 20</div>
+<h1>湖东春色</h1><p>从树冠到草地，近看春日校园的春日植被。</p>
+<div class="actions"><a class="pill" href="#view">查看同机位对照 <i>↓</i></a><a class="pill outline" href="#botany">翻阅树木图鉴 <i>↗</i></a></div></div>
+<button class="view" data-light="Views/Cycles_Lake.png" data-title="樱下草径 · Cycles 03">03　樱下草径 · Cycles　↗</button></div>
+</section>
+<dl class="wrap stats">
+<div><dt>校园及山麓乔木</dt><dd><span class="num">31,991</span>株</dd></div>
+<div><dt>新增草花与灌木</dt><dd><span class="num">187,829</span>个点位</dd></div>
+<div><dt>乔木原型</dt><dd><span class="num">29</span>个株型</dd></div>
+<div><dt>游戏细节层级</dt><dd><span class="num">5</span>档 / 株</dd></div>
+</dl>
+<section class="wrap" id="view">
+<div class="head"><div><div class="eyebrow">01　/　BEFORE &amp; AFTER</div><h2>回到原来的机位</h2></div><p class="lead">按两张截图中的建筑和道路拟合镜位，再从 V18.1 和 V20 用相同的实体着色设置出图。拖动分隔线看枝梢、草带和花境；切换渲染器看真实材质。</p></div>
+<div class="bar">
+<div class="radiogroup" aria-label="镜位" id="poses">
+<button class="tab" data-val="2" aria-pressed="true">草坪鸟瞰 · 图 ②</button><button class="tab" data-val="1" aria-pressed="false">樱花近景 · 图 ①</button></div>
+<div class="radiogroup" aria-label="成像方式" id="modes">
+<button class="tab" data-val="V20" aria-pressed="true">前后对照</button><button class="tab" data-val="Walk" aria-pressed="false">实体漫游</button><button class="tab" data-val="EEVEE" aria-pressed="false">EEVEE</button><button class="tab" data-val="Cycles" aria-pressed="false">Cycles</button>
+</div></div>
+<div class="compare split" id="wipe">
+<img id="newer" src="Views/V20_Ref2.png" alt="V20 草坪鸟瞰"><img id="older" src="Views/V18_1_Ref2.png" alt="V18.1 草坪鸟瞰">
+<span id="v18" class="badge">V18.1</span><span id="v20" class="badge">V20</span>
+<div class="marker"><span>‹›</span></div>
+<input id="slider" aria-label="旧版在画面中的宽度，使用左右键调节" type="range" value="38" min="0" max="100" step=".1">
+</div>
+<div class="figfoot"><span class="hint" id="imgtext" aria-live="polite"></span><div class="flex"><button id="reset">居中对比</button><a href="Views/V18_1_Ref2.png" target="_blank" rel="noopener" id="oldLink">原版大图 ↗</a><button id="openShot">V20 大图 ↗</button></div></div>
+</section>
+<section class="wrap" id="shots"><div class="head"><div><div class="eyebrow">02　/　FIELD NOTES</div><h2>走进树荫里</h2></div>
+<div class="radiogroup" id="serie" aria-label="图册">
+<button class="tab" data-val="site" aria-pressed="true">校园镜头</button>
+<button class="tab" data-val="contact" aria-pressed="false">局部对照</button>
+<button class="tab" data-val="garden" aria-pressed="false">苗圃特写</button>
+<button class="tab" data-val="mcp" aria-pressed="false">MCP 视口</button>
+</div></div><div class="gallery" id="photos"></div>
+<div class="figfoot"><span class="hint" id="sidenote"></span><button class="link" data-light="Tools/Planting/supplement/islands.png" data-title="参考区的花境层布点 · 不包括另补的东岸折坡">查看花境布点图 ↗</button></div>
+</section>
+<section class="wrap" id="botany"><div class="head"><div><div class="eyebrow">03　/　TREE LIBRARY</div><h2>二十九个株型</h2></div>
+<p>切换树种，点开近景原型看大图。选「八向」后可拖动树冠或点选角度，查看远景替身。表内为导出网格的实测数据，包含因 UV、切线和材质边界而拆开的渲染顶点。</p></div>
+<div class="botany">
+<div class="studio"><div class="cycle"><button id="prevTree" class="step" aria-label="上一株">←</button><select id="species" aria-label="树种与株型"></select><button id="nextTree" class="step" aria-label="下一株">→</button></div>
+<div class="sprite" role="slider" aria-label="树木方位角" aria-valuemin="0" aria-valuemax="315" aria-valuenow="0" tabindex="0" id="sprite"><div id="tree"></div><img id="treePic" alt="乔木近景原型" hidden></div>
+<div id="showform"><button data-val="real" aria-pressed="true">LOD 0 · 近看</button><button data-val="impostor" aria-pressed="false">LOD 4 · 八向</button></div>
+<div class="swatches" id="turn" aria-label="方位角"></div>
+</div>
+<div class="info">
+<div class="cycle"><span class="tag" id="speciesID"></span><span id="number" class="mono hint"></span></div>
+<h3 id="cn"></h3><em id="latin"></em>
+<p id="taxonText"></p>
+<div class="tbl"><table aria-label="各级网格和显存"><thead><tr><th>层级</th><th>三角形</th><th>源顶点</th><th>渲染顶点</th><th>材质槽</th><th>几何 MiB</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small id="size"></small>
+<p class="hint">查看 L0 贴图 · <a id="octants" target="_blank" rel="noopener">八方位图集 ↗</a></p><div class="textures mono" id="maps"></div>
+</div></div>
+<div class="flex tier"><h3>换档时的树形</h3><div id="levels" class="radiogroup" aria-label="渲染横测">
+<button class="tab" data-val="Kanzan" aria-pressed="true">关山樱</button><button class="tab" data-val="Camphor" aria-pressed="false">香樟</button><button class="tab" data-val="Willow" aria-pressed="false">垂柳</button><button class="tab" data-val="BlackPine" aria-pressed="false">黑松</button><button class="tab" data-val="RoyalPalm" aria-pressed="false">大王椰子</button></div></div>
+<button class="frame" id="levelZoom"><img src="Views/Tiers_Kanzan.png" loading="lazy" id="plate" alt="关山樱的五级细节"></button>
+<div class="tinfo"><div>LOD 0<small>近景</small></div><div>LOD 1<small>常规</small></div><div>LOD 2<small>中远</small></div><div>LOD 3<small>远景</small></div><div>LOD 4<small>八向替身</small></div></div>
+<div class="figfoot"><span class="hint">EEVEE 正交横测。实时查看器在树高约 550 / 230 / 84 / 27 像素处切换，过渡区使用互补抖动。</span><a href="Reports/Silhouettes.csv">逐角度测量 ↗</a></div>
+</section>
+<section class="wrap" id="field">
+<div class="head"><div><div class="eyebrow">04　/　UNDERSTORY</div><h2>从花灌木到草叶</h2></div><p>这里有 46 个近景原型，另有 26 个远景网格。下方按各自画幅居中，不代表相对大小。每张图都由原始网格和打包材质在 Cycles 中渲染。</p></div>
+<div class="bar"><div class="radiogroup" aria-label="林下植被类别" id="herbs"><button class="tab" data-val="0">灌木与绿篱</button><button class="tab" data-val="1">草花</button><button class="tab" data-val="2">草毯与苔草</button><button class="tab" data-val="3">水岸与蕨类</button></div><span id="herbcount" class="hint"></span></div>
+<div class="herbgrid" id="sprays"></div>
+<div class="figfoot" style="margin-top:26px"><span class="hint">高度取网格垂直包围盒。短草加密层与草块共用根点，不计入新增点位。</span><a href="Game/Understory.csv">花草和灌木网格表 ↗</a></div>
+</section>
+<aside id="game"><div class="wrap"><div class="head"><div><div class="eyebrow">05　/　REALTIME</div><h2>风动与实例化</h2></div>
+<p>下面是两种独立测试。直接打开网页版时，按提示选取对应 GLB。Windows 也可以在两个目录里分别双击 Start.cmd 自动加载。</p></div>
+<div class="realtime">
+<figure><button class="frame" data-title="湖东草地 · 浏览器实测" data-light="Game/Lake/QA/Ref2.png"><img src="Game/Lake/QA/Ref2.png" loading="lazy" alt="湖东样区实测截图"></button>
+<figcaption><h3>湖东草地　52 × 56 m</h3><p>6,999 个原位种植点，另叠加 718 处短草细节。保留铺装与地形，不含校园建筑。可按图层开关花草、灌木、乔木或密草，观察固定档位和风动。逐帧同步读回为 59.3 Hz（上限 60）。</p><div class="actions"><a href="Game/Lake/index.html" target="_blank" rel="noopener">打开样区 ↗</a><a href="Game/LakeEast.glb">LakeEast.glb</a><a href="Game/Lake/QA/实测.md">实测记录</a></div></figcaption></figure>
+<figure><button class="frame" data-title="4,096 株混合林 · 浏览器实测" data-light="Game/Viewer/QA/Mixed4096.png"><img src="Game/Viewer/QA/Mixed4096.png" loading="lazy" alt="浏览器实时林场截图"></button>
+<figcaption><h3>混合林　4,096 株</h3><p>25 款主库树型，1,088 株通过视锥检测，其中 257 株处于双级过渡。主视图树木提交 165 批，含阴影等全帧共 260 批。两轮同步读回分别为 72.9、73.7 Hz。</p><div class="actions"><a href="Game/Viewer/index.html" target="_blank" rel="noopener">打开林场 ↗</a><a href="Game/Trees.glb">Trees.glb</a><a href="Game/Viewer/QA/验收.md">实测记录</a></div></figcaption></figure>
+</div>
+<div class="figfoot" style="border-top:1px solid #45624e;margin-top:32px;padding-top:18px"><small>后端：WebGL 2 · RTX 5070 Laptop。林场为 1280 × 674，开启阴影和风动；上述数据不是校区整体帧率。</small><button style="color:var(--lit)" data-light="Views/Stress_Forest.png" data-title="相同规模的 Blender 实例林 · EEVEE">查看 Blender 林场 ↗</button></div>
+</div></aside>
+<section id="files" class="wrap"><div class="head"><div><div class="eyebrow">06　/　FILES</div><h2>打开工程</h2></div>
+<p>首次查看请用 Blender 5.3.1 打开 Campus.blend。两份漫游文件相对链接主档，移动目录时请一起保留。</p></div>
+<div class="asset-links">
+<a href="Campus.blend"><b>实体漫游 · Campus.blend</b><small>1–7 帧切镜，在相机视图中按 Shift + 反引号漫游。</small><span>↗</span></a>
+<a href="Campus.blend"><b>校园主档 · Campus.blend</b><small>编辑植被和场景。F12 输出材质版，保留原 718 个路线标记。</small><span>↗</span></a>
+<a href="Campus_MX.blend"><b>路线回放 · Campus_MX.blend</b><small>11,997 帧，50 fps，沿用原版相机曲线。</small><span>↗</span></a>
+<a href="Vegetation_v20.blend"><b>资产库 · Vegetation_v20.blend</b><small>季相小景、乔木苗圃、实例压测、LOD 横测四个场景。</small><span>↗</span></a>
+<a href="Game/Engine/README.md"><b>显卡漫游与游戏端接入</b><small>打开 Game / Engine / Start.cmd，浏览全校植物，查看实时风动与绘制批次。</small><span>↗</span></a>
+<a href="Reports/植物素材来源.md"><b>素材来源与树形依据</b><small>Poly Haven 原料、形态参考、贴图重制和使用说明。</small><span>↗</span></a>
+</div>
+<div class="ref"><a href="README.md">使用说明</a><a href="Reports/实测.md">工程验收</a><a href="Reports/Tour_01.jpg">显卡漫游实景</a><a href="Game/TexturesDX/README.md">BC5 / BC7 图集</a><a href="Reports/Meshes.csv">网格明细</a><a href="Game/Hills.glb">山林原型</a><a href="Game/Understory.glb">花草灌木</a><a href="Game/Planting.json">点位索引</a><a href="Tools/Cultivar.json">香樟参数</a><a href="Reports/山麓与水岸.md">山麓与水岸</a><a href="Reports/坡地与贴地.md">坡地与贴地</a><a href="VERIFICATION.txt">回读与回滚</a></div>
+</section>
+<footer><div class="wrap flex"><span>春日校园 · 原型与场景均采用米制，1 BU = 1 m</span><a href="#top" class="mono">HANJIANG / V20　↑</a></div></footer>
+</main>
+<dialog id="viewer" aria-label="原尺寸预览"><div class="dialogbar"><span id="caption"></span><a id="lightURL" target="_blank" rel="noopener">查看原图 ↗</a><button id="prevPic" aria-label="上一张">←</button><button id="nextPic" aria-label="下一张">→</button><button id="closePic" aria-label="关闭">×</button></div>
+<img id="lightPic" alt="实测图像"></dialog>
+<script>
+'use strict';
+const library=%%SPECIMENS%%,ground=%%HERBS%%;
+const $=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString('en-US');
+const pairs=[
+ ['Walk','慢行道','原树冠遮住近景','枝叶之间能看见步道'],
+ ['Fern','坡脚','折面绿篱与零星草丛','麦冬、杜鹃与肾蕨分层'],
+ ['Foot','拓展场下口','踏步边缘的硬三角','还原石阶边界与坡面层次'],
+ ['Terrace','配电房外','连续色块与直角边缘','原位花灌与修剪绿篱'],
+ ['Stair','上坡石阶','两侧旧篱壳与树冠','保留坡度与台阶，补植林缘'],
+ ['Well','树穴','原树干与草坪间有间隙','根颈贴地与三维短草'],
+ ['Road','外围行道树','同穴干枝交叠','疏开重叠根点'],
+ ['Hill','山麓林缘','枝干与坡面脱开','沿实测地面调整树位']
+];
+const sets={
+ contact:pairs.flatMap(([id,n,a,b],i)=>[['Contact/V18_1_'+id,'0'+(i+1)+'　'+n,a],['Contact/V20_'+id,'0'+(i+1)+'　'+n,b]]),
+ site:[
+ ['Cycles_Ref2','湖东草坪','01　原图 ② · 补植后的林窗和花带'],
+ ['Cycles_Ref1','樱花近景','02　原图 ① · 前景花枝与岸边折坡'],
+ ['Cycles_Lake','樱下草径','03　观景步道与林下灌木'],
+ ['Cycles_Glade','林窗','04　枝干、树荫和草地'],
+ ['Cycles_Bed','春鹃与草花','05　林下花境的层次'],
+ ['Cycles_Branch','樱花枝梢','06　近景花序与三级枝'],
+ ['Cycles_Grove','湖岸','07　乔木与地被疏密关系'],
+ ['EEVEE_Lake','日光 · EEVEE','03　实时渲染引擎复核'],
+ ['Walk_Glade','实体漫游','04　无透明遮罩的视口几何']],
+ garden:[
+ ['Garden_Kanzan','关山樱','01　开花枝与疏密分布'],['Garden_Camphor','香樟','02　宽冠常绿乔木'],
+ ['Garden_Border','林下花境','03　灌木、花草与草毯'],['Garden_Pistil','花与叶','04　花瓣及叶脉'],
+ ['Garden_Willow','垂柳','05　弯垂的末级枝'],['Garden_Bark','树皮与枝领','06　微法线与高光'],
+ ['Catalog_TreeIndex','乔木苗圃','原型阵列 · 29 个株型'],['Stress_ForestTop','俯瞰实例林','4,096 株 · EEVEE'],['Stress_ForestLow','林中视点','4,096 株 · EEVEE']],
+ mcp:[
+ ['Viewport_Front','工坊正面','资产陈列'],['Viewport_Camphor','常绿冠层','枝梢结构'],['Viewport_Willow','柳枝','垂枝的层次'],
+ ['Viewport_Bloom','樱花','花序与叶簇'],['Viewport_Trunk','树干','树皮与分叉'],['Viewport_Understory','花境','地被与矮灌木']]
+};
+const mapNote={contact:'同焦距、同裁切、同实体着色。点开大图后，左右键切换同一机位的两个版本。',site:'前七张对应主档 1–7 帧，均为 Cycles。另附 EEVEE 和实体几何两张。',garden:'独立资产库的六张 Cycles 小景和三张 EEVEE 展示。',mcp:'通过 Blender MCP 在建模工坊拍摄的过程截图，用于检查形态。最终成片见校园和苗圃。'};
+let deck=[],idx=0;
+function photo(n){
+ idx=(n+deck.length)%deck.length;
+ const [src,title]=deck[idx];$('viewer').classList.toggle('plants',src.startsWith('Views/Field/'));$('lightPic').src=src;$('lightPic').alt=title;$('caption').textContent=title;$('lightURL').href=src;
+ $('prevPic').hidden=$('nextPic').hidden=deck.length<2;
+}
+function show(images,i=0){deck=images;photo(i);$('viewer').showModal()}
+function group(id,val,fn){
+ const el=$(id);const btns=Array.from(el.querySelectorAll('button'));
+ function pick(v){btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.val===v)));fn(v)}
+ btns.forEach(b=>b.onclick=()=>pick(b.dataset.val));pick(val);return pick;
+}
+$('closePic').onclick=$('lightPic').onclick=()=>$('viewer').close();
+$('prevPic').onclick=()=>photo(idx-1);$('nextPic').onclick=()=>photo(idx+1);
+$('viewer').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();photo(idx+(e.key==='ArrowLeft'?-1:1))}});
+document.querySelectorAll('[data-light]').forEach(b=>b.onclick=()=>show([[b.dataset.light,b.dataset.title]]));
+let pose='2',mode='V20';
+const labels={V20:'Workbench · 1536 × 864 · 同参数对照',Walk:'Workbench · 1600 × 900 · 实体几何',EEVEE:'EEVEE · 1536 × 864 · 日光',Cycles:'Cycles · 2560 × 1440 · 材质成片'};
+function scene(){
+ const stem='_Ref'+pose+'.png', path='Views/'+mode+stem,old='Views/V18_1'+stem;
+ const tok=pose==='2'?'01　草坪鸟瞰':'02　樱花近景';const pair=mode==='V20';
+ $('wipe').classList.toggle('split',pair);$('reset').hidden=!pair;
+ $('older').src=$('oldLink').href=old;$('newer').src=path;
+ $('newer').alt=tok+' · '+mode;$('older').alt=tok+' · V18.1';
+ $('v20').textContent=pair?'V20':mode==='Walk'?'V20 · 实体漫游':'V20 · '+mode;
+ $('imgtext').textContent=tok+'　'+labels[mode];
+ $('openShot').onclick=()=>show(pair?[[path,tok+' · V20'],[old,tok+' · V18.1']]:[[path,tok+' · '+mode]]);
+ $('wipe').onclick=pair?null:$('openShot').onclick;
+}
+$('slider').oninput=()=>{$('wipe').style.setProperty('--split',$('slider').value+'%')};
+$('reset').onclick=()=>{$('slider').value=50;$('slider').oninput()};
+group('poses',pose,v=>{pose=v;scene()});group('modes',mode,v=>{mode=v;scene()});
+group('serie','site',k=>{
+ const a=sets[k],paired=k==='contact';const pics=a.map(([src,note,cap],i)=>['Views/'+src+'.png',paired?(i%2?'V20':'V18.1')+'　'+note+'　·　'+cap:note]);$('photos').replaceChildren();$('photos').classList.toggle('companions',paired);
+ a.forEach(([src,title,cap],i)=>{
+  const button=document.createElement('button');button.className='card';button.type='button';
+  const wrap=document.createElement('div'),image=new Image,headline=document.createElement('strong'),desc=document.createElement('small');
+  image.loading='lazy';image.src=pics[i][0];image.alt=title;headline.textContent=title;desc.textContent=cap;
+  wrap.append(image);button.append(wrap,headline,desc);button.setAttribute('aria-label',pics[i][1]);button.onclick=()=>paired?show(pics.slice(i-i%2,i-i%2+2),i%2):show(pics,i);$('photos').append(button)
+ });$('sidenote').textContent=mapNote[k];
+});
+const keys=Object.keys(library),select=$('species');
+keys.forEach((v,i)=>{let r=library[v];select.add(new Option(String(i+1).padStart(2,'0')+'　'+r.cn,v))});
+let angle=0,choice='Tree_Kanzan_A';const stepRad=(v,mod)=>((v%mod)+mod)%mod;
+for(let i=0;i<8;i++){
+ const b=document.createElement('button');b.className='tab';b.dataset.val=String(i);b.textContent=(i*45)+'°';$('turn').append(b)
+}
+const turn=group('turn','0',s=>{
+ angle=Number(s);$('tree').style.backgroundPosition=(angle%4*100/3)+'% '+(angle>3?100:0)+'%';
+ $('sprite').setAttribute('aria-valuenow',String(angle*45));$('sprite').setAttribute('aria-valuetext',(angle*45)+' 度');
+});
+function resize(){
+ const p=$('sprite'),r=library[choice].px;
+ const width=Math.min(p.clientWidth*.968,p.clientHeight*.97*r);
+ $('tree').style.width=width+'px';$('tree').style.height=(width/r)+'px'
+}
+new ResizeObserver(resize).observe($('sprite'));
+function setTree(k){
+ choice=k;select.value=k;
+ const t=library[k];const n=keys.indexOf(k);
+ $('speciesID').textContent=k;
+ $('number').textContent=String(n+1).padStart(2,'0')+' / '+keys.length;
+ $('cn').textContent=t.cn;$('latin').textContent=t.latin;
+ $('taxonText').textContent='原型高 '+t.height.toFixed(2)+' m　·　种植 '+fmt(t.n)+' 株　·　'+t.zone+'.glb';
+ $('treePic').src='Views/Field/'+k+'_LOD0.png';$('treePic').alt=t.cn+' · Cycles 近景原型';
+ $('tree').style.backgroundImage='url("Textures/'+t.asset+'")';resize();
+ $('octants').href='Textures/'+t.asset;
+ const unit=['L0','L1','L2','L3','L4','碰撞'];
+ $('rows').replaceChildren();
+ t.levels.forEach((a,i)=>{
+   const tr=document.createElement('tr');[unit[i],fmt(a[0]),fmt(a[1]),fmt(a[2]),a[3],a[4].toFixed(a[4]<.01?4:2)].forEach(z=>{const cell=document.createElement('td');cell.textContent=z;tr.append(cell)});$('rows').append(tr)
+ });
+ $('size').textContent='L0–3 共享贴图约 '+Math.round(t.levels[0][5])+' MiB，按 BC7 估算约 '+Math.round(t.levels[0][6])+' MiB；另有 L4 图集 10.67 MiB（RGBA8，含 Mip）。';
+ $('maps').replaceChildren();t.maps.forEach(p=>{const a=document.createElement('a');a.href='Textures/'+p;a.textContent=p.split('.')[0];a.target='_blank';a.rel='noopener';$('maps').append(a)});
+}
+select.onchange=()=>setTree(select.value);
+$('prevTree').onclick=()=>setTree(keys[stepRad(keys.indexOf(choice)-1,keys.length)]);
+$('nextTree').onclick=()=>setTree(keys[stepRad(keys.indexOf(choice)+1,keys.length)]);
+setTree(choice);
+let drag=null,real=true;
+group('showform','real',k=>{
+ real=k==='real';$('treePic').hidden=!real;$('tree').hidden=$('turn').hidden=real;
+ const e=$('sprite');e.classList.toggle('real',real);e.setAttribute('role',real?'button':'slider');
+ e.setAttribute('aria-label',real?'放大树木原型':'树木方位角');resize()
+});
+$('sprite').onclick=()=>{if(real){show(keys.map(k=>['Views/Field/'+k+'_LOD0.png',library[k].cn+' · LOD 0 · Cycles']),keys.indexOf(choice))}};
+$('sprite').addEventListener('pointerdown',e=>{if(real)return;drag=[e.clientX,angle];$('sprite').setPointerCapture(e.pointerId)});
+$('sprite').addEventListener('pointermove',e=>{if(drag)turn(String(stepRad(drag[1]+Math.round((e.clientX-drag[0])/38),8)))});
+$('sprite').addEventListener('lostpointercapture',()=>drag=null);
+$('sprite').addEventListener('keydown',e=>{if(real){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('sprite').click()}return}let d={ArrowRight:1,ArrowLeft:-1,ArrowDown:-1,ArrowUp:1,Home:-angle,End:7-angle}[e.key];if(d!==undefined){e.preventDefault();turn(String(stepRad(angle+d,8)))}});
+group('levels','Kanzan',k=>{
+ const p='Views/Tiers_'+k+'.png';
+ $('plate').src=p;$('plate').alt=library['Tree_'+k+'_A'].cn+' · 五级横测';
+ const levelSet=Array.from($('levels').children,b=>['Views/Tiers_'+b.dataset.val+'.png',b.textContent+' · L0 – L4']);
+ $('levelZoom').onclick=()=>show(levelSet,levelSet.findIndex(v=>v[0]===p));
+});
+group('herbs','0',k=>{
+ const cards=ground.filter(a=>a.group===Number(k));
+ const slides=cards.map(a=>['Views/Field/'+a.key+'.png',a.name+'　·　'+a.key+'　·　'+fmt(a.verts)+' 渲染顶点']);
+ $('sprays').replaceChildren();
+ $('herbcount').textContent=cards.length+' 个近景原型　/　'+cards.filter(a=>a.far>0).length+' 个远景网格';
+ cards.forEach((a,i)=>{
+    const b=document.createElement('button');b.className='card';
+    const wrap=document.createElement('div'),im=new Image,t=document.createElement('strong'),s=document.createElement('small'),c=document.createElement('small');
+    im.loading='lazy';im.src=slides[i][0];im.alt=a.name;t.textContent=a.name;
+    s.textContent=a.height.toFixed(2)+' m　'+fmt(a.near)+(a.far?' / '+fmt(a.far):'')+' △';
+    c.textContent=a.key.includes('Sward_')?'同根加密层':fmt(a.qty)+' 个种植点';
+    wrap.append(im);b.append(wrap,t,s,c);b.title=slides[i][1];b.onclick=()=>show(slides,i);$('sprays').append(b)
+ });
+});
+</script></body></html>

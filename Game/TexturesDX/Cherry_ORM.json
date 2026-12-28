@@ -1,0 +1,29 @@
+{
+ "file": "Cherry_ORM.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Cherry_ORM.png": "688c51876e3d2f0c1e50f7708d071098f7f077bd10c8c53441c65b66396643b8"
+ },
+ "payload": 1398128,
+ "sha256": "2cf8e8f01d43db5b66f17dcaca9456c37ab7abd136e484a9510a2d1fb89b18d7",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Cherry_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    1.2856999635696411,
+    1.2138500213623047,
+    0.006169999949634075,
+    0.01819000020623207
+   ],
+   "metallic_blue_max": 8
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

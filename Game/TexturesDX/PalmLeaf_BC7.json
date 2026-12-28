@@ -1,0 +1,28 @@
+{
+ "file": "PalmLeaf_BC7.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 99,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "PalmLeaf_Base.jpg": "88623c0ea1a8afe61ccaa91188588d6abc227a5ecef4e95872992dbf7ac5565d"
+ },
+ "payload": 1398128,
+ "sha256": "2875cecdc3f9a57321281ff77246bfaa1386a9030d2cf6062dd6caf8ad840f0e",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "PalmLeaf_Base.jpg",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.26210999488830566,
+    0.301939994096756,
+    0.33489999175071716,
+    0.17066000401973724
+   ]
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}

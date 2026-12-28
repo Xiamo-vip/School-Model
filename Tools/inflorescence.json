@@ -1,0 +1,463 @@
+{
+  "Blender": "5.3.1",
+  "module_sha256": "8f9e307620703dd2d38ca4666546c0414cf4eb41363f09b5756b56b62fe7e850",
+  "GLB_qa": {
+    "sha256": "e4e07ef3405969ffefdef0e70e1303595cf5dd058e8056038e43db02a299c290",
+    "file_bytes": 8391744,
+    "materials": 8,
+    "textures": {
+      "Shrub_BC.jpg": [
+        1024,
+        1024
+      ],
+      "Shrub_ORM.png": [
+        1024,
+        1024
+      ],
+      "Shrub_N.png": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "streams": [
+    "COLOR_0",
+    "NORMAL",
+    "POSITION",
+    "TANGENT",
+    "TEXCOORD_0",
+    "_WIND"
+  ],
+  "zero_triangles": 0,
+  "uv_faults": 0,
+  "tangent_repairs": 0,
+  "prototypes": [
+    {
+      "name": "Shrub_Hydrangea_A_LOD0",
+      "key": "hydrangea",
+      "index": 0,
+      "tri": 12765,
+      "verts": 13039,
+      "slots": 3,
+      "leaves": 132,
+      "heads": 9,
+      "florets": 315,
+      "dims": [
+        0.96917,
+        0.89571,
+        0.93917
+      ],
+      "min_z": 0,
+      "min_area": 0.000008908292329579126,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.8999999761581421,
+      "tint_min": 0.15468941628932953,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 15321,
+      "geometry_bytes": 1118418
+    },
+    {
+      "name": "Shrub_Hydrangea_B_LOD0",
+      "key": "hydrangea",
+      "index": 1,
+      "tri": 11420,
+      "verts": 11650,
+      "slots": 3,
+      "leaves": 120,
+      "heads": 8,
+      "florets": 280,
+      "dims": [
+        1.0678,
+        0.9338,
+        0.81365
+      ],
+      "min_z": 0,
+      "min_area": 0.000008101797902781982,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9046942591667175,
+      "tint_min": 0.1993541121482849,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 13680,
+      "geometry_bytes": 998760
+    },
+    {
+      "name": "Shrub_Hydrangea_A_LOD1",
+      "key": "hydrangea_far",
+      "index": 0,
+      "tri": 1911,
+      "verts": 2427,
+      "slots": 3,
+      "leaves": 132,
+      "heads": 9,
+      "florets": 117,
+      "dims": [
+        0.96917,
+        0.89571,
+        0.93917
+      ],
+      "min_z": 0,
+      "min_area": 0.00013616846990771592,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.8999999761581421,
+      "tint_min": 0.17783980071544647,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 3323,
+      "geometry_bytes": 237430
+    },
+    {
+      "name": "Shrub_Hydrangea_B_LOD1",
+      "key": "hydrangea_far",
+      "index": 1,
+      "tri": 1716,
+      "verts": 2178,
+      "slots": 3,
+      "leaves": 120,
+      "heads": 8,
+      "florets": 104,
+      "dims": [
+        1.0678,
+        0.9338,
+        0.81365
+      ],
+      "min_z": 0,
+      "min_area": 0.0001367663062410429,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9046942591667175,
+      "tint_min": 0.22918887436389923,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 2976,
+      "geometry_bytes": 212664
+    },
+    {
+      "name": "Shrub_Loropetalum_A_LOD0",
+      "key": "loropetalum",
+      "index": 0,
+      "tri": 12226,
+      "verts": 14031,
+      "slots": 3,
+      "leaves": 885,
+      "heads": 36,
+      "florets": 108,
+      "dims": [
+        1.12296,
+        1.02473,
+        0.93643
+      ],
+      "min_z": 0,
+      "min_area": 2.3413855387843796e-7,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.8600000143051147,
+      "tint_min": 0.012000000104308128,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 14221,
+      "geometry_bytes": 1040384
+    },
+    {
+      "name": "Shrub_Loropetalum_B_LOD0",
+      "key": "loropetalum",
+      "index": 1,
+      "tri": 12646,
+      "verts": 14616,
+      "slots": 3,
+      "leaves": 885,
+      "heads": 41,
+      "florets": 123,
+      "dims": [
+        1.61235,
+        1.22932,
+        0.82696
+      ],
+      "min_z": 0,
+      "min_area": 3.5482261750985344e-7,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9140291213989258,
+      "tint_min": 0.012000000104308128,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 14806,
+      "geometry_bytes": 1082684
+    },
+    {
+      "name": "Shrub_Loropetalum_A_LOD1",
+      "key": "loropetalum_far",
+      "index": 0,
+      "tri": 1900,
+      "verts": 2798,
+      "slots": 3,
+      "leaves": 413,
+      "heads": 36,
+      "florets": 36,
+      "dims": [
+        1.12296,
+        1.02473,
+        0.93643
+      ],
+      "min_z": 0,
+      "min_area": 0.000033048156183212996,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.8622534871101379,
+      "tint_min": 0.012000000104308128,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 2988,
+      "geometry_bytes": 214584
+    },
+    {
+      "name": "Shrub_Loropetalum_B_LOD1",
+      "key": "loropetalum_far",
+      "index": 1,
+      "tri": 1940,
+      "verts": 2878,
+      "slots": 3,
+      "leaves": 413,
+      "heads": 41,
+      "florets": 41,
+      "dims": [
+        1.61235,
+        1.22932,
+        0.82696
+      ],
+      "min_z": 0,
+      "min_area": 0.000030968960345489904,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9140291213989258,
+      "tint_min": 0.012000000104308128,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 3068,
+      "geometry_bytes": 220264
+    },
+    {
+      "name": "Shrub_Croton_A_LOD0",
+      "key": "croton",
+      "index": 0,
+      "tri": 12852,
+      "verts": 8631,
+      "slots": 3,
+      "leaves": 243,
+      "heads": 0,
+      "florets": 0,
+      "dims": [
+        0.99385,
+        0.90358,
+        1.10144
+      ],
+      "min_z": 0,
+      "min_area": 0.000003672974571600207,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9574616551399231,
+      "tint_min": 0.006058169528841972,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 8721,
+      "geometry_bytes": 670140
+    },
+    {
+      "name": "Shrub_Croton_B_LOD0",
+      "key": "croton",
+      "index": 1,
+      "tri": 12852,
+      "verts": 8631,
+      "slots": 3,
+      "leaves": 243,
+      "heads": 0,
+      "florets": 0,
+      "dims": [
+        0.97457,
+        0.96225,
+        1.31528
+      ],
+      "min_z": 0,
+      "min_area": 0.000005969310223008506,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9089889526367188,
+      "tint_min": 0.006083908956497908,
+      "tint_max": 1,
+      "coincident": 0,
+      "budget": true,
+      "render_verts": 8721,
+      "geometry_bytes": 670140
+    },
+    {
+      "name": "Shrub_Croton_A_LOD1",
+      "key": "croton_far",
+      "index": 0,
+      "tri": 1728,
+      "verts": 1674,
+      "slots": 3,
+      "leaves": 189,
+      "heads": 0,
+      "florets": 0,
+      "dims": [
+        0.99385,
+        0.90358,
+        1.10144
+      ],
+      "min_z": 0,
+      "min_area": 0.00024971942184492946,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9574616551399231,
+      "tint_min": 0.006942220497876406,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 1764,
+      "geometry_bytes": 130320
+    },
+    {
+      "name": "Shrub_Croton_B_LOD1",
+      "key": "croton_far",
+      "index": 1,
+      "tri": 1728,
+      "verts": 1674,
+      "slots": 3,
+      "leaves": 189,
+      "heads": 0,
+      "florets": 0,
+      "dims": [
+        0.97457,
+        0.96225,
+        1.31528
+      ],
+      "min_z": 0,
+      "min_area": 0.0002825625706464052,
+      "uv_min": 0.01171875,
+      "uv_max": 0.98828125,
+      "root_wind": 0,
+      "wind_min": 0,
+      "wind_max": 0.9089889526367188,
+      "tint_min": 0.0067345998249948025,
+      "tint_max": 1,
+      "coincident": 0,
+      "lod_bound_delta": 0,
+      "budget": true,
+      "render_verts": 1764,
+      "geometry_bytes": 130320
+    }
+  ],
+  "projections": {
+    "unit": "80px object height at orthographic scale, supersampling 4x, identical scale & origin for LOD0 and LOD1",
+    "angles": [
+      [
+        0,
+        0
+      ],
+      [
+        45,
+        24
+      ],
+      [
+        90,
+        8
+      ],
+      [
+        135,
+        52
+      ],
+      [
+        180,
+        0
+      ],
+      [
+        225,
+        80
+      ],
+      [
+        270,
+        36
+      ],
+      [
+        315,
+        48
+      ]
+    ],
+    "mask": "soft silhouette threshold > 0.22, dilation radius 1 px; area ratio measured from soft coverage",
+    "species": {
+      "Shrub_Croton_A": {
+        "dilated_outline_80px_IoU": 0.8912,
+        "far_coverage_ratio": 0.9821,
+        "soft_80px_IoU": 0.8037
+      },
+      "Shrub_Croton_B": {
+        "dilated_outline_80px_IoU": 0.9107,
+        "far_coverage_ratio": 0.9792,
+        "soft_80px_IoU": 0.848
+      },
+      "Shrub_Hydrangea_A": {
+        "dilated_outline_80px_IoU": 0.9621,
+        "far_coverage_ratio": 0.9612,
+        "soft_80px_IoU": 0.9134
+      },
+      "Shrub_Hydrangea_B": {
+        "dilated_outline_80px_IoU": 0.9514,
+        "far_coverage_ratio": 0.9656,
+        "soft_80px_IoU": 0.8932
+      },
+      "Shrub_Loropetalum_A": {
+        "dilated_outline_80px_IoU": 0.9052,
+        "far_coverage_ratio": 0.9404,
+        "soft_80px_IoU": 0.7924
+      },
+      "Shrub_Loropetalum_B": {
+        "dilated_outline_80px_IoU": 0.8788,
+        "far_coverage_ratio": 0.9521,
+        "soft_80px_IoU": 0.7391
+      }
+    },
+    "mean_dilated_outline_80px_IoU": 0.9166,
+    "mean_far_coverage_ratio": 0.9634,
+    "mean_soft_80px_IoU": 0.8316
+  }
+}

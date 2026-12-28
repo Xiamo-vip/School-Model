@@ -1,0 +1,2534 @@
+{
+ "method": "CPU-side submissions at 1920x1080, no lighting, shadows or architecture. Six LakeEast cameras plus eight matched inspection cameras and 64 MX samples. Dynamic SSE at strength-independent rest shape. Billboard suppressed above 60 degrees. Plants beyond per-kind range use a stable density rank. Primitive draws count per visible mesh section, not per root; vertices include UV splits. Physics candidates in a 24 m world-space sphere independently checked against all trunks. Not a benchmark of rendered frames.",
+ "shader": "39559189a0622ae860e031c6b349d6f68f5ee70bdb75f1c2c732f3795d83af53",
+ "calibration": "03e7e8c537fac857b75279cc302b9889aa617539ea45cd9fd5f0596af5dfdf73",
+ "source": "2e3c55dcf85922d96e5902bd5027da0e285826af72007062bb97d575fe1c00e8",
+ "stream": "91ba2d3a760807bdc7537c6fa59f0ad256a39ca3f0be44a87a50aafb1689a4d5",
+ "budgetPx": [
+  7,
+  4.2,
+  3.6,
+  1.55
+ ],
+ "models": {
+  "Tree_Banyan_A": [
+   439.9549,
+   230,
+   84,
+   27
+  ],
+  "Tree_Bauhinia_A": [
+   550,
+   227.6356,
+   66.9754,
+   27
+  ],
+  "Tree_BlackPine_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Camphor_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Camphor_B": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Crape_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_DawnRedwood_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_FanPalm_A": [
+   546.5723,
+   230,
+   84,
+   27
+  ],
+  "Tree_Flame_A": [
+   417.2536,
+   205.7975,
+   56.7337,
+   20.2233
+  ],
+  "Tree_Ginkgo_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Jacaranda_A": [
+   513.4356,
+   227.8583,
+   62.3258,
+   27
+  ],
+  "Tree_Kanzan_A": [
+   550,
+   230,
+   44.6183,
+   26.8671
+  ],
+  "Tree_Kawazu_A": [
+   550,
+   219.2444,
+   67.4284,
+   24.572
+  ],
+  "Tree_Magnolia_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Maple_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Osmanthus_A": [
+   481.6584,
+   230,
+   84,
+   27
+  ],
+  "Tree_Pendula_A": [
+   520.2264,
+   224.7245,
+   46.1683,
+   21.0761
+  ],
+  "Tree_Podocarpus_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_RoyalPalm_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Tallow_A": [
+   550,
+   230,
+   82.3542,
+   27
+  ],
+  "Tree_Trumpet_A": [
+   546.7923,
+   230,
+   78.6423,
+   27
+  ],
+  "Tree_WhiteMagnolia_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Willow_A": [
+   346.3371,
+   207.8023,
+   43.201,
+   15.4459
+  ],
+  "Tree_Yoshino_A": [
+   550,
+   230,
+   83.411,
+   27
+  ],
+  "Tree_Zelkova_A": [
+   550,
+   129.4675,
+   84,
+   27
+  ],
+  "Tree_MassonPine_A": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_MassonPine_B": [
+   550,
+   230,
+   84,
+   27
+  ],
+  "Tree_Schima_A": [
+   550,
+   147.9179,
+   84,
+   27
+  ],
+  "Tree_Sweetgum_A": [
+   550,
+   230,
+   84,
+   27
+  ]
+ },
+ "roots": 291574,
+ "fullPassChecked": 31,
+ "depthVerified": 6,
+ "frames": [
+  {
+   "camera": "Ref2",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 216361,
+   "occluded": 0,
+   "frustum": 24239,
+   "thinned": 42014,
+   "visibleRoots": 8960,
+   "trees": 1207,
+   "rootsByLOD": [
+    2,
+    13,
+    39,
+    663,
+    490
+   ],
+   "transitions": 459,
+   "inner": 449,
+   "submissions": 9868,
+   "drawCalls": 242,
+   "triangles": 8005610,
+   "vertices": 11988327,
+   "collisionCandidates": 9,
+   "fixed": {
+    "drawCalls": 241,
+    "triangles": 7958844,
+    "transitions": 463
+   }
+  },
+  {
+   "camera": "Ref1",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 230686,
+   "occluded": 0,
+   "frustum": 19810,
+   "thinned": 37118,
+   "visibleRoots": 3960,
+   "trees": 899,
+   "rootsByLOD": [
+    6,
+    5,
+    30,
+    561,
+    297
+   ],
+   "transitions": 291,
+   "inner": 445,
+   "submissions": 4696,
+   "drawCalls": 225,
+   "triangles": 4065413,
+   "vertices": 6537272,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 223,
+    "triangles": 4011953,
+    "transitions": 302
+   }
+  },
+  {
+   "camera": "Lake",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 241918,
+   "occluded": 0,
+   "frustum": 25646,
+   "thinned": 21124,
+   "visibleRoots": 2886,
+   "trees": 392,
+   "rootsByLOD": [
+    7,
+    8,
+    105,
+    267,
+    5
+   ],
+   "transitions": 137,
+   "inner": 394,
+   "submissions": 3417,
+   "drawCalls": 217,
+   "triangles": 4041335,
+   "vertices": 6177750,
+   "collisionCandidates": 14,
+   "fixed": {
+    "drawCalls": 205,
+    "triangles": 3914913,
+    "transitions": 122
+   }
+  },
+  {
+   "camera": "Bed",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 260567,
+   "occluded": 0,
+   "frustum": 18627,
+   "thinned": 10598,
+   "visibleRoots": 1782,
+   "trees": 196,
+   "rootsByLOD": [
+    7,
+    9,
+    105,
+    75,
+    0
+   ],
+   "transitions": 100,
+   "inner": 277,
+   "submissions": 2159,
+   "drawCalls": 178,
+   "triangles": 2844631,
+   "vertices": 4234277,
+   "collisionCandidates": 12,
+   "fixed": {
+    "drawCalls": 178,
+    "triangles": 2802397,
+    "transitions": 99
+   }
+  },
+  {
+   "camera": "Grove",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 241627,
+   "occluded": 0,
+   "frustum": 22507,
+   "thinned": 22749,
+   "visibleRoots": 4691,
+   "trees": 464,
+   "rootsByLOD": [
+    7,
+    11,
+    101,
+    343,
+    2
+   ],
+   "transitions": 154,
+   "inner": 502,
+   "submissions": 5347,
+   "drawCalls": 231,
+   "triangles": 5757256,
+   "vertices": 8751342,
+   "collisionCandidates": 14,
+   "fixed": {
+    "drawCalls": 228,
+    "triangles": 5690944,
+    "transitions": 152
+   }
+  },
+  {
+   "camera": "Overview",
+   "far": 280,
+   "roots": 291574,
+   "offscreen": 258771,
+   "occluded": 0,
+   "frustum": 13847,
+   "thinned": 14894,
+   "visibleRoots": 4062,
+   "trees": 252,
+   "rootsByLOD": [
+    0,
+    3,
+    94,
+    145,
+    10
+   ],
+   "transitions": 47,
+   "inner": 0,
+   "submissions": 4109,
+   "drawCalls": 158,
+   "triangles": 3660869,
+   "vertices": 4968569,
+   "collisionCandidates": 0,
+   "fixed": {
+    "drawCalls": 158,
+    "triangles": 3612879,
+    "transitions": 53
+   }
+  },
+  {
+   "camera": "Foot",
+   "far": 18,
+   "roots": 291574,
+   "offscreen": 283557,
+   "occluded": 0,
+   "frustum": 7344,
+   "thinned": 0,
+   "visibleRoots": 673,
+   "trees": 23,
+   "rootsByLOD": [
+    7,
+    6,
+    10,
+    0,
+    0
+   ],
+   "transitions": 5,
+   "inner": 0,
+   "submissions": 678,
+   "drawCalls": 43,
+   "triangles": 3378344,
+   "vertices": 4472074,
+   "collisionCandidates": 37,
+   "fixed": {
+    "drawCalls": 43,
+    "triangles": 3378344,
+    "transitions": 5
+   }
+  },
+  {
+   "camera": "Fern",
+   "far": 12,
+   "roots": 291574,
+   "offscreen": 285988,
+   "occluded": 0,
+   "frustum": 5457,
+   "thinned": 0,
+   "visibleRoots": 129,
+   "trees": 15,
+   "rootsByLOD": [
+    15,
+    0,
+    0,
+    0,
+    0
+   ],
+   "transitions": 0,
+   "inner": 1,
+   "submissions": 130,
+   "drawCalls": 55,
+   "triangles": 595012,
+   "vertices": 675146,
+   "collisionCandidates": 20,
+   "fixed": {
+    "drawCalls": 55,
+    "triangles": 595012,
+    "transitions": 0
+   }
+  },
+  {
+   "camera": "Stair",
+   "far": 45,
+   "roots": 291574,
+   "offscreen": 282217,
+   "occluded": 0,
+   "frustum": 6512,
+   "thinned": 27,
+   "visibleRoots": 2818,
+   "trees": 104,
+   "rootsByLOD": [
+    13,
+    62,
+    21,
+    8,
+    0
+   ],
+   "transitions": 183,
+   "inner": 11,
+   "submissions": 3012,
+   "drawCalls": 127,
+   "triangles": 9941256,
+   "vertices": 13244883,
+   "collisionCandidates": 39,
+   "fixed": {
+    "drawCalls": 125,
+    "triangles": 9923854,
+    "transitions": 183
+   }
+  },
+  {
+   "camera": "Terrace",
+   "far": 17,
+   "roots": 291574,
+   "offscreen": 283314,
+   "occluded": 0,
+   "frustum": 8152,
+   "thinned": 0,
+   "visibleRoots": 108,
+   "trees": 21,
+   "rootsByLOD": [
+    21,
+    0,
+    0,
+    0,
+    0
+   ],
+   "transitions": 0,
+   "inner": 22,
+   "submissions": 130,
+   "drawCalls": 42,
+   "triangles": 845533,
+   "vertices": 1032267,
+   "collisionCandidates": 48,
+   "fixed": {
+    "drawCalls": 42,
+    "triangles": 845533,
+    "transitions": 0
+   }
+  },
+  {
+   "camera": "Walk",
+   "far": 57,
+   "roots": 291574,
+   "offscreen": 286137,
+   "occluded": 0,
+   "frustum": 5085,
+   "thinned": 0,
+   "visibleRoots": 352,
+   "trees": 126,
+   "rootsByLOD": [
+    111,
+    15,
+    0,
+    0,
+    0
+   ],
+   "transitions": 26,
+   "inner": 101,
+   "submissions": 479,
+   "drawCalls": 94,
+   "triangles": 4390588,
+   "vertices": 5207856,
+   "collisionCandidates": 54,
+   "fixed": {
+    "drawCalls": 94,
+    "triangles": 4406408,
+    "transitions": 29
+   }
+  },
+  {
+   "camera": "Well",
+   "far": 2.75,
+   "roots": 291574,
+   "offscreen": 290968,
+   "occluded": 0,
+   "frustum": 592,
+   "thinned": 0,
+   "visibleRoots": 14,
+   "trees": 2,
+   "rootsByLOD": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "transitions": 0,
+   "inner": 10,
+   "submissions": 24,
+   "drawCalls": 11,
+   "triangles": 79898,
+   "vertices": 116558,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 11,
+    "triangles": 79898,
+    "transitions": 0
+   }
+  },
+  {
+   "camera": "Road",
+   "far": 80,
+   "roots": 291574,
+   "offscreen": 291322,
+   "occluded": 0,
+   "frustum": 187,
+   "thinned": 0,
+   "visibleRoots": 65,
+   "trees": 65,
+   "rootsByLOD": [
+    13,
+    38,
+    14,
+    0,
+    0
+   ],
+   "transitions": 17,
+   "inner": 0,
+   "submissions": 82,
+   "drawCalls": 54,
+   "triangles": 999352,
+   "vertices": 1153823,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 58,
+    "triangles": 976104,
+    "transitions": 19
+   }
+  },
+  {
+   "camera": "Hill",
+   "far": 120,
+   "roots": 291574,
+   "offscreen": 289804,
+   "occluded": 0,
+   "frustum": 1456,
+   "thinned": 0,
+   "visibleRoots": 314,
+   "trees": 238,
+   "rootsByLOD": [
+    47,
+    150,
+    41,
+    0,
+    0
+   ],
+   "transitions": 52,
+   "inner": 36,
+   "submissions": 402,
+   "drawCalls": 70,
+   "triangles": 3864000,
+   "vertices": 4564452,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 72,
+    "triangles": 3722562,
+    "transitions": 50
+   }
+  },
+  {
+   "camera": "MX0",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 234355,
+   "occluded": 0,
+   "frustum": 14766,
+   "thinned": 39798,
+   "visibleRoots": 2655,
+   "trees": 823,
+   "rootsByLOD": [
+    7,
+    4,
+    30,
+    364,
+    418
+   ],
+   "transitions": 241,
+   "inner": 234,
+   "submissions": 3130,
+   "drawCalls": 200,
+   "triangles": 2889604,
+   "vertices": 4917862,
+   "collisionCandidates": 13,
+   "fixed": {
+    "drawCalls": 194,
+    "triangles": 2844152,
+    "transitions": 233
+   }
+  },
+  {
+   "camera": "MX190",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 247677,
+   "occluded": 0,
+   "frustum": 12599,
+   "thinned": 29427,
+   "visibleRoots": 1871,
+   "trees": 686,
+   "rootsByLOD": [
+    6,
+    6,
+    39,
+    430,
+    205
+   ],
+   "transitions": 216,
+   "inner": 71,
+   "submissions": 2158,
+   "drawCalls": 185,
+   "triangles": 2134130,
+   "vertices": 3446528,
+   "collisionCandidates": 13,
+   "fixed": {
+    "drawCalls": 182,
+    "triangles": 2068254,
+    "transitions": 205
+   }
+  },
+  {
+   "camera": "MX381",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 258090,
+   "occluded": 0,
+   "frustum": 3915,
+   "thinned": 28362,
+   "visibleRoots": 1207,
+   "trees": 638,
+   "rootsByLOD": [
+    5,
+    11,
+    28,
+    469,
+    125
+   ],
+   "transitions": 163,
+   "inner": 22,
+   "submissions": 1392,
+   "drawCalls": 160,
+   "triangles": 1462107,
+   "vertices": 2180817,
+   "collisionCandidates": 12,
+   "fixed": {
+    "drawCalls": 156,
+    "triangles": 1355805,
+    "transitions": 154
+   }
+  },
+  {
+   "camera": "MX571",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 251597,
+   "occluded": 0,
+   "frustum": 7946,
+   "thinned": 30083,
+   "visibleRoots": 1948,
+   "trees": 728,
+   "rootsByLOD": [
+    4,
+    8,
+    34,
+    537,
+    145
+   ],
+   "transitions": 204,
+   "inner": 88,
+   "submissions": 2240,
+   "drawCalls": 168,
+   "triangles": 2048134,
+   "vertices": 3247788,
+   "collisionCandidates": 10,
+   "fixed": {
+    "drawCalls": 160,
+    "triangles": 1915354,
+    "transitions": 197
+   }
+  },
+  {
+   "camera": "MX762",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 262626,
+   "occluded": 0,
+   "frustum": 2081,
+   "thinned": 25533,
+   "visibleRoots": 1334,
+   "trees": 600,
+   "rootsByLOD": [
+    4,
+    11,
+    23,
+    466,
+    96
+   ],
+   "transitions": 154,
+   "inner": 97,
+   "submissions": 1585,
+   "drawCalls": 157,
+   "triangles": 1656057,
+   "vertices": 2634460,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 151,
+    "triangles": 1526185,
+    "transitions": 140
+   }
+  },
+  {
+   "camera": "MX952",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 261287,
+   "occluded": 0,
+   "frustum": 1738,
+   "thinned": 27133,
+   "visibleRoots": 1416,
+   "trees": 640,
+   "rootsByLOD": [
+    4,
+    12,
+    35,
+    470,
+    119
+   ],
+   "transitions": 163,
+   "inner": 119,
+   "submissions": 1698,
+   "drawCalls": 164,
+   "triangles": 1755119,
+   "vertices": 2832746,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 160,
+    "triangles": 1591063,
+    "transitions": 151
+   }
+  },
+  {
+   "camera": "MX1142",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 250154,
+   "occluded": 0,
+   "frustum": 13552,
+   "thinned": 26177,
+   "visibleRoots": 1691,
+   "trees": 832,
+   "rootsByLOD": [
+    5,
+    14,
+    29,
+    597,
+    187
+   ],
+   "transitions": 230,
+   "inner": 32,
+   "submissions": 1953,
+   "drawCalls": 163,
+   "triangles": 1825906,
+   "vertices": 2797418,
+   "collisionCandidates": 4,
+   "fixed": {
+    "drawCalls": 160,
+    "triangles": 1747814,
+    "transitions": 224
+   }
+  },
+  {
+   "camera": "MX1333",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 226186,
+   "occluded": 0,
+   "frustum": 16616,
+   "thinned": 46493,
+   "visibleRoots": 2279,
+   "trees": 906,
+   "rootsByLOD": [
+    4,
+    11,
+    40,
+    425,
+    426
+   ],
+   "transitions": 231,
+   "inner": 123,
+   "submissions": 2633,
+   "drawCalls": 191,
+   "triangles": 2192589,
+   "vertices": 3512133,
+   "collisionCandidates": 4,
+   "fixed": {
+    "drawCalls": 183,
+    "triangles": 2098173,
+    "transitions": 222
+   }
+  },
+  {
+   "camera": "MX1523",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 208214,
+   "occluded": 0,
+   "frustum": 26927,
+   "thinned": 52628,
+   "visibleRoots": 3805,
+   "trees": 1357,
+   "rootsByLOD": [
+    4,
+    8,
+    34,
+    456,
+    855
+   ],
+   "transitions": 487,
+   "inner": 150,
+   "submissions": 4442,
+   "drawCalls": 222,
+   "triangles": 3121198,
+   "vertices": 4764587,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 218,
+    "triangles": 3048670,
+    "transitions": 476
+   }
+  },
+  {
+   "camera": "MX1714",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 249925,
+   "occluded": 0,
+   "frustum": 11853,
+   "thinned": 28218,
+   "visibleRoots": 1578,
+   "trees": 775,
+   "rootsByLOD": [
+    2,
+    13,
+    21,
+    548,
+    191
+   ],
+   "transitions": 223,
+   "inner": 42,
+   "submissions": 1843,
+   "drawCalls": 159,
+   "triangles": 1650599,
+   "vertices": 2596354,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 159,
+    "triangles": 1567793,
+    "transitions": 218
+   }
+  },
+  {
+   "camera": "MX1904",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 260789,
+   "occluded": 0,
+   "frustum": 3587,
+   "thinned": 25713,
+   "visibleRoots": 1485,
+   "trees": 588,
+   "rootsByLOD": [
+    2,
+    13,
+    34,
+    449,
+    90
+   ],
+   "transitions": 159,
+   "inner": 99,
+   "submissions": 1743,
+   "drawCalls": 161,
+   "triangles": 1730418,
+   "vertices": 2795424,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 155,
+    "triangles": 1600476,
+    "transitions": 146
+   }
+  },
+  {
+   "camera": "MX2095",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 237953,
+   "occluded": 0,
+   "frustum": 18024,
+   "thinned": 33606,
+   "visibleRoots": 1991,
+   "trees": 674,
+   "rootsByLOD": [
+    4,
+    3,
+    28,
+    324,
+    315
+   ],
+   "transitions": 174,
+   "inner": 127,
+   "submissions": 2292,
+   "drawCalls": 186,
+   "triangles": 2093027,
+   "vertices": 3521055,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 180,
+    "triangles": 2033073,
+    "transitions": 169
+   }
+  },
+  {
+   "camera": "MX2285",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 258550,
+   "occluded": 0,
+   "frustum": 7181,
+   "thinned": 24375,
+   "visibleRoots": 1468,
+   "trees": 625,
+   "rootsByLOD": [
+    1,
+    13,
+    37,
+    470,
+    104
+   ],
+   "transitions": 155,
+   "inner": 33,
+   "submissions": 1656,
+   "drawCalls": 162,
+   "triangles": 1612314,
+   "vertices": 2481143,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 156,
+    "triangles": 1479446,
+    "transitions": 141
+   }
+  },
+  {
+   "camera": "MX2475",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 258933,
+   "occluded": 0,
+   "frustum": 9296,
+   "thinned": 21714,
+   "visibleRoots": 1631,
+   "trees": 576,
+   "rootsByLOD": [
+    0,
+    10,
+    54,
+    391,
+    121
+   ],
+   "transitions": 170,
+   "inner": 179,
+   "submissions": 1980,
+   "drawCalls": 170,
+   "triangles": 2079136,
+   "vertices": 3510795,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 166,
+    "triangles": 1993606,
+    "transitions": 168
+   }
+  },
+  {
+   "camera": "MX2666",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 248028,
+   "occluded": 0,
+   "frustum": 8618,
+   "thinned": 33637,
+   "visibleRoots": 1291,
+   "trees": 774,
+   "rootsByLOD": [
+    0,
+    9,
+    23,
+    488,
+    254
+   ],
+   "transitions": 240,
+   "inner": 43,
+   "submissions": 1574,
+   "drawCalls": 157,
+   "triangles": 1380992,
+   "vertices": 2170199,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 152,
+    "triangles": 1288340,
+    "transitions": 234
+   }
+  },
+  {
+   "camera": "MX2856",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 261839,
+   "occluded": 0,
+   "frustum": 5473,
+   "thinned": 22665,
+   "visibleRoots": 1597,
+   "trees": 582,
+   "rootsByLOD": [
+    3,
+    12,
+    56,
+    431,
+    80
+   ],
+   "transitions": 142,
+   "inner": 131,
+   "submissions": 1870,
+   "drawCalls": 169,
+   "triangles": 2029961,
+   "vertices": 3235418,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 169,
+    "triangles": 1934421,
+    "transitions": 135
+   }
+  },
+  {
+   "camera": "MX3047",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 261890,
+   "occluded": 0,
+   "frustum": 5766,
+   "thinned": 22251,
+   "visibleRoots": 1667,
+   "trees": 568,
+   "rootsByLOD": [
+    1,
+    12,
+    58,
+    419,
+    78
+   ],
+   "transitions": 147,
+   "inner": 193,
+   "submissions": 2007,
+   "drawCalls": 172,
+   "triangles": 2146583,
+   "vertices": 3553022,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 173,
+    "triangles": 2043271,
+    "transitions": 139
+   }
+  },
+  {
+   "camera": "MX3237",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 237933,
+   "occluded": 0,
+   "frustum": 21576,
+   "thinned": 30736,
+   "visibleRoots": 1329,
+   "trees": 789,
+   "rootsByLOD": [
+    1,
+    8,
+    27,
+    416,
+    337
+   ],
+   "transitions": 228,
+   "inner": 10,
+   "submissions": 1567,
+   "drawCalls": 188,
+   "triangles": 1341858,
+   "vertices": 2037158,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 184,
+    "triangles": 1336816,
+    "transitions": 223
+   }
+  },
+  {
+   "camera": "MX3427",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 239003,
+   "occluded": 0,
+   "frustum": 22409,
+   "thinned": 28938,
+   "visibleRoots": 1224,
+   "trees": 744,
+   "rootsByLOD": [
+    1,
+    9,
+    27,
+    403,
+    304
+   ],
+   "transitions": 220,
+   "inner": 6,
+   "submissions": 1450,
+   "drawCalls": 180,
+   "triangles": 1260421,
+   "vertices": 1882371,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 176,
+    "triangles": 1255073,
+    "transitions": 217
+   }
+  },
+  {
+   "camera": "MX3618",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 261918,
+   "occluded": 0,
+   "frustum": 9641,
+   "thinned": 18719,
+   "visibleRoots": 1296,
+   "trees": 604,
+   "rootsByLOD": [
+    2,
+    6,
+    47,
+    456,
+    93
+   ],
+   "transitions": 140,
+   "inner": 79,
+   "submissions": 1515,
+   "drawCalls": 150,
+   "triangles": 1697126,
+   "vertices": 2653972,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 145,
+    "triangles": 1603926,
+    "transitions": 129
+   }
+  },
+  {
+   "camera": "MX3808",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 231446,
+   "occluded": 0,
+   "frustum": 12369,
+   "thinned": 46331,
+   "visibleRoots": 1428,
+   "trees": 899,
+   "rootsByLOD": [
+    3,
+    8,
+    34,
+    412,
+    442
+   ],
+   "transitions": 232,
+   "inner": 1,
+   "submissions": 1661,
+   "drawCalls": 189,
+   "triangles": 1443467,
+   "vertices": 2150082,
+   "collisionCandidates": 4,
+   "fixed": {
+    "drawCalls": 177,
+    "triangles": 1339855,
+    "transitions": 224
+   }
+  },
+  {
+   "camera": "MX3999",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 221382,
+   "occluded": 0,
+   "frustum": 17827,
+   "thinned": 50157,
+   "visibleRoots": 2208,
+   "trees": 1037,
+   "rootsByLOD": [
+    5,
+    6,
+    29,
+    432,
+    565
+   ],
+   "transitions": 287,
+   "inner": 8,
+   "submissions": 2503,
+   "drawCalls": 195,
+   "triangles": 1861571,
+   "vertices": 2762285,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 189,
+    "triangles": 1784227,
+    "transitions": 279
+   }
+  },
+  {
+   "camera": "MX4189",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 240512,
+   "occluded": 0,
+   "frustum": 19977,
+   "thinned": 29781,
+   "visibleRoots": 1304,
+   "trees": 785,
+   "rootsByLOD": [
+    3,
+    6,
+    32,
+    417,
+    327
+   ],
+   "transitions": 232,
+   "inner": 0,
+   "submissions": 1536,
+   "drawCalls": 176,
+   "triangles": 1399756,
+   "vertices": 2062248,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 172,
+    "triangles": 1331444,
+    "transitions": 217
+   }
+  },
+  {
+   "camera": "MX4379",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 267918,
+   "occluded": 0,
+   "frustum": 4063,
+   "thinned": 18201,
+   "visibleRoots": 1392,
+   "trees": 549,
+   "rootsByLOD": [
+    6,
+    3,
+    76,
+    387,
+    77
+   ],
+   "transitions": 154,
+   "inner": 11,
+   "submissions": 1557,
+   "drawCalls": 162,
+   "triangles": 1843693,
+   "vertices": 2666718,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 160,
+    "triangles": 1772613,
+    "transitions": 150
+   }
+  },
+  {
+   "camera": "MX4570",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 266422,
+   "occluded": 0,
+   "frustum": 8567,
+   "thinned": 15064,
+   "visibleRoots": 1521,
+   "trees": 576,
+   "rootsByLOD": [
+    6,
+    2,
+    71,
+    412,
+    85
+   ],
+   "transitions": 160,
+   "inner": 8,
+   "submissions": 1689,
+   "drawCalls": 164,
+   "triangles": 1939750,
+   "vertices": 2790875,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 162,
+    "triangles": 1877950,
+    "transitions": 163
+   }
+  },
+  {
+   "camera": "MX4760",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 248427,
+   "occluded": 0,
+   "frustum": 12539,
+   "thinned": 29151,
+   "visibleRoots": 1457,
+   "trees": 786,
+   "rootsByLOD": [
+    6,
+    5,
+    48,
+    431,
+    296
+   ],
+   "transitions": 230,
+   "inner": 19,
+   "submissions": 1706,
+   "drawCalls": 180,
+   "triangles": 1657099,
+   "vertices": 2411899,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 178,
+    "triangles": 1578675,
+    "transitions": 216
+   }
+  },
+  {
+   "camera": "MX4951",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 249124,
+   "occluded": 0,
+   "frustum": 12464,
+   "thinned": 28422,
+   "visibleRoots": 1564,
+   "trees": 785,
+   "rootsByLOD": [
+    7,
+    5,
+    46,
+    438,
+    289
+   ],
+   "transitions": 230,
+   "inner": 38,
+   "submissions": 1832,
+   "drawCalls": 183,
+   "triangles": 1777052,
+   "vertices": 2612534,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 181,
+    "triangles": 1693858,
+    "transitions": 214
+   }
+  },
+  {
+   "camera": "MX5141",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 265399,
+   "occluded": 0,
+   "frustum": 4328,
+   "thinned": 20266,
+   "visibleRoots": 1581,
+   "trees": 505,
+   "rootsByLOD": [
+    4,
+    9,
+    81,
+    365,
+    46
+   ],
+   "transitions": 127,
+   "inner": 5,
+   "submissions": 1713,
+   "drawCalls": 195,
+   "triangles": 2065776,
+   "vertices": 2954863,
+   "collisionCandidates": 9,
+   "fixed": {
+    "drawCalls": 195,
+    "triangles": 1976730,
+    "transitions": 123
+   }
+  },
+  {
+   "camera": "MX5332",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 264718,
+   "occluded": 0,
+   "frustum": 4821,
+   "thinned": 20462,
+   "visibleRoots": 1573,
+   "trees": 486,
+   "rootsByLOD": [
+    4,
+    7,
+    90,
+    335,
+    50
+   ],
+   "transitions": 120,
+   "inner": 12,
+   "submissions": 1705,
+   "drawCalls": 197,
+   "triangles": 2053073,
+   "vertices": 2955155,
+   "collisionCandidates": 9,
+   "fixed": {
+    "drawCalls": 197,
+    "triangles": 1963143,
+    "transitions": 115
+   }
+  },
+  {
+   "camera": "MX5522",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 260087,
+   "occluded": 0,
+   "frustum": 6232,
+   "thinned": 23534,
+   "visibleRoots": 1721,
+   "trees": 540,
+   "rootsByLOD": [
+    2,
+    5,
+    69,
+    353,
+    111
+   ],
+   "transitions": 154,
+   "inner": 26,
+   "submissions": 1901,
+   "drawCalls": 167,
+   "triangles": 1875707,
+   "vertices": 2796160,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 163,
+    "triangles": 1814259,
+    "transitions": 155
+   }
+  },
+  {
+   "camera": "MX5712",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 246926,
+   "occluded": 0,
+   "frustum": 11223,
+   "thinned": 31649,
+   "visibleRoots": 1776,
+   "trees": 660,
+   "rootsByLOD": [
+    0,
+    6,
+    66,
+    391,
+    197
+   ],
+   "transitions": 211,
+   "inner": 42,
+   "submissions": 2029,
+   "drawCalls": 173,
+   "triangles": 1859381,
+   "vertices": 2832305,
+   "collisionCandidates": 3,
+   "fixed": {
+    "drawCalls": 172,
+    "triangles": 1779991,
+    "transitions": 205
+   }
+  },
+  {
+   "camera": "MX5903",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 263945,
+   "occluded": 0,
+   "frustum": 7609,
+   "thinned": 18040,
+   "visibleRoots": 1980,
+   "trees": 467,
+   "rootsByLOD": [
+    0,
+    11,
+    90,
+    278,
+    88
+   ],
+   "transitions": 134,
+   "inner": 0,
+   "submissions": 2114,
+   "drawCalls": 176,
+   "triangles": 2226236,
+   "vertices": 3220264,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 176,
+    "triangles": 2135538,
+    "transitions": 130
+   }
+  },
+  {
+   "camera": "MX6093",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 254948,
+   "occluded": 0,
+   "frustum": 10705,
+   "thinned": 23837,
+   "visibleRoots": 2084,
+   "trees": 574,
+   "rootsByLOD": [
+    0,
+    8,
+    77,
+    374,
+    115
+   ],
+   "transitions": 169,
+   "inner": 13,
+   "submissions": 2266,
+   "drawCalls": 178,
+   "triangles": 2161819,
+   "vertices": 3195537,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 178,
+    "triangles": 2108379,
+    "transitions": 169
+   }
+  },
+  {
+   "camera": "MX6284",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 269078,
+   "occluded": 0,
+   "frustum": 4308,
+   "thinned": 15566,
+   "visibleRoots": 2622,
+   "trees": 398,
+   "rootsByLOD": [
+    1,
+    7,
+    121,
+    238,
+    31
+   ],
+   "transitions": 71,
+   "inner": 0,
+   "submissions": 2693,
+   "drawCalls": 159,
+   "triangles": 2693271,
+   "vertices": 3866725,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 167,
+    "triangles": 2602805,
+    "transitions": 70
+   }
+  },
+  {
+   "camera": "MX6474",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 241669,
+   "occluded": 0,
+   "frustum": 12767,
+   "thinned": 34976,
+   "visibleRoots": 2162,
+   "trees": 716,
+   "rootsByLOD": [
+    1,
+    9,
+    70,
+    303,
+    333
+   ],
+   "transitions": 214,
+   "inner": 40,
+   "submissions": 2416,
+   "drawCalls": 205,
+   "triangles": 2251975,
+   "vertices": 3361126,
+   "collisionCandidates": 3,
+   "fixed": {
+    "drawCalls": 203,
+    "triangles": 2217409,
+    "transitions": 216
+   }
+  },
+  {
+   "camera": "MX6664",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 290012,
+   "occluded": 0,
+   "frustum": 1554,
+   "thinned": 0,
+   "visibleRoots": 8,
+   "trees": 8,
+   "rootsByLOD": [
+    7,
+    1,
+    0,
+    0,
+    0
+   ],
+   "transitions": 2,
+   "inner": 0,
+   "submissions": 10,
+   "drawCalls": 12,
+   "triangles": 229238,
+   "vertices": 250457,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 12,
+    "triangles": 229238,
+    "transitions": 2
+   }
+  },
+  {
+   "camera": "MX6855",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 268525,
+   "occluded": 0,
+   "frustum": 5001,
+   "thinned": 15173,
+   "visibleRoots": 2875,
+   "trees": 413,
+   "rootsByLOD": [
+    1,
+    7,
+    109,
+    239,
+    57
+   ],
+   "transitions": 90,
+   "inner": 0,
+   "submissions": 2965,
+   "drawCalls": 161,
+   "triangles": 2867644,
+   "vertices": 4141485,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 169,
+    "triangles": 2809700,
+    "transitions": 101
+   }
+  },
+  {
+   "camera": "MX7045",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 267186,
+   "occluded": 0,
+   "frustum": 7152,
+   "thinned": 13843,
+   "visibleRoots": 3393,
+   "trees": 406,
+   "rootsByLOD": [
+    1,
+    8,
+    109,
+    253,
+    35
+   ],
+   "transitions": 99,
+   "inner": 0,
+   "submissions": 3492,
+   "drawCalls": 164,
+   "triangles": 3285157,
+   "vertices": 4694437,
+   "collisionCandidates": 6,
+   "fixed": {
+    "drawCalls": 170,
+    "triangles": 3191931,
+    "transitions": 94
+   }
+  },
+  {
+   "camera": "MX7236",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 224065,
+   "occluded": 0,
+   "frustum": 18549,
+   "thinned": 46374,
+   "visibleRoots": 2586,
+   "trees": 1055,
+   "rootsByLOD": [
+    6,
+    13,
+    33,
+    425,
+    578
+   ],
+   "transitions": 272,
+   "inner": 149,
+   "submissions": 3007,
+   "drawCalls": 224,
+   "triangles": 2428832,
+   "vertices": 3868665,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 224,
+    "triangles": 2370022,
+    "transitions": 266
+   }
+  },
+  {
+   "camera": "MX7426",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 219500,
+   "occluded": 0,
+   "frustum": 23069,
+   "thinned": 46521,
+   "visibleRoots": 2484,
+   "trees": 1012,
+   "rootsByLOD": [
+    6,
+    11,
+    30,
+    403,
+    562
+   ],
+   "transitions": 242,
+   "inner": 195,
+   "submissions": 2921,
+   "drawCalls": 209,
+   "triangles": 2398687,
+   "vertices": 3930712,
+   "collisionCandidates": 11,
+   "fixed": {
+    "drawCalls": 209,
+    "triangles": 2352593,
+    "transitions": 231
+   }
+  },
+  {
+   "camera": "MX7617",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 288386,
+   "occluded": 0,
+   "frustum": 3177,
+   "thinned": 0,
+   "visibleRoots": 11,
+   "trees": 11,
+   "rootsByLOD": [
+    5,
+    1,
+    5,
+    0,
+    0
+   ],
+   "transitions": 0,
+   "inner": 0,
+   "submissions": 11,
+   "drawCalls": 16,
+   "triangles": 170968,
+   "vertices": 190835,
+   "collisionCandidates": 11,
+   "fixed": {
+    "drawCalls": 16,
+    "triangles": 170968,
+    "transitions": 0
+   }
+  },
+  {
+   "camera": "MX7807",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 215271,
+   "occluded": 0,
+   "frustum": 26924,
+   "thinned": 46941,
+   "visibleRoots": 2438,
+   "trees": 846,
+   "rootsByLOD": [
+    9,
+    2,
+    34,
+    408,
+    393
+   ],
+   "transitions": 250,
+   "inner": 168,
+   "submissions": 2856,
+   "drawCalls": 179,
+   "triangles": 2350998,
+   "vertices": 3790976,
+   "collisionCandidates": 11,
+   "fixed": {
+    "drawCalls": 177,
+    "triangles": 2273712,
+    "transitions": 238
+   }
+  },
+  {
+   "camera": "MX7997",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 210700,
+   "occluded": 0,
+   "frustum": 21341,
+   "thinned": 56973,
+   "visibleRoots": 2560,
+   "trees": 920,
+   "rootsByLOD": [
+    6,
+    10,
+    24,
+    352,
+    528
+   ],
+   "transitions": 161,
+   "inner": 159,
+   "submissions": 2880,
+   "drawCalls": 172,
+   "triangles": 2182934,
+   "vertices": 3505487,
+   "collisionCandidates": 11,
+   "fixed": {
+    "drawCalls": 166,
+    "triangles": 2083416,
+    "transitions": 153
+   }
+  },
+  {
+   "camera": "MX8188",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 222385,
+   "occluded": 0,
+   "frustum": 18444,
+   "thinned": 48536,
+   "visibleRoots": 2209,
+   "trees": 1081,
+   "rootsByLOD": [
+    8,
+    8,
+    28,
+    449,
+    588
+   ],
+   "transitions": 220,
+   "inner": 49,
+   "submissions": 2478,
+   "drawCalls": 191,
+   "triangles": 2008063,
+   "vertices": 3148169,
+   "collisionCandidates": 10,
+   "fixed": {
+    "drawCalls": 191,
+    "triangles": 1995643,
+    "transitions": 228
+   }
+  },
+  {
+   "camera": "MX8378",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 219915,
+   "occluded": 0,
+   "frustum": 19315,
+   "thinned": 49748,
+   "visibleRoots": 2596,
+   "trees": 1165,
+   "rootsByLOD": [
+    1,
+    5,
+    31,
+    455,
+    673
+   ],
+   "transitions": 293,
+   "inner": 67,
+   "submissions": 2956,
+   "drawCalls": 190,
+   "triangles": 2112093,
+   "vertices": 3430460,
+   "collisionCandidates": 11,
+   "fixed": {
+    "drawCalls": 190,
+    "triangles": 2086517,
+    "transitions": 291
+   }
+  },
+  {
+   "camera": "MX8569",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 226167,
+   "occluded": 0,
+   "frustum": 11709,
+   "thinned": 51223,
+   "visibleRoots": 2475,
+   "trees": 1209,
+   "rootsByLOD": [
+    2,
+    5,
+    32,
+    486,
+    684
+   ],
+   "transitions": 280,
+   "inner": 75,
+   "submissions": 2830,
+   "drawCalls": 189,
+   "triangles": 2152002,
+   "vertices": 3523914,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 190,
+    "triangles": 2114542,
+    "transitions": 280
+   }
+  },
+  {
+   "camera": "MX8759",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 234992,
+   "occluded": 0,
+   "frustum": 21731,
+   "thinned": 33206,
+   "visibleRoots": 1645,
+   "trees": 705,
+   "rootsByLOD": [
+    1,
+    4,
+    32,
+    330,
+    338
+   ],
+   "transitions": 183,
+   "inner": 41,
+   "submissions": 1869,
+   "drawCalls": 173,
+   "triangles": 1735736,
+   "vertices": 2901955,
+   "collisionCandidates": 3,
+   "fixed": {
+    "drawCalls": 172,
+    "triangles": 1698282,
+    "transitions": 182
+   }
+  },
+  {
+   "camera": "MX8949",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 219032,
+   "occluded": 0,
+   "frustum": 16482,
+   "thinned": 53146,
+   "visibleRoots": 2914,
+   "trees": 1276,
+   "rootsByLOD": [
+    2,
+    6,
+    36,
+    481,
+    751
+   ],
+   "transitions": 335,
+   "inner": 116,
+   "submissions": 3365,
+   "drawCalls": 188,
+   "triangles": 2470069,
+   "vertices": 4088581,
+   "collisionCandidates": 1,
+   "fixed": {
+    "drawCalls": 186,
+    "triangles": 2429011,
+    "transitions": 330
+   }
+  },
+  {
+   "camera": "MX9140",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 229816,
+   "occluded": 0,
+   "frustum": 21513,
+   "thinned": 38346,
+   "visibleRoots": 1899,
+   "trees": 823,
+   "rootsByLOD": [
+    1,
+    4,
+    34,
+    374,
+    410
+   ],
+   "transitions": 193,
+   "inner": 24,
+   "submissions": 2116,
+   "drawCalls": 172,
+   "triangles": 1940892,
+   "vertices": 3196079,
+   "collisionCandidates": 2,
+   "fixed": {
+    "drawCalls": 169,
+    "triangles": 1898086,
+    "transitions": 192
+   }
+  },
+  {
+   "camera": "MX9330",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 236780,
+   "occluded": 0,
+   "frustum": 19483,
+   "thinned": 33367,
+   "visibleRoots": 1944,
+   "trees": 710,
+   "rootsByLOD": [
+    2,
+    5,
+    39,
+    316,
+    348
+   ],
+   "transitions": 184,
+   "inner": 28,
+   "submissions": 2156,
+   "drawCalls": 175,
+   "triangles": 2065440,
+   "vertices": 3438644,
+   "collisionCandidates": 3,
+   "fixed": {
+    "drawCalls": 174,
+    "triangles": 2004730,
+    "transitions": 179
+   }
+  },
+  {
+   "camera": "MX9521",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 213753,
+   "occluded": 0,
+   "frustum": 18684,
+   "thinned": 55711,
+   "visibleRoots": 3426,
+   "trees": 1060,
+   "rootsByLOD": [
+    4,
+    7,
+    37,
+    436,
+    576
+   ],
+   "transitions": 186,
+   "inner": 29,
+   "submissions": 3641,
+   "drawCalls": 191,
+   "triangles": 2717365,
+   "vertices": 4237119,
+   "collisionCandidates": 5,
+   "fixed": {
+    "drawCalls": 187,
+    "triangles": 2676221,
+    "transitions": 180
+   }
+  },
+  {
+   "camera": "MX9711",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 216283,
+   "occluded": 0,
+   "frustum": 14861,
+   "thinned": 57128,
+   "visibleRoots": 3302,
+   "trees": 1411,
+   "rootsByLOD": [
+    3,
+    4,
+    37,
+    561,
+    806
+   ],
+   "transitions": 423,
+   "inner": 17,
+   "submissions": 3742,
+   "drawCalls": 201,
+   "triangles": 2759267,
+   "vertices": 4420774,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 196,
+    "triangles": 2713283,
+    "transitions": 415
+   }
+  },
+  {
+   "camera": "MX9901",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 220745,
+   "occluded": 0,
+   "frustum": 13179,
+   "thinned": 54594,
+   "visibleRoots": 3056,
+   "trees": 1317,
+   "rootsByLOD": [
+    4,
+    5,
+    36,
+    548,
+    724
+   ],
+   "transitions": 372,
+   "inner": 16,
+   "submissions": 3444,
+   "drawCalls": 207,
+   "triangles": 2767762,
+   "vertices": 4480872,
+   "collisionCandidates": 7,
+   "fixed": {
+    "drawCalls": 200,
+    "triangles": 2729244,
+    "transitions": 366
+   }
+  },
+  {
+   "camera": "MX10092",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 203814,
+   "occluded": 0,
+   "frustum": 21902,
+   "thinned": 62095,
+   "visibleRoots": 3763,
+   "trees": 987,
+   "rootsByLOD": [
+    4,
+    10,
+    38,
+    409,
+    526
+   ],
+   "transitions": 198,
+   "inner": 8,
+   "submissions": 3969,
+   "drawCalls": 205,
+   "triangles": 2815509,
+   "vertices": 4077625,
+   "collisionCandidates": 9,
+   "fixed": {
+    "drawCalls": 201,
+    "triangles": 2734015,
+    "transitions": 198
+   }
+  },
+  {
+   "camera": "MX10282",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 233593,
+   "occluded": 0,
+   "frustum": 20657,
+   "thinned": 34891,
+   "visibleRoots": 2433,
+   "trees": 723,
+   "rootsByLOD": [
+    2,
+    4,
+    47,
+    339,
+    331
+   ],
+   "transitions": 230,
+   "inner": 11,
+   "submissions": 2674,
+   "drawCalls": 181,
+   "triangles": 2534538,
+   "vertices": 4212508,
+   "collisionCandidates": 9,
+   "fixed": {
+    "drawCalls": 174,
+    "triangles": 2476600,
+    "transitions": 221
+   }
+  },
+  {
+   "camera": "MX10473",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 242338,
+   "occluded": 0,
+   "frustum": 9968,
+   "thinned": 36938,
+   "visibleRoots": 2330,
+   "trees": 823,
+   "rootsByLOD": [
+    5,
+    3,
+    63,
+    377,
+    375
+   ],
+   "transitions": 224,
+   "inner": 7,
+   "submissions": 2561,
+   "drawCalls": 186,
+   "triangles": 2466553,
+   "vertices": 4008362,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 182,
+    "triangles": 2406513,
+    "transitions": 214
+   }
+  },
+  {
+   "camera": "MX10663",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 212533,
+   "occluded": 0,
+   "frustum": 16412,
+   "thinned": 59456,
+   "visibleRoots": 3173,
+   "trees": 1472,
+   "rootsByLOD": [
+    5,
+    8,
+    35,
+    532,
+    892
+   ],
+   "transitions": 414,
+   "inner": 18,
+   "submissions": 3605,
+   "drawCalls": 221,
+   "triangles": 2703944,
+   "vertices": 4260452,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 208,
+    "triangles": 2622202,
+    "transitions": 400
+   }
+  },
+  {
+   "camera": "MX10854",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 222840,
+   "occluded": 0,
+   "frustum": 9280,
+   "thinned": 56491,
+   "visibleRoots": 2963,
+   "trees": 1407,
+   "rootsByLOD": [
+    5,
+    4,
+    59,
+    585,
+    754
+   ],
+   "transitions": 423,
+   "inner": 39,
+   "submissions": 3425,
+   "drawCalls": 202,
+   "triangles": 2836464,
+   "vertices": 4573648,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 189,
+    "triangles": 2756946,
+    "transitions": 409
+   }
+  },
+  {
+   "camera": "MX11044",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 245792,
+   "occluded": 0,
+   "frustum": 11148,
+   "thinned": 32207,
+   "visibleRoots": 2427,
+   "trees": 729,
+   "rootsByLOD": [
+    4,
+    4,
+    61,
+    323,
+    337
+   ],
+   "transitions": 181,
+   "inner": 68,
+   "submissions": 2676,
+   "drawCalls": 191,
+   "triangles": 2649692,
+   "vertices": 4406530,
+   "collisionCandidates": 8,
+   "fixed": {
+    "drawCalls": 187,
+    "triangles": 2615906,
+    "transitions": 176
+   }
+  },
+  {
+   "camera": "MX11234",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 227002,
+   "occluded": 0,
+   "frustum": 20189,
+   "thinned": 41901,
+   "visibleRoots": 2482,
+   "trees": 846,
+   "rootsByLOD": [
+    2,
+    5,
+    73,
+    365,
+    401
+   ],
+   "transitions": 266,
+   "inner": 98,
+   "submissions": 2846,
+   "drawCalls": 196,
+   "triangles": 2763189,
+   "vertices": 4653380,
+   "collisionCandidates": 12,
+   "fixed": {
+    "drawCalls": 185,
+    "triangles": 2672125,
+    "transitions": 253
+   }
+  },
+  {
+   "camera": "MX11425",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 209189,
+   "occluded": 0,
+   "frustum": 19917,
+   "thinned": 58742,
+   "visibleRoots": 3726,
+   "trees": 952,
+   "rootsByLOD": [
+    3,
+    7,
+    37,
+    410,
+    495
+   ],
+   "transitions": 211,
+   "inner": 39,
+   "submissions": 3976,
+   "drawCalls": 201,
+   "triangles": 2855619,
+   "vertices": 4254540,
+   "collisionCandidates": 14,
+   "fixed": {
+    "drawCalls": 201,
+    "triangles": 2783087,
+    "transitions": 209
+   }
+  },
+  {
+   "camera": "MX11615",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 222075,
+   "occluded": 0,
+   "frustum": 10551,
+   "thinned": 56143,
+   "visibleRoots": 2805,
+   "trees": 1451,
+   "rootsByLOD": [
+    1,
+    17,
+    60,
+    611,
+    762
+   ],
+   "transitions": 471,
+   "inner": 78,
+   "submissions": 3354,
+   "drawCalls": 215,
+   "triangles": 2885614,
+   "vertices": 4625428,
+   "collisionCandidates": 19,
+   "fixed": {
+    "drawCalls": 206,
+    "triangles": 2740336,
+    "transitions": 464
+   }
+  },
+  {
+   "camera": "MX11806",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 227086,
+   "occluded": 0,
+   "frustum": 21272,
+   "thinned": 40937,
+   "visibleRoots": 2279,
+   "trees": 821,
+   "rootsByLOD": [
+    0,
+    21,
+    55,
+    365,
+    380
+   ],
+   "transitions": 276,
+   "inner": 117,
+   "submissions": 2672,
+   "drawCalls": 212,
+   "triangles": 2840432,
+   "vertices": 4673398,
+   "collisionCandidates": 17,
+   "fixed": {
+    "drawCalls": 199,
+    "triangles": 2668956,
+    "transitions": 266
+   }
+  },
+  {
+   "camera": "MX11996",
+   "far": 360,
+   "roots": 291574,
+   "offscreen": 235620,
+   "occluded": 0,
+   "frustum": 18165,
+   "thinned": 35749,
+   "visibleRoots": 2040,
+   "trees": 728,
+   "rootsByLOD": [
+    2,
+    23,
+    44,
+    322,
+    337
+   ],
+   "transitions": 194,
+   "inner": 94,
+   "submissions": 2328,
+   "drawCalls": 198,
+   "triangles": 2608805,
+   "vertices": 4220291,
+   "collisionCandidates": 19,
+   "fixed": {
+    "drawCalls": 192,
+    "triangles": 2447315,
+    "transitions": 187
+   }
+  }
+ ]
+}

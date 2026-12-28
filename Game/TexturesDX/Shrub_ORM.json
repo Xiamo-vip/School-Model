@@ -1,0 +1,29 @@
+{
+ "file": "Shrub_ORM.dds",
+ "width": 1024,
+ "height": 1024,
+ "mips": 11,
+ "layers": 1,
+ "format": 98,
+ "alpha_cutoff": 0,
+ "inputs": {
+  "Shrub_ORM.png": "e0d8b6bcf9d3c3b24e6b9d947ff1a74ae0ad4f4222f1d838ef30b04408158f14"
+ },
+ "payload": 1398128,
+ "sha256": "4d448f10789c006ffa115e498e3e9e41fd8b74bf755b204f921f998a9b8d2308",
+ "surfaces": [
+  {
+   "layer": 0,
+   "original": "Shrub_ORM.png",
+   "cell": 0,
+   "mean_abs_code_rgba": [
+    0.1962299942970276,
+    0.1920900046825409,
+    0.008990000002086163,
+    0.06926000118255615
+   ],
+   "metallic_blue_max": 2
+  }
+ ],
+ "coverage_error_percentage_points": {}
+}
